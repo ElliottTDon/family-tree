@@ -8,6 +8,7 @@
   --shadow: 0 18px 50px rgba(50, 42, 30, 0.12);
   --tong: #c9b8a4;
   --smith: #b7c9a8;
+  --dobbs: #c9b48a;
   --calvert: #b7c3d4;
   --cook: #d4c0b0;
   --friel: #c9c0d4;
@@ -447,7 +448,7 @@ button { cursor: pointer; }
 
 @media (max-width: 640px) {
   .search { min-width: 0; }
-  .search kbd, .tree-controls select { display: none; }
+  .search kbd, #genSelect, #layoutSelect { display: none; }
   .masonry { columns: 2 140px; }
   .viewer { grid-template-columns: 1fr; }
   .viewer-side { display: none; }

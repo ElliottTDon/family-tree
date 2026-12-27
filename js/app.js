@@ -1,5 +1,17 @@
 const F = window.FAMILY;
 const people = F.people;
+const ROOTS = ["elliott", "harry"];
+
+function readHomeId() {
+  const fromUrl = new URLSearchParams(location.search).get("root");
+  if (ROOTS.includes(fromUrl)) return fromUrl;
+  try {
+    const stored = localStorage.getItem("tong-root");
+    if (ROOTS.includes(stored)) return stored;
+  } catch (_) {}
+  return ROOTS.includes(F.homeId) ? F.homeId : "elliott";
+}
+
 const state = {
   tab: "tree",
   layout: "fan",
@@ -10,13 +22,29 @@ const state = {
   viewerIndex: 0,
   placeId: null,
   panX: 0,
-  panY: 0
+  panY: 0,
+  homeId: readHomeId()
 };
 
 const $ = (id) => document.getElementById(id);
 const sourceList = Object.values(F.sources);
 
 function person(id) { return people[id]; }
+function homeId() { return state.homeId; }
+function relationOf(p) {
+  if (!p) return "";
+  if (p.id === state.homeId) return "You";
+  if (ROOTS.includes(p.id) && ROOTS.includes(state.homeId) && p.id !== state.homeId) return "Brother";
+  return p.relation || "";
+}
+function persistHomeId(id) {
+  state.homeId = id;
+  try { localStorage.setItem("tong-root", id); } catch (_) {}
+  const url = new URL(location.href);
+  url.searchParams.set("root", id);
+  history.replaceState(null, "", url);
+  if ($("rootSelect")) $("rootSelect").value = id;
+}
 function dates(p) {
   if (!p) return "";
   if (p.birth && p.death) return `${p.birth} – ${p.death}`;
@@ -27,6 +55,7 @@ function surnameColor(s) {
   const map = {
     Tong: "var(--tong)",
     Smith: "var(--smith)",
+    Dobbs: "var(--dobbs)",
     Calvert: "var(--calvert)",
     Cook: "var(--cook)",
     Friel: "var(--friel)",
@@ -117,7 +146,7 @@ function slotKey(g, i) { return g + ":" + i; }
 
 function fanMarkup() {
   const gens = Math.min(Math.max(state.generations, 2), 10);
-  const slots = ancestorSlots(F.homeId, gens);
+  const slots = ancestorSlots(homeId(), gens);
   const m = fanMetrics(gens);
   const byGI = new Map(slots.map((s) => [slotKey(s.gen, s.index), s]));
   const drawn = new Set();
@@ -162,7 +191,7 @@ function fanMarkup() {
     if (p) labels += surnameLabel(p, slot, w, m);
   });
 
-  const home = person(F.homeId);
+  const home = person(homeId());
   const chipTop = (((m.cy - m.inner * 0.35) / m.vbH) * 100).toFixed(2);
   const displayW = Math.round(m.vbW * state.zoom);
   const displayH = Math.round(m.vbH * state.zoom);
@@ -173,7 +202,7 @@ function fanMarkup() {
         <button class="person-chip" data-id="${home.id}" type="button" style="top:${chipTop}%;">
           <div class="avatar">${home.initials}</div>
           <strong>${home.name}</strong>
-          <span>${home.relation}</span>
+          <span>${relationOf(home)}</span>
         </button>
       </div>
     </div>`;
@@ -261,7 +290,7 @@ function compactPositions(slots, gens) {
 
 function pedigreeMarkup() {
   const gens = Math.min(Math.max(state.generations, 2), 10);
-  const slots = ancestorSlots(F.homeId, gens);
+  const slots = ancestorSlots(homeId(), gens);
   const { yMap, leafCount, visible, byGI } = compactPositions(slots, gens);
   const cards = [];
   const lines = [];
@@ -292,10 +321,11 @@ function pedigreeMarkup() {
       lines.push(`<path d="M${px} ${py} H${px + 8} V${cy} H${x}" fill="none" stroke="#cfc6b6"/>`);
     }
   });
-  const extras = [person("harry"), person("richard"), person("stanley"), person("edna")].filter(Boolean);
+  const siblingId = homeId() === "harry" ? "elliott" : "harry";
+  const extras = [person(siblingId), person("richard"), person("stanley"), person("edna")].filter(Boolean);
   const extraY = height + 18;
   extras.forEach((p, i) => {
-    cards.push(`<g class="pedigree-card" role="button" tabindex="0" data-id="${p.id}" transform="translate(${20 + i * 176} ${extraY})"><rect width="168" height="46" rx="8"></rect><text x="10" y="18">${p.name}</text><text class="sub" x="10" y="34">${p.relation}</text></g>`);
+    cards.push(`<g class="pedigree-card" role="button" tabindex="0" data-id="${p.id}" transform="translate(${20 + i * 176} ${extraY})"><rect width="168" height="46" rx="8"></rect><text x="10" y="18">${p.name}</text><text class="sub" x="10" y="34">${relationOf(p)}</text></g>`);
   });
   const width = 20 + gens * colW + 24;
   const svgH = extraY + 64;
@@ -320,7 +350,7 @@ function bindTree() {
   });
   if (state.layout === "pedigree") {
     const wrap = $("view-tree").querySelector(".pedigree-wrap");
-    const homeCard = $("view-tree").querySelector(`.pedigree-card[data-id="${F.homeId}"]`);
+    const homeCard = $("view-tree").querySelector(`.pedigree-card[data-id="${homeId()}"]`);
     if (wrap && homeCard) {
       const wrapBox = wrap.getBoundingClientRect();
       const cardBox = homeCard.getBoundingClientRect();
@@ -379,7 +409,7 @@ function personDrawer(p, tab) {
       <h3>Life events</h3>
       ${(p.events || []).map((e) => `<div class="event" data-id="${p.id}"><div><div class="when">${e.date} · ${F.places[e.place]?.name || ""}</div><strong>${e.title}</strong><div class="meta">${e.detail}</div>${e.source && F.sources[e.source] ? `<div class="cite" data-artifact="${e.source}">Source: ${F.sources[e.source].title}</div>` : ""}</div></div>`).join("")}`;
   } else if (tab === "family") {
-    body = family.map((rel) => `<div class="family-link" data-id="${rel.id}"><div class="avatar">${rel.initials}</div><div><strong>${rel.name}</strong><div class="meta">${rel.relation} · ${dates(rel)}</div></div></div>`).join("") || "<p class='meta'>No further relatives attached.</p>";
+    body = family.map((rel) => `<div class="family-link" data-id="${rel.id}"><div class="avatar">${rel.initials}</div><div><strong>${rel.name}</strong><div class="meta">${relationOf(rel)} · ${dates(rel)}</div></div></div>`).join("") || "<p class='meta'>No further relatives attached.</p>";
   } else if (tab === "sources") {
     body = arts.map((a) => `<div class="source-link" data-artifact="${a.id}"><div><strong>${a.title}</strong><div class="meta">${a.citation}</div>${sourceLink(a)}</div></div>`).join("");
   } else {
@@ -390,7 +420,7 @@ function personDrawer(p, tab) {
       <div>
         <div class="avatar">${p.initials}</div>
         <h2>${p.name}</h2>
-        <div class="meta">${p.relation} · ${dates(p)}</div>
+        <div class="meta">${relationOf(p)} · ${dates(p)}</div>
       </div>
       <button class="icon-btn" id="closeDrawer">×</button>
     </header>
@@ -563,7 +593,7 @@ function openPlace(id) {
     <h2>${pl.name}</h2>
     <div class="meta">${pl.region} · ${pl.years}</div>
     <h3>People & events</h3>
-    ${events.map((e) => `<div class="event" data-id="${e.person.id}"><div class="avatar">${e.person.initials}</div><div><strong>${e.person.name}</strong><div class="meta">${e.person.relation}</div><div>${e.date} · ${e.title}</div><div class="meta">${pl.name}${e.source && F.sources[e.source] ? " · " + F.sources[e.source].title : ""}</div></div></div>`).join("")}`;
+    ${events.map((e) => `<div class="event" data-id="${e.person.id}"><div class="avatar">${e.person.initials}</div><div><strong>${e.person.name}</strong><div class="meta">${relationOf(e.person)}</div><div>${e.date} · ${e.title}</div><div class="meta">${pl.name}${e.source && F.sources[e.source] ? " · " + F.sources[e.source].title : ""}</div></div></div>`).join("")}`;
   $("closePlace").onclick = closePlace;
   drawer.querySelectorAll("[data-id]").forEach((el) => el.onclick = () => openPerson(el.dataset.id));
 }
@@ -605,9 +635,9 @@ function renderSummary() {
         <p>John Walter Calvert, registered Sculcoates June 1915 with mother’s maiden name Poulsom (DRY/113/106), married Vera Greenley at St Columba in 1940.${n("freebmd-jwc1915-birth")}${n("ybmd-calvert-greenley")} Vera was registered Sculcoates September 1916, mother’s maiden name Luckup (SOC/19/362).${n("freebmd-vera-birth")} His father John Walter Calvert senior, Hull June 1883 (MYT/139/448), married Maud Mary Poulsom in 1907; Maud was registered Sculcoates June 1883, daughter of Richard Poulsom and Mary Ann Lundie, who married at Beverley in 1873.${n("freebmd-jwc1883-birth")}${n("freebmd-calvert-poulsom")}${n("freebmd-poulsom-marriage")} The 1891 and 1901 Sculcoates censuses (collections 6598 and 7814) show a three-generation Calvert household headed by John, born about 1824.${n("census-1891")}</p>
         <p>Alfred Francis Greenley, Malton March 1877, married Florence Emma Luckup in Hull in 1904 (SJH/10/159).${n("freebmd-alfred-birth")}${n("ybmd-greenley-luckup")} His parents Richard Greenley and Ann Pickard married at Pickering in 1870; Richard’s parents Francis Greenley and Esther Kitching married at Malton in 1841, and Esther is in the 1841 Old Malton census (collection 8978) with John and Martha Kitching.${n("freebmd-greenley-pickard")}${n("freebmd-greenley-kitching")}${n("census-1841")} Florence’s father William Luckup married Ada Hall in Hull in 1878 (HRO/20/177); Ada’s birth is Hull March 1859 (MYT/41/264), and the 1871 Hull census lists her with Thomas Hall and Jane.${n("ybmd-luckup-hall")}${n("ybmd-ada-birth")}${n("census-1871")} Stabler Luckup and Hannah Craven married at Pocklington in 1857; Henry Lundie and Susanna Gardam married there in 1844.${n("freebmd-stabler-marriage")}${n("freebmd-lundie-gardam")}</p>
 
-        <div class="kicker">Smith · Chapter 6 · Still unknown</div>
-        <h2>Tracey J Smith</h2>
-        <p>In March quarter 1988 Graeme B Tong married Smith in Hull, and Tracey J Smith married Tong on the same page, volume 7 page 792.${n("freebmd-marriage-1988")} Her parents are not attached. Three Yorkshire births of Tracey Jane Smith remain leads only: Holderness 1966, mother’s maiden name Dobbs; Doncaster 1967, Gibbs; Doncaster 1969, Priestland.${n("freebmd-tracey-leads")}</p>
+        <div class="kicker">Smith · Chapter 6 · Keyingham and Hull</div>
+        <h2>Tracey Jane Smith</h2>
+        <p>Tracey Jane Smith was born on 24 October 1966. Her parents, Arthur Smith and Helen Smith, lived in Keyingham.${n("family-tracey")} The only Yorkshire Tracey Jane Smith birth in 1966 is Holderness, December quarter, mother’s maiden name Dobbs, volume 2A page 90.${n("freebmd-tracey-birth-1966")} That Monday falls in the December quarter, so the family date is consistent with the index, which does not give the day. The birth is Probable. Doncaster 1967 and 1969 are excluded by the birth year.${n("freebmd-tracey-leads")} On 3 September 1988 she married Graeme B Tong in Hull; the GRO index records both parties in September 1988, volume 7 page 792.${n("freebmd-marriage-1988")} Her parents are attached as Probable: Arthur E Smith and Helen Dobbs, married at St Michael and All Angels, North Hull, in March 1948.${n("ybmd-smith-dobbs-1948")} Holderness Smith births with mother’s maiden name Dobbs then run from 1949 to 1966.${n("freebmd-smith-dobbs-holderness")} Helen Dobbs’s birth is Probable as Sculcoates March 1929, mother’s maiden name Townend; the other Hull Helen Dobbs, born 1923, married George Griffin in 1941.${n("freebmd-helen-dobbs-births")}${n("ybmd-helen-dobbs-marriages")}${n("freebmd-griffin-dobbs")} Arthur E Smith’s birth is Probable as Hull March 1923, mother’s maiden name Mears.${n("freebmd-arthur-e-smith-birth")} Their own parents are not attached.</p>
 
         <div class="kicker">Tong · Chapter 7 · Leeds and London</div>
         <h2>Two brothers leave Yorkshire</h2>
@@ -640,7 +670,7 @@ function search(q) {
   const panel = $("searchPanel");
   if (!q) { panel.classList.add("hidden"); return; }
   const hits = [
-    ...Object.values(people).filter((p) => (p.name + " " + (p.surname || "") + " " + (p.maiden || "")).toLowerCase().includes(q)).map((p) => ({ type: "person", id: p.id, label: p.name, sub: p.relation })),
+    ...Object.values(people).filter((p) => (p.name + " " + (p.surname || "") + " " + (p.maiden || "")).toLowerCase().includes(q)).map((p) => ({ type: "person", id: p.id, label: p.name, sub: relationOf(p) })),
     ...sourceList.filter((a) => (a.title + a.transcription + a.citation).toLowerCase().includes(q)).map((a) => ({ type: "artifact", id: a.id, label: a.title, sub: a.kind })),
     ...Object.values(F.places).filter((p) => p.name.toLowerCase().includes(q)).map((p) => ({ type: "place", id: p.id, label: p.name, sub: p.region }))
   ].slice(0, 8);
@@ -666,6 +696,8 @@ function toast(msg) {
 
 document.querySelectorAll(".tabs button").forEach((b) => b.onclick = () => setTab(b.dataset.tab));
 $("homeBtn").onclick = () => setTab("tree");
+$("rootSelect").value = state.homeId;
+$("rootSelect").onchange = (e) => { persistHomeId(e.target.value); closeDrawer(); renderTree(); };
 $("layoutSelect").onchange = (e) => { state.layout = e.target.value; renderTree(); };
 $("genSelect").onchange = (e) => { state.generations = Number(e.target.value); renderTree(); };
 $("zoomIn").onclick = () => { state.zoom = Math.min(1.8, state.zoom + 0.1); renderTree(); };

@@ -5868,7 +5868,7 @@ window.FAMILY = {
     "freebmd-suddaby-birth": {
       "url": "https://www.freebmd.org.uk/cgi/search.pl",
       "transcription": "Births, December quarter 1837\nSurname: Tong\nForename: Suddaby\nDistrict: Patrington\nVolume: 23    Page: 57\nMother’s maiden name: blank",
-      "citation": "FreeBMD transcription of the GRO birth index, as recorded in docs/tong-generations-strategy.md, 28 December 2026. The index does not name the parents.",
+      "citation": "FreeBMD transcription of the GRO birth index, searched 28 December 2026. The index does not name the parents.",
       "people": [
         "suddaby_tong"
       ],
@@ -5881,7 +5881,7 @@ window.FAMILY = {
     "ybmd-suddaby-birth": {
       "url": "https://www.yorkshirebmd.org.uk/",
       "transcription": "Births, 1837\nTong, Suddaby\nSub-district: Patrington\nReference: PAT/1/13\nMother’s maiden name: blank",
-      "citation": "Yorkshire BMD local birth index, as recorded in docs/tong-generations-strategy.md, 28 December 2026. The index does not name the parents.",
+      "citation": "Yorkshire BMD local birth index, searched 28 December 2026. The index does not name the parents.",
       "people": [
         "suddaby_tong"
       ],
@@ -5892,9 +5892,9 @@ window.FAMILY = {
       "title": "Yorkshire BMD birth: Suddaby Tong"
     },
     "freecen-1871-tong": {
-      "url": "https://www.freecen.org.uk/",
+      "url": "https://www.freecen.org.uk/search_records/59030b5ae9379091b15df5ff/suddaby-tong-1871-yorkshire-east-riding-skirlaugh-1837-",
       "transcription": "1871 census, Fitling, RG10/4800, folio 39, page 5, schedule 14\nSuddaby Tong, head, married, 34, shoemaker, born Keyingham\nElizabeth Tong, wife, 28, born Northorpe, Lincolnshire\nElizabeth, 7, born Fitling\nMartha, 3, born Fitling\nSushannah, 1, born Fitling\nRobert Hotham, apprentice shoemaker, 17, born Skirlaugh\nHenry Baker, boarder, 23, born Kirton Lindsey",
-      "citation": "FreeCEN transcript of the 1871 census, as recorded in docs/tong-generations-strategy.md, 28 December 2026. Transcript only; the census image has not been read. It does not name Suddaby’s father.",
+      "citation": "FreeCEN transcript of the 1871 census, searched 28 December 2026. Transcript only; the census image has not been read. It does not name Suddaby’s father.",
       "people": [
         "suddaby_tong",
         "elizabeth_baker"

@@ -19,3 +19,11 @@ Lines that reach generation 10 from Elliott are the Tong, Suddaby and Hobson anc
 Each named place on the map shows a licensed photograph and its attribution. Photographs whose licence does not allow reuse stay as links to the public source page.
 
 Street addresses of living people are omitted. Passport, bank and medical files are not used.
+
+## Research notes
+
+These files are research notes. They are not changes to the tree data.
+
+- [Public image matches](docs/family-tree-images.md)
+- [Genealogy skills review](docs/genealogy-skills-review.md)
+- [Tong generations strategy](docs/tong-generations-strategy.md)

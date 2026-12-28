@@ -68,7 +68,7 @@ The proof lines below describe the tree’s own citations. The user has since co
 
 ### Generation 6 — Suddaby Tong
 
-- Person: Suddaby Tong, christened 29 October 1837, Keyingham. Married Elizabeth Baker, December quarter 1862, Patrington district. Buried at Fitling; the tree gives 4 March 1895 from the GEDCOM. Death registered March quarter 1896, Skirlaugh, aged 58.
+- Person: Suddaby Tong, christened 29 October 1837, Keyingham. Married Elizabeth Baker, December quarter 1862, Patrington district. Buried at Fitling according to the GEDCOM; its date of 4 March 1895 is before the registered death, so the tree marks the burial date unresolved. Death registered March quarter 1896, Skirlaugh, aged 58.
 - Father link: David Tong, christened 1799.
 - Tree citation: FreeBMD for the marriage and the death. Christening, burial, and parents are cited only to `alan_tong.GED` @I080@.
 - Proof: the marriage and the 1896 death identify a Suddaby Tong of this age. The parent link is compiled only. The Humbleton stone, reported in the image survey, gives the death as 1 March 1896 and is not a citation on the person record. The GEDCOM burial date is a year earlier than that death. Keyingham was in the Patrington registration district from 1837 to 1937. The tree does not cite a GRO birth for Suddaby.
@@ -123,7 +123,7 @@ A generation above William was not searched, because the links from Suddaby to W
 | Gap | Person | Place tied by a tree event | What is missing |
 | --- | --- | --- | --- |
 | Confirmed by the user; not re-opened | Elliott Tong, Graeme B Tong, Bernard Tong, James Bernard Tong, and George David Tong | Doncaster, Hull, Holderness, Sculcoates, Drypool, Fitling, and Skirlaugh events already on the tree | No further search in this pass. The user confirmed each parent link through to Suddaby Tong. |
-| Father not named by a record read in this pass; burial year on the tree conflicts with the death | Suddaby Tong | Christening, Keyingham, 1837; marriage registered, Patrington, 1862; burial, Fitling; death registered, Skirlaugh, 1896; residence, Fitling, 1871 and 1892 | Keyingham christening naming the father; Patrington marriage certificate naming the father; 1851 Keyingham census household |
+| Father not named by a record read in this pass; GEDCOM burial year conflicts with the death, so the burial date is unresolved | Suddaby Tong | Christening, Keyingham, 1837; marriage registered, Patrington, 1862; burial, Fitling; death registered, Skirlaugh, 1896; residence, Fitling, 1871 and 1892 | Keyingham christening naming the father; Patrington marriage certificate naming the father; 1851 Keyingham census household |
 | Christening naming the father not read | David Tong, 1799 | Christening, Welwick, 1799; marriage and death, Keyingham, 1829 and 1862; residence, Keyingham, 1861 | Welwick baptism naming the parents |
 | Transcript names John and Mary; register image not read | David Tong, 1767 | Christening, Great Limber, 1767; marriage, Welwick, 1794; death registered, Patrington, 1848 | Great Limber register image of the baptism |
 | Baptism naming the father not read; baptism earlier than FreeREG Immingham coverage | John Tong | Christening, Immingham, about 1736; marriage and burial, Keelby, 1760 and 1819 | Immingham baptism naming William |
@@ -137,7 +137,7 @@ These people are on the tree and are not the direct paternal line. Their events 
 - Richard James Tong, brother of Graeme, birth registered Holderness, June quarter 1968, mother’s maiden name Calvert. Agnes M Tong and Aaron Tong are his wife and son, Hull, 1990.
 - Stanley W Tong and Edna Tong, children of James and Elsie, births registered Sculcoates, 1930 and 1932, mother’s maiden name Cook.
 - Cyril Tong, George Fenby Tong, Edith Tong, Joseph W Tong, Harry Tong and Sidney Tong, children of George David Tong and Emily Lickiss, births registered Sculcoates, 1899–1920.
-- Elizabeth Baker, wife of Suddaby. Her birth event is tagged Great Limber. The cited detail says only “about 1843, Lincolnshire,” and her birth place field is empty. Great Limber is not treated here as her proven birthplace. Great Limber stays in the plan because David Tong was christened there and Mary Kerk was buried there.
+- Elizabeth Baker, wife of Suddaby. The GEDCOM says only “about 1843, Lincolnshire,” and the 1871 census gives Northorpe, Lincolnshire. Which Northorpe is unresolved, so her birth event is not tied to a mapped place. Great Limber stays in the plan because David Tong was christened there and Mary Kerk was buried there.
 - Elizabeth Ancock, wife of David Tong of Welwick, christened and buried at Keyingham, 1799 and 1859. Both events are compiled only.
 - Mary Kerk, wife of John Tong, birthplace Great Limber, married at Keelby in 1760, buried at Great Limber on 28 October 1770. The burial is compiled on the tree. FreeREG has the Great Limber burial on that date. The transcript notes that the month was written as 8ber.
 - Ann Smith, wife of William Tong, Immingham, 1734. Unrelated to Tracey Jane Smith.

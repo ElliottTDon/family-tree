@@ -16,4 +16,6 @@ The places map shows county boundaries and town names, and can be zoomed and pan
 
 Lines that reach generation 10 from Elliott are the Tong, Suddaby and Hobson ancestors through James Bernard Tong → George David Tong → Suddaby Tong → David Tong of Welwick → David Tong of Great Limber: William Tong and Ann Smith of Immingham, Sarah Suddaby of Welwick, and William Hopson and Mary Homshaw of Easington. Cook, Jackson and Calvert lines are shorter. Tracey Jane Smith was born on 24 October 1966. The family confirms her parents as Helen Dobbs and Arthur E Smith, and names her father in full as Arthur Edmund Smith. Family information also records the birth of Otto Arthur Tong in Chelsea in the past month, son of Harry James Tong and Alexandra Wink.
 
+Each named place on the map shows a licensed photograph and its attribution. Photographs whose licence does not allow reuse stay as links to the public source page.
+
 Street addresses of living people are omitted. Passport, bank and medical files are not used.

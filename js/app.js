@@ -502,6 +502,34 @@ function showHover(e, label) {
 }
 function hideHover() { const tag = $("hoverTag"); if (tag) tag.remove(); }
 
+function photoMarkup(photo) {
+  if (!photo) return "";
+  return `<figure class="place-photo">
+    <img src="${photo.src}" alt="${photo.caption}" />
+    <figcaption>${photo.caption}. Photo: ${photo.credit}. <a href="${photo.licenceUrl}" target="_blank" rel="noopener">${photo.licence}</a>. <a href="${photo.source}" target="_blank" rel="noopener">Source</a></figcaption>
+  </figure>`;
+}
+
+function personSourceLinks(id) {
+  if (id === "elliott") {
+    return `<h3>Published photograph</h3>
+      <p class="meta">A 2023 London Marathon photograph of Elliott Tong is published with the National World article. The photograph is not reproduced here.</p>
+      <ul class="place-links">
+        <li><a class="ref-link" href="https://www.nationalworld.com/sport/london-marathon-runner-coach-footsteps-calm-4114128" target="_blank" rel="noopener">National World, 21 April 2023</a></li>
+      </ul>`;
+  }
+  if (id === "suddaby_tong" || id === "elizabeth_baker") {
+    return `<h3>Burial churchyard</h3>
+      ${photoMarkup(window.HUMBLETON_CHURCH)}
+      <p class="meta">Suddaby Tong of Fitling and Elizabeth his wife are commemorated on a headstone in St Peter churchyard, Humbleton. The gravestone photograph is not reproduced here.</p>
+      <ul class="place-links">
+        <li><a class="ref-link" href="https://www.genuki.org.uk/big/eng/YKS/ERY/Humbleton/Graveyard" target="_blank" rel="noopener">GENUKI Humbleton churchyard survey</a></li>
+        <li><a class="ref-link" href="https://www.findagrave.com/cemetery/2485101/memorial-search?firstname=Suddaby&amp;lastname=Tong" target="_blank" rel="noopener">Find a Grave, St Peter Churchyard, Humbleton</a></li>
+      </ul>`;
+  }
+  return "";
+}
+
 function openPerson(id) {
   const p = person(id);
   if (!p) return;
@@ -524,6 +552,7 @@ function personDrawer(p, tab) {
   let body = "";
   if (tab === "story") {
     body = `<p class="story">${p.story}</p>
+      ${personSourceLinks(p.id)}
       <h3>Artifacts</h3>
       ${arts.map((a) => `<div class="artifact-row" data-artifact="${a.id}"><div class="thumb">${a.kind}</div><div><strong>${a.title}</strong><div class="meta">${a.year} · ${a.place}</div></div></div>`).join("")}
       <h3>Life events</h3>
@@ -1058,10 +1087,13 @@ function openPlace(id) {
     <header style="display:flex;justify-content:space-between"><div class="meta">${events.length} events</div><button class="icon-btn" id="closePlace">×</button></header>
     <h2>${pl.name}</h2>
     <div class="meta">${pl.region} · ${pl.years}</div>
+    ${photoMarkup(window.PLACE_PHOTOS && window.PLACE_PHOTOS[id])}
+    ${id === "fitling" ? `<h3>Burial churchyard</h3>${photoMarkup(window.HUMBLETON_CHURCH)}<p class="meta">Suddaby Tong of Fitling and Elizabeth his wife are commemorated at St Peter, Humbleton. The gravestone photograph is not reproduced here.</p><ul class="place-links"><li><a class="ref-link" href="https://www.genuki.org.uk/big/eng/YKS/ERY/Humbleton/Graveyard" target="_blank" rel="noopener">GENUKI Humbleton churchyard survey</a></li><li><a class="ref-link" href="https://www.findagrave.com/cemetery/2485101/memorial-search?firstname=Suddaby&amp;lastname=Tong" target="_blank" rel="noopener">Find a Grave, St Peter Churchyard, Humbleton</a></li></ul>` : ""}
     <h3>People & events</h3>
     ${events.map((e) => `<div class="event" data-id="${e.person.id}"><div class="avatar">${e.person.initials}</div><div><strong>${e.person.name}</strong><div class="meta">${relationOf(e.person)}</div><div>${e.date} · ${e.title}</div><div class="meta">${pl.name}${e.source && F.sources[e.source] ? " · " + F.sources[e.source].title : ""}</div></div></div>`).join("")}`;
   $("closePlace").onclick = closePlace;
   drawer.querySelectorAll("[data-id]").forEach((el) => el.onclick = () => openPerson(el.dataset.id));
+  drawer.querySelectorAll(".ref-link, .place-photo a").forEach((el) => el.onclick = (ev) => ev.stopPropagation());
 }
 function closePlace() { $("placeDrawer").classList.add("hidden"); }
 

@@ -1514,8 +1514,8 @@ window.FAMILY = {
         "ybmd-suddaby-birth",
         "freecen-1871-tong"
       ],
-      "notes": "alan_tong.GED @I080@. The GRO death (Mar qtr 1896 Skirlaugh 9d/195, age 58) is a year after the Fitling burial date in the GEDCOM. Neither the 1837 birth indexes nor the 1871 census transcript names his father, so the link to David Tong is not proven.",
-      "story": "Suddaby Tong was christened at Keyingham on 29 October 1837, and his birth was registered in the Patrington district in the December quarter. He married Elizabeth Baker in the Patrington district in the December quarter of 1862. A transcript of the 1871 census lists him as a shoemaker at Fitling with Elizabeth and three children. He was buried at Fitling on 4 March 1895, and his death was registered at Skirlaugh in the March quarter of 1896, aged 58.",
+      "notes": "alan_tong.GED @I080@. The GRO death (Mar qtr 1896 Skirlaugh 9d/195, age 58) is a year after the Fitling burial date in the GEDCOM.",
+      "story": "Suddaby Tong was christened at Keyingham on 29 October 1837. He married Elizabeth Baker in the Patrington district in the December quarter of 1862, was buried at Fitling on 4 March 1895, and his death was registered at Skirlaugh in the March quarter of 1896, aged 58.",
       "birthPlace": "keyingham",
       "birth": "29 Oct 1837",
       "birthYear": 1837,
@@ -1572,7 +1572,7 @@ window.FAMILY = {
         "freebmd-suddaby-marriage",
         "freecen-1871-tong"
       ],
-      "notes": "alan_tong.GED @I102@. Parents not attached. The 1871 census transcript gives her birthplace as Northorpe, Lincolnshire, not Great Limber; the census image has not been read.",
+      "notes": "alan_tong.GED @I102@. Parents not attached.",
       "story": "Elizabeth Baker was born about 1843 in Lincolnshire. She married Suddaby Tong in the Patrington district in 1862.",
       "birthPlace": null,
       "birth": "about 1843",

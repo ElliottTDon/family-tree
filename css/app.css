@@ -377,6 +377,24 @@ button { cursor: pointer; }
   padding: 18px;
 }
 .place-drawer h2 { font-family: var(--serif); font-size: 34px; margin: 8px 0; font-weight: 500; }
+.place-photo { margin: 14px 0 6px; }
+.place-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  background: var(--bg-2);
+}
+.place-photo figcaption {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.place-photo a { color: #5d564c; }
+.place-links { margin: 8px 0 0; padding: 0; list-style: none; }
+.place-links a { color: #5d564c; }
+.drawer .place-photo { margin-top: 16px; }
 
 .summary { overflow: auto; padding: 100px 0 120px; }
 .summary-inner { width: min(720px, calc(100% - 48px)); margin: 0 auto; }

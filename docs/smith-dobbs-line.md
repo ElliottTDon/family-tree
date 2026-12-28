@@ -20,7 +20,7 @@ This pass looked for the ancestors of Arthur Edmund Smith and Helen Dobbs, the p
 Yorkshire BMD has two James Dobbs births in Hull between 1890 and 1910:
 
 - **James Dobbs, 1901, Myton (MYT/13a/457): the probable groom.** A James Dobbs who died in Hull in 1959 aged 57 (PAR/26/465) fits this birth.
-- **James Appleyard Dobbs, 1895, Myton (MYT/197/395): excluded.** Private James Appleyard Dobbs, 10th East Yorkshire Regiment, son of Albert Edward and Charlotte Ann Dobbs of Hull, was killed on 2 August 1916 aged 21 ([CWGC](https://admin.cwgc.org/find-records/find-war-dead/casualty-details/261642/james-appleyard-dobbs)).
+- **James Appleyard Dobbs, 1895, Myton (MYT/197/395): excluded.** Private James Appleyard Dobbs, 10th East Yorkshire Regiment, son of Albert Edward and Charlotte Ann Dobbs of Hull, died on 2 August 1916 aged 21 ([CWGC](https://admin.cwgc.org/find-records/find-war-dead/casualty-details/261642/james-appleyard-dobbs)).
 
 A James W Dobbs was born at Wetherby in 1902. A groom born outside Hull cannot be ruled out from the index.
 

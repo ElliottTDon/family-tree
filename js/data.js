@@ -1028,7 +1028,7 @@ window.FAMILY = {
       "mother": "elsie"
     },
     "george_david_tong": {
-      "death": "Jun quarter 1946",
+      "death": "21 Feb 1946",
       "deathYear": 1946,
       "living": false,
       "maiden": null,
@@ -1088,6 +1088,14 @@ window.FAMILY = {
         },
         {
           "year": 1946,
+          "date": "21 Feb 1946",
+          "place": "holderness",
+          "title": "Death",
+          "detail": "Gravestone in Hedon Cemetery, in the Holderness district: George David Tong died 21 February 1946, aged 74. The death was indexed in the June quarter, one quarter later.",
+          "source": "grave-hedon-tong"
+        },
+        {
+          "year": 1946,
           "date": "Jun quarter 1946",
           "place": "holderness",
           "title": "Death registered",
@@ -1103,10 +1111,11 @@ window.FAMILY = {
         "ybmd-gdt-marriage",
         "census-1911-tong",
         "census-1921-tong",
-        "freebmd-gdt-death"
+        "freebmd-gdt-death",
+        "grave-hedon-tong"
       ],
-      "notes": "alan_tong.GED individual @I107@. The 1911 census indexes the household as Long; the 1921 census restores Tong.",
-      "story": "George David Tong’s birth was registered in Skirlaugh in the December quarter of 1871. He was christened at Fitling on 5 November 1871. He married Emily Lickiss in Sculcoates in the December quarter of 1897, and died in Holderness in the June quarter of 1946, aged 74.",
+      "notes": "alan_tong.GED individual @I107@. The 1911 census indexes the household as Long; the 1921 census restores Tong. The Hedon gravestone gives his death as 21 February 1946. The GRO index has it in the June quarter of 1946; the age, 74, agrees.",
+      "story": "George David Tong’s birth was registered in Skirlaugh in the December quarter of 1871. He was christened at Fitling on 5 November 1871. He married Emily Lickiss in Sculcoates in the December quarter of 1897, and died on 21 February 1946, aged 74, according to his gravestone in Hedon Cemetery. The death was registered in Holderness in the June quarter.",
       "birthPlace": "skirlaugh",
       "birth": "Dec quarter 1871",
       "birthYear": 1871,
@@ -1121,7 +1130,7 @@ window.FAMILY = {
       "mother": "elizabeth_baker"
     },
     "emily_lickiss": {
-      "death": "Jun quarter 1962",
+      "death": "1 Mar 1962",
       "deathYear": 1962,
       "living": false,
       "maiden": "Lickiss",
@@ -1157,6 +1166,14 @@ window.FAMILY = {
         },
         {
           "year": 1962,
+          "date": "1 Mar 1962",
+          "place": "holderness",
+          "title": "Death",
+          "detail": "Gravestone in Hedon Cemetery, in the Holderness district: Emily, wife of George David Tong, died 1 March 1962, aged 87. The death was indexed in the June quarter, one quarter later.",
+          "source": "grave-hedon-tong"
+        },
+        {
+          "year": 1962,
           "date": "Jun quarter 1962",
           "place": "holderness",
           "title": "Death registered",
@@ -1170,10 +1187,11 @@ window.FAMILY = {
         "ybmd-gdt-marriage",
         "census-1911-tong",
         "census-1921-tong",
-        "freebmd-emily-death"
+        "freebmd-emily-death",
+        "grave-hedon-tong"
       ],
-      "notes": "Maiden name Lickiss is on the 1897 marriage index and on Tong births from 1913 onward. Her own parents are not attached.",
-      "story": "Emily Lickiss’s birth was registered in Sculcoates in the September quarter of 1874. She married George David Tong in 1897 and died in Holderness in the June quarter of 1962, aged 87.",
+      "notes": "Maiden name Lickiss is on the 1897 marriage index and on Tong births from 1913 onward. Her own parents are not attached. The Hedon gravestone gives her death as 1 March 1962. The GRO index has it in the June quarter of 1962; the age, 87, agrees.",
+      "story": "Emily Lickiss’s birth was registered in Sculcoates in the September quarter of 1874. She married George David Tong in 1897 and died on 1 March 1962, aged 87, according to the gravestone in Hedon Cemetery. The death was registered in Holderness in the June quarter.",
       "birthPlace": "sculcoates",
       "birth": "Sep quarter 1874",
       "birthYear": 1874,
@@ -1358,11 +1376,13 @@ window.FAMILY = {
       "mother": "emily_lickiss"
     },
     "harry_tong_1918": {
-      "death": null,
-      "deathYear": null,
-      "living": null,
+      "death": "21 Jan 2003",
+      "deathYear": 2003,
+      "living": false,
       "maiden": null,
-      "spouses": [],
+      "spouses": [
+        "gladys_tong_1921"
+      ],
       "children": [],
       "siblings": [
         "cyril_tong",
@@ -1380,13 +1400,22 @@ window.FAMILY = {
           "title": "Birth registered",
           "detail": "FreeBMD: Tong, Harry, MMN Lickiss, Sculcoates, 9d/266.",
           "source": "freebmd-lickiss-children"
+        },
+        {
+          "year": 2003,
+          "date": "21 Jan 2003",
+          "place": null,
+          "title": "Death",
+          "detail": "Gravestone in Hedon Cemetery, in the Holderness district: Harry, husband of Gladys Tong, died 21 January 2003, aged 84.",
+          "source": "grave-hedon-tong"
         }
       ],
       "sources": [
-        "freebmd-lickiss-children"
+        "freebmd-lickiss-children",
+        "grave-hedon-tong"
       ],
-      "notes": "Optional sibling of James. Included in the family drawer only.",
-      "story": "Harry Tong was registered in the Tong–Lickiss family in the Hull area and is a sibling of James Bernard Tong, not an ancestral slot on the fan.",
+      "notes": "Optional sibling of James. Included in the family drawer only. The Hedon gravestone names Harry and Gladys below George David and Emily Tong. It does not state that Harry was their son. He is matched by the shared stone, the forename, and his age: 84 in January 2003 fits a birth registered in the March quarter of 1918.",
+      "story": "Harry Tong was registered in the Tong–Lickiss family in the Hull area and is a sibling of James Bernard Tong, not an ancestral slot on the fan. He died on 21 January 2003, aged 84, and is named with his wife Gladys on the same gravestone in Hedon Cemetery as George David and Emily Tong.",
       "birthPlace": "sculcoates",
       "birth": "Mar quarter 1918",
       "birthYear": 1918,
@@ -1399,6 +1428,42 @@ window.FAMILY = {
       "surname": "Tong",
       "father": "george_david_tong",
       "mother": "emily_lickiss"
+    },
+    "gladys_tong_1921": {
+      "death": "10 Oct 1990",
+      "deathYear": 1990,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "harry_tong_1918"
+      ],
+      "children": [],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1990,
+          "date": "10 Oct 1990",
+          "place": null,
+          "title": "Death",
+          "detail": "Gravestone in Hedon Cemetery, in the Holderness district: Gladys Tong died 10 October 1990, aged 69, \"and her husband Harry\".",
+          "source": "grave-hedon-tong"
+        }
+      ],
+      "sources": [
+        "grave-hedon-tong"
+      ],
+      "notes": "Known only from the Hedon gravestone. Her birth year is worked out from her age, 69, in October 1990. Her maiden name and marriage record have not been found.",
+      "story": "Gladys Tong was the wife of Harry Tong. She died on 10 October 1990, aged 69, and is named on the Tong gravestone in Hedon Cemetery.",
+      "birthPlace": null,
+      "birth": "about 1921",
+      "birthYear": 1921,
+      "id": "gladys_tong_1921",
+      "name": "Gladys Tong",
+      "short": "Gladys",
+      "initials": "GT",
+      "sex": "F",
+      "relation": "2nd great-aunt by marriage",
+      "surname": "Tong"
     },
     "sidney_tong": {
       "death": null,
@@ -5275,6 +5340,22 @@ window.FAMILY = {
       "kind": "Civil registration index",
       "id": "freebmd-emily-death",
       "title": "Death index: Emily Tong"
+    },
+    "grave-hedon-tong": {
+      "url": "https://www.genuki.org.uk/big/eng/YKS/ERY/Hedon/HedonCemetery/Tong0637",
+      "transcription": "In Loving Memory\nGeorge David Tong\nDied 21st Feb 1946, aged 74\nand his wife Emily\nDied 1st March 1962, aged 87.\nGladys Tong\nDied 10th Oct 1990, aged 69\nand her husband Harry\nDied 21st Jan 2003, aged 84.\nRe-united.",
+      "citation": "Gravestone in Hedon Cemetery, photographed by Colin Hinson, 2021, on GENUKI. The photograph is for personal use only, so it is linked and not reproduced here.",
+      "people": [
+        "george_david_tong",
+        "emily_lickiss",
+        "gladys_tong_1921",
+        "harry_tong_1918"
+      ],
+      "place": "Hedon Cemetery",
+      "year": "1946–2003",
+      "kind": "Gravestone",
+      "id": "grave-hedon-tong",
+      "title": "Gravestone: George David, Emily, Gladys and Harry Tong"
     },
     "freebmd-lickiss-children": {
       "url": "https://www.freebmd.org.uk/cgi/search.pl",

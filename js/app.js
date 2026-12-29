@@ -716,7 +716,7 @@ const CONTEXT_TOWNS = [
   { name: "Cambridge", lat: 52.205, lon: 0.122 },
   { name: "Harrogate", lat: 53.992, lon: -1.542 }
 ];
-const DENSE_PLACES = new Set(["sculcoates", "drypool", "holderness", "hessle", "skirlaugh", "fitling", "keyingham", "patrington", "welwick", "easington", "aldbrough", "greatlimber", "keelby", "immingham", "southyorkshire"]);
+const DENSE_PLACES = new Set(["sculcoates", "drypool", "holderness", "hessle", "skirlaugh", "fitling", "keyingham", "patrington", "welwick", "easington", "aldbrough", "greatlimber", "keelby", "immingham", "southyorkshire", "chelsea"]);
 const LABEL_DIRS = [
   [10, 4], [-10, 4], [10, -12], [-10, -12],
   [0, 16], [0, -14], [16, 0], [-16, 0],
@@ -907,7 +907,7 @@ function mapMarkup() {
   const places = shownPlaces().map((pl) => {
     const { x, y } = project(pl.lat, pl.lon);
     return { ...pl, x, y, count: placeEvents(pl.id).length };
-  });
+  }).filter((pl) => pl.id !== "chelsea" || view.k >= 2.05);
   const inv = (1 / view.k).toFixed(4);
   return `
     <div class="map-wrap">

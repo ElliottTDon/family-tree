@@ -108,6 +108,13 @@ window.FAMILY = {
           "title": "JPMorganChase",
           "detail": "VP, Data & AI Product Solutions.",
           "source": "linkedin-elliott"
+        },
+        {
+          "year": 2026,
+          "date": "2026",
+          "place": "london",
+          "title": "Residence",
+          "detail": "Family: lives in London. Area and address omitted."
         }
       ],
       "sources": [
@@ -195,6 +202,13 @@ window.FAMILY = {
           "title": "IHS Markit / S&P Global",
           "detail": "Product roles, later Head of AI Product at S&P Global Energy Horizons.",
           "source": "linkedin-harry"
+        },
+        {
+          "year": 2026,
+          "date": "2026",
+          "place": "london",
+          "title": "Residence",
+          "detail": "Family: lives in London. Area and address omitted."
         },
         {
           "year": 2026,

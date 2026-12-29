@@ -62,6 +62,14 @@ window.FAMILY = {
           "source": "linkedin-elliott"
         },
         {
+          "year": 2018,
+          "date": "2018–2019",
+          "place": "leeds",
+          "title": "Residence",
+          "detail": "Electoral roll: Elliott J Tong listed in Leeds LS6, 2018–19.",
+          "source": "electoral"
+        },
+        {
           "year": 2019,
           "date": "Jul 2019",
           "place": "leeds",
@@ -100,6 +108,13 @@ window.FAMILY = {
           "title": "JPMorganChase",
           "detail": "VP, Data & AI Product Solutions.",
           "source": "linkedin-elliott"
+        },
+        {
+          "year": 2026,
+          "date": "2026",
+          "place": "london",
+          "title": "Residence",
+          "detail": "Family: lives in London. Area and address omitted."
         }
       ],
       "sources": [
@@ -187,6 +202,13 @@ window.FAMILY = {
           "title": "IHS Markit / S&P Global",
           "detail": "Product roles, later Head of AI Product at S&P Global Energy Horizons.",
           "source": "linkedin-harry"
+        },
+        {
+          "year": 2026,
+          "date": "2026",
+          "place": "london",
+          "title": "Residence",
+          "detail": "Family: lives in London. Area and address omitted."
         },
         {
           "year": 2026,
@@ -306,7 +328,7 @@ window.FAMILY = {
           "year": 1966,
           "date": "Family",
           "place": "keyingham",
-          "title": "Keyingham",
+          "title": "Residence",
           "detail": "Family: Arthur Edmund Smith and Helen Smith lived in Keyingham. Street address omitted.",
           "source": "family-tracey"
         },
@@ -390,7 +412,7 @@ window.FAMILY = {
           "year": 1966,
           "date": "Family",
           "place": "keyingham",
-          "title": "Keyingham",
+          "title": "Residence",
           "detail": "Family: Arthur Edmund Smith and Helen Smith lived in Keyingham. Street address omitted.",
           "source": "family-tracey"
         }
@@ -450,7 +472,7 @@ window.FAMILY = {
           "year": 1966,
           "date": "Family",
           "place": "keyingham",
-          "title": "Keyingham",
+          "title": "Residence",
           "detail": "Family: Arthur Edmund Smith and Helen Smith lived in Keyingham. Street address omitted.",
           "source": "family-tracey"
         }
@@ -1204,9 +1226,9 @@ window.FAMILY = {
         {
           "year": 1899,
           "date": "Sep quarter 1899",
-          "place": "sculcoates",
+          "place": "drypool",
           "title": "Birth registered",
-          "detail": "FreeBMD: Tong, Cyril, Sculcoates, 9d/203. Yorkshire BMD DRY/72/184.",
+          "detail": "FreeBMD: Tong, Cyril, Sculcoates, 9d/203. Yorkshire BMD: Drypool sub-district, DRY/72/184.",
           "source": "freebmd-lickiss-children"
         }
       ],
@@ -1215,7 +1237,7 @@ window.FAMILY = {
       ],
       "notes": "Optional sibling of James. Included in the family drawer only.",
       "story": "Cyril Tong was registered in the Tong–Lickiss family in the Hull area and is a sibling of James Bernard Tong, not an ancestral slot on the fan.",
-      "birthPlace": "sculcoates",
+      "birthPlace": "drypool",
       "birth": "Sep quarter 1899",
       "birthYear": 1899,
       "id": "cyril_tong",
@@ -1751,7 +1773,7 @@ window.FAMILY = {
         {
           "year": 1859,
           "date": "18 Jan 1859",
-          "place": "welwick",
+          "place": null,
           "title": "Death",
           "detail": "Died 18 January 1859. alan_tong.GED @I303@.",
           "source": "alan-tong-ged"
@@ -1805,6 +1827,13 @@ window.FAMILY = {
           "source": "alan-tong-ged"
         },
         {
+          "year": 1760,
+          "date": "1760–1819",
+          "place": "keelby",
+          "title": "Residence",
+          "detail": "FreeREG transcripts give him as of Keelby at his marriage in 1760, and his abode as Keelby at his burial in 1819. The register images have not been read."
+        },
+        {
           "year": 1819,
           "date": "7 May 1819",
           "place": "keelby",
@@ -1848,7 +1877,7 @@ window.FAMILY = {
         {
           "year": 1740,
           "date": "about 1740",
-          "place": "greatlimber",
+          "place": null,
           "title": "Birth",
           "detail": "Born about 1740. alan_tong.GED @I175@.",
           "source": "alan-tong-ged"
@@ -1875,7 +1904,7 @@ window.FAMILY = {
       ],
       "notes": "alan_tong.GED @I175@. Parents not attached.",
       "story": "Mary Kerk was born about 1740, married John Tong at Keelby in 1760, and was buried at Great Limber on 28 October 1770.",
-      "birthPlace": "greatlimber",
+      "birthPlace": null,
       "birth": "about 1740",
       "birthYear": 1740,
       "id": "mary_kerk",
@@ -2073,7 +2102,7 @@ window.FAMILY = {
         {
           "year": 1715,
           "date": "about 1715",
-          "place": "welwick",
+          "place": null,
           "title": "Birth",
           "detail": "Born about 1715. alan_tong.GED @I213@.",
           "source": "alan-tong-ged"
@@ -2092,7 +2121,7 @@ window.FAMILY = {
       ],
       "notes": "alan_tong.GED @I213@. No husband is attached on this fan.",
       "story": "Sarah Suddaby was born about 1715 and buried at Welwick on 23 March 1768. She is named as the mother of William Suddaby.",
-      "birthPlace": "welwick",
+      "birthPlace": null,
       "birth": "about 1715",
       "birthYear": 1715,
       "id": "sarah_suddaby_1715",
@@ -2181,7 +2210,7 @@ window.FAMILY = {
         {
           "year": 1694,
           "date": "about 1694",
-          "place": "easington",
+          "place": null,
           "title": "Birth",
           "detail": "Born about 1694. alan_tong.GED @I207@.",
           "source": "alan-tong-ged"
@@ -2200,7 +2229,7 @@ window.FAMILY = {
       ],
       "notes": "alan_tong.GED @I207@. Parents not attached.",
       "story": "Mary Homshaw was born about 1694 and married William Hopson at Easington in 1734.",
-      "birthPlace": "easington",
+      "birthPlace": null,
       "birth": "about 1694",
       "birthYear": 1694,
       "id": "mary_homshaw",
@@ -2450,7 +2479,7 @@ window.FAMILY = {
         {
           "year": 1858,
           "date": "about 1858",
-          "place": "greatlimber",
+          "place": null,
           "title": "Birth",
           "detail": "Born about 1858, Lincolnshire.",
           "source": "census-1881"
@@ -2471,7 +2500,7 @@ window.FAMILY = {
       ],
       "notes": "Parents not attached. Lincolnshire birthplace is from census indexing, not a certificate.",
       "story": "James Jackson was born about 1858 in Lincolnshire and married Eliza Ward in Hull in the June quarter of 1876.",
-      "birthPlace": "greatlimber",
+      "birthPlace": null,
       "birth": "about 1858",
       "birthYear": 1858,
       "id": "james_jackson",
@@ -2498,7 +2527,7 @@ window.FAMILY = {
         {
           "year": 1855,
           "date": "about 1855",
-          "place": "hull",
+          "place": null,
           "title": "Birth",
           "detail": "Born about 1855, Durham. Place of later marriage and children’s registrations is Hull.",
           "source": "census-1881"
@@ -2519,7 +2548,7 @@ window.FAMILY = {
       ],
       "notes": "Parents not attached. Durham birthplace is from census indexing.",
       "story": "Eliza Ward was born about 1855 in Durham and married James Jackson in Hull in 1876.",
-      "birthPlace": "hull",
+      "birthPlace": null,
       "birth": "about 1855",
       "birthYear": 1855,
       "id": "eliza_ward",
@@ -2546,7 +2575,7 @@ window.FAMILY = {
         {
           "year": 1815,
           "date": "about 1815",
-          "place": "hull",
+          "place": null,
           "title": "Birth",
           "detail": "Born about 1815.",
           "source": "census-1851-cook"
@@ -2565,7 +2594,7 @@ window.FAMILY = {
       ],
       "notes": "Further Cook ancestry is not attached.",
       "story": "George Cook, born about 1815, heads the 1851 Hull census household with Mary Cook and their son Edward.",
-      "birthPlace": "hull",
+      "birthPlace": null,
       "birth": "about 1815",
       "birthYear": 1815,
       "id": "george_cook_1815",
@@ -2592,7 +2621,7 @@ window.FAMILY = {
         {
           "year": 1813,
           "date": "about 1813",
-          "place": "hull",
+          "place": null,
           "title": "Birth",
           "detail": "Born about 1813.",
           "source": "census-1851-cook"
@@ -2611,7 +2640,7 @@ window.FAMILY = {
       ],
       "notes": "Maiden name not recovered from the census index.",
       "story": "Mary Cook, born about 1813, appears with George Cook in the 1851 Hull census.",
-      "birthPlace": "hull",
+      "birthPlace": null,
       "birth": "about 1813",
       "birthYear": 1813,
       "id": "mary_cook_1813",
@@ -2639,7 +2668,7 @@ window.FAMILY = {
         {
           "year": 1915,
           "date": "Jun quarter 1915",
-          "place": "sculcoates",
+          "place": "drypool",
           "title": "Birth registered",
           "detail": "FreeBMD: Calvert, John W, MMN Poulsom, Sculcoates, volume 9d page 374. Yorkshire BMD DRY/113/106.",
           "source": "freebmd-jwc1915-birth"
@@ -2661,7 +2690,7 @@ window.FAMILY = {
       ],
       "notes": "Yorkshire BMD DRY/113/106. Living status not asserted.",
       "story": "John Walter Calvert’s birth was registered in Sculcoates in the June quarter of 1915, mother’s maiden name Poulsom. He married Vera Greenley at St Columba, Hull, in the June quarter of 1940.",
-      "birthPlace": "sculcoates",
+      "birthPlace": "drypool",
       "birth": "Jun quarter 1915",
       "birthYear": 1915,
       "id": "john_calvert_1915",
@@ -2979,7 +3008,7 @@ window.FAMILY = {
         {
           "year": 1852,
           "date": "about 1852",
-          "place": "sculcoates",
+          "place": null,
           "title": "Birth",
           "detail": "Born about 1852.",
           "source": "census-1891"
@@ -3007,7 +3036,7 @@ window.FAMILY = {
       ],
       "notes": "Jane’s maiden name is not recovered. Father John Calvert born about 1824.",
       "story": "William Calvert, born about 1852, appears with Jane and with his father John in the 1891 and 1901 Sculcoates censuses, a three-generation household.",
-      "birthPlace": "sculcoates",
+      "birthPlace": null,
       "birth": "about 1852",
       "birthYear": 1852,
       "id": "william_calvert_1852",
@@ -3036,7 +3065,7 @@ window.FAMILY = {
         {
           "year": 1852,
           "date": "about 1852",
-          "place": "sculcoates",
+          "place": null,
           "title": "Birth",
           "detail": "Born about 1852.",
           "source": "census-1891"
@@ -3056,7 +3085,7 @@ window.FAMILY = {
       ],
       "notes": "Maiden name not recovered from the census indexes.",
       "story": "Jane Calvert, born about 1852, appears with William Calvert in the 1891 and 1901 Sculcoates censuses.",
-      "birthPlace": "sculcoates",
+      "birthPlace": null,
       "birth": "about 1852",
       "birthYear": 1852,
       "id": "jane_calvert_1852",
@@ -3239,7 +3268,7 @@ window.FAMILY = {
         {
           "year": 1860,
           "date": "about 1860",
-          "place": "hull",
+          "place": null,
           "title": "Birth",
           "detail": "Born about 1860.",
           "source": "census-1871"
@@ -3260,7 +3289,7 @@ window.FAMILY = {
       ],
       "notes": "Yorkshire BMD HRO/20/177.",
       "story": "William Luckup married Ada Hall in Hull in the March quarter of 1878. His parents are Stabler Luckup and Hannah Craven.",
-      "birthPlace": "hull",
+      "birthPlace": null,
       "birth": "about 1860",
       "birthYear": 1860,
       "id": "william_luckup_1860",
@@ -3346,7 +3375,7 @@ window.FAMILY = {
         {
           "year": 1824,
           "date": "about 1824",
-          "place": "sculcoates",
+          "place": null,
           "title": "Birth",
           "detail": "Born about 1824.",
           "source": "census-1891"
@@ -3374,7 +3403,7 @@ window.FAMILY = {
       ],
       "notes": "Wife not recovered from the census indexes. No earlier Calvert generation is attached.",
       "story": "John Calvert, born about 1824, is the senior man in the 1891 and 1901 Sculcoates three-generation Calvert household.",
-      "birthPlace": "sculcoates",
+      "birthPlace": null,
       "birth": "about 1824",
       "birthYear": 1824,
       "id": "john_calvert_1824",
@@ -3955,7 +3984,7 @@ window.FAMILY = {
         {
           "year": 1796,
           "date": "about 1796",
-          "place": "pocklington",
+          "place": null,
           "title": "Birth",
           "detail": "Born about 1796.",
           "source": "census-1841"
@@ -3974,7 +4003,7 @@ window.FAMILY = {
       ],
       "notes": "Gen 8 from Elliott. 1841 England Census, collection 8978.",
       "story": "William Luckup, born about 1796, appears with Mary Luckup in the 1841 census as the parents of Stabler Luckup.",
-      "birthPlace": "pocklington",
+      "birthPlace": null,
       "birth": "about 1796",
       "birthYear": 1796,
       "id": "william_luckup_1796",
@@ -4001,7 +4030,7 @@ window.FAMILY = {
         {
           "year": 1800,
           "date": "about 1800",
-          "place": "pocklington",
+          "place": null,
           "title": "Birth",
           "detail": "Born about 1800.",
           "source": "census-1841"
@@ -4020,7 +4049,7 @@ window.FAMILY = {
       ],
       "notes": "Maiden name not recovered.",
       "story": "Mary Luckup, born about 1800, appears with William Luckup in the 1841 census.",
-      "birthPlace": "pocklington",
+      "birthPlace": null,
       "birth": "about 1800",
       "birthYear": 1800,
       "id": "mary_luckup_1800",
@@ -4155,7 +4184,7 @@ window.FAMILY = {
       "region": "East Yorkshire",
       "lat": 53.751,
       "lon": -0.318,
-      "years": "1915–1929"
+      "years": "1899–1929"
     },
     "leeds": {
       "id": "leeds",

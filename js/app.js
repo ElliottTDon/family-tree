@@ -660,6 +660,13 @@ function placeEvents(placeId) {
   return allEvents().filter((e) => e.place === placeId);
 }
 
+// A place is shown only if a record has someone born, living or dying there.
+// An infant christening counts as a birth. A marriage, burial, job or race does not count.
+const LIFE_EVENT = /^(birth|christening|baptism|death|residence)\b|census|1939 register|household/i;
+function shownPlaces() {
+  return Object.values(F.places).filter((pl) => placeEvents(pl.id).some((e) => LIFE_EVENT.test(e.title)));
+}
+
 const MAP = { lon0: -2.95, lon1: 1.15, lat0: 51.05, lat1: 54.45, w: 1000, h: 700 };
 const COUNTY_FILL = {
   "East Riding of Yorkshire": "#efe4cc",
@@ -709,7 +716,7 @@ const CONTEXT_TOWNS = [
   { name: "Cambridge", lat: 52.205, lon: 0.122 },
   { name: "Harrogate", lat: 53.992, lon: -1.542 }
 ];
-const DENSE_PLACES = new Set(["sculcoates", "drypool", "holderness", "hessle", "skirlaugh", "fitling", "keyingham", "patrington", "welwick", "easington", "aldbrough", "greatlimber", "keelby", "immingham", "southyorkshire", "chelsea"]);
+const DENSE_PLACES = new Set(["sculcoates", "drypool", "holderness", "hessle", "skirlaugh", "fitling", "keyingham", "patrington", "welwick", "easington", "aldbrough", "greatlimber", "keelby", "immingham", "southyorkshire"]);
 const LABEL_DIRS = [
   [10, 4], [-10, 4], [10, -12], [-10, -12],
   [0, 16], [0, -14], [16, 0], [-16, 0],
@@ -796,7 +803,7 @@ function layoutMapLabels(view) {
   const labels = [];
   const addBox = (box) => placed.push(box);
 
-  const family = Object.values(F.places).map((pl) => {
+  const family = shownPlaces().map((pl) => {
     const { x, y } = project(pl.lat, pl.lon);
     return { ...pl, x, y, count: placeEvents(pl.id).length, priority: 2 };
   }).sort((a, b) => b.count - a.count);
@@ -897,10 +904,10 @@ function mapMarkup() {
   const view = state.mapView || defaultMapView();
   const counties = (window.MAP_GEO && window.MAP_GEO.counties) || [];
   const labels = layoutMapLabels(view);
-  const places = Object.values(F.places).map((pl) => {
+  const places = shownPlaces().map((pl) => {
     const { x, y } = project(pl.lat, pl.lon);
     return { ...pl, x, y, count: placeEvents(pl.id).length };
-  }).filter((pl) => pl.id !== "chelsea" || view.k >= 2.05);
+  });
   const inv = (1 / view.k).toFixed(4);
   return `
     <div class="map-wrap">
@@ -1170,7 +1177,7 @@ function search(q) {
   const hits = [
     ...Object.values(people).filter((p) => (p.name + " " + (p.surname || "") + " " + (p.maiden || "")).toLowerCase().includes(q)).map((p) => ({ type: "person", id: p.id, label: p.name, sub: relationOf(p) })),
     ...sourceList.filter((a) => (a.title + a.transcription + a.citation).toLowerCase().includes(q)).map((a) => ({ type: "artifact", id: a.id, label: a.title, sub: a.kind })),
-    ...Object.values(F.places).filter((p) => p.name.toLowerCase().includes(q)).map((p) => ({ type: "place", id: p.id, label: p.name, sub: p.region }))
+    ...shownPlaces().filter((p) => p.name.toLowerCase().includes(q)).map((p) => ({ type: "place", id: p.id, label: p.name, sub: p.region }))
   ].slice(0, 8);
   panel.classList.remove("hidden");
   panel.innerHTML = hits.map((h) => `<button data-type="${h.type}" data-id="${h.id}"><strong>${h.label}</strong><div class="meta">${h.sub}</div></button>`).join("") || "<div class='meta' style='padding:10px'>No matches</div>";

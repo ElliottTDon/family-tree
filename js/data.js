@@ -1552,12 +1552,28 @@ window.FAMILY = {
           "source": "alan-tong-ged"
         },
         {
+          "year": 1837,
+          "date": "Dec quarter 1837",
+          "place": "patrington",
+          "title": "Birth registered",
+          "detail": "FreeBMD: Tong, Suddaby, Patrington, volume 23 page 57. Yorkshire BMD: PAT/1/13. Mother’s maiden name blank in both.",
+          "source": "freebmd-suddaby-birth"
+        },
+        {
           "year": 1862,
           "date": "Dec quarter 1862",
           "place": "patrington",
           "title": "Marriage",
           "detail": "FreeBMD: Tong, Suddaby / Baker, Elizabeth, Patrington, volume 9d page 466.",
           "source": "freebmd-suddaby-marriage"
+        },
+        {
+          "year": 1871,
+          "date": "1871",
+          "place": "fitling",
+          "title": "1871 census",
+          "detail": "FreeCEN transcript: head, married, aged 34, shoemaker, born Keyingham, with wife Elizabeth, 28, and children Elizabeth, 7, Martha, 3, and Sushannah, 1, at Fitling. RG10/4800, folio 39, page 5.",
+          "source": "freecen-1871-tong"
         },
         {
           "year": 1895,
@@ -1580,7 +1596,10 @@ window.FAMILY = {
         "alan-tong-ged",
         "tongefamily-alan",
         "freebmd-suddaby-marriage",
-        "freebmd-suddaby-death"
+        "freebmd-suddaby-death",
+        "freebmd-suddaby-birth",
+        "ybmd-suddaby-birth",
+        "freecen-1871-tong"
       ],
       "notes": "alan_tong.GED @I080@. The GRO death (Mar qtr 1896 Skirlaugh 9d/195, age 58) is a year after the Fitling burial date in the GEDCOM.",
       "story": "Suddaby Tong was christened at Keyingham on 29 October 1837. He married Elizabeth Baker in the Patrington district in the December quarter of 1862, was buried at Fitling on 4 March 1895, and his death was registered at Skirlaugh in the March quarter of 1896, aged 58.",
@@ -1625,11 +1644,20 @@ window.FAMILY = {
           "title": "Marriage",
           "detail": "FreeBMD: Baker, Elizabeth / Tong, Suddaby, Patrington, 9d/466.",
           "source": "freebmd-suddaby-marriage"
+        },
+        {
+          "year": 1871,
+          "date": "1871",
+          "place": "fitling",
+          "title": "1871 census",
+          "detail": "FreeCEN transcript: wife of Suddaby Tong, aged 28, born Northorpe, Lincolnshire, at Fitling. RG10/4800, folio 39, page 5.",
+          "source": "freecen-1871-tong"
         }
       ],
       "sources": [
         "alan-tong-ged",
-        "freebmd-suddaby-marriage"
+        "freebmd-suddaby-marriage",
+        "freecen-1871-tong"
       ],
       "notes": "alan_tong.GED @I102@. Parents not attached.",
       "story": "Elizabeth Baker was born about 1843 in Lincolnshire. She married Suddaby Tong in the Patrington district in 1862.",
@@ -1766,8 +1794,8 @@ window.FAMILY = {
           "date": "26 Mar 1767",
           "place": "greatlimber",
           "title": "Christening",
-          "detail": "Christened 26 March 1767, Great Limber, Lincolnshire. alan_tong.GED @I302@.",
-          "source": "alan-tong-ged"
+          "detail": "FreeREG transcript: baptised 26 March 1767, St Peter, Great Limber, Lincolnshire, father John, mother Mary. Same date in alan_tong.GED @I302@.",
+          "source": "freereg-david1767-baptism"
         },
         {
           "year": 1794,
@@ -1789,9 +1817,10 @@ window.FAMILY = {
       "sources": [
         "alan-tong-ged",
         "tongefamily-alan",
-        "freebmd-david1767-death"
+        "freebmd-david1767-death",
+        "freereg-david1767-baptism"
       ],
-      "notes": "alan_tong.GED @I302@. This is the Humber crossing: Lincolnshire (Great Limber, Keelby, Immingham) into the East Riding (Welwick, Keyingham).",
+      "notes": "alan_tong.GED @I302@. This is the Humber crossing: Lincolnshire (Great Limber, Keelby, Immingham) into the East Riding (Welwick, Keyingham). The FreeREG baptism names his father John and mother Mary, but it is a transcript and has not been checked on the register image. No record read so far ties that John to the John Tong of the Keelby marriage and burial, so the parent link is not confirmed.",
       "story": "David Tong was christened at Great Limber, Lincolnshire, on 26 March 1767. He married Sarah Suddaby at Welwick on 31 August 1794, died on 12 June 1848, and his death was registered at Patrington in the June quarter of 1848.",
       "birthPlace": "greatlimber",
       "birth": "26 Mar 1767",
@@ -1888,8 +1917,8 @@ window.FAMILY = {
           "date": "25 Nov 1760",
           "place": "keelby",
           "title": "Marriage",
-          "detail": "Married Mary Kerk, 25 November 1760, Keelby, after banns 19 Oct, 2 Nov and 16 Nov 1760.",
-          "source": "alan-tong-ged"
+          "detail": "FreeREG transcript: married Mary Kerk, 25 November 1760, St Bartholomew, Keelby, both of Keelby. alan_tong.GED adds banns on 19 Oct, 2 Nov and 16 Nov 1760.",
+          "source": "freereg-tong-kerk-marriage"
         },
         {
           "year": 1760,
@@ -1903,15 +1932,18 @@ window.FAMILY = {
           "date": "7 May 1819",
           "place": "keelby",
           "title": "Burial",
-          "detail": "Buried 7 May 1819, Keelby. alan_tong.GED @I132@.",
-          "source": "alan-tong-ged"
+          "detail": "FreeREG transcript: buried 7 May 1819, St Bartholomew, Keelby, aged 83, abode Keelby. Same date in alan_tong.GED @I132@.",
+          "source": "freereg-john-burial"
         }
       ],
       "sources": [
         "alan-tong-ged",
-        "tongefamily-alan"
+        "tongefamily-alan",
+        "freereg-david1767-baptism",
+        "freereg-tong-kerk-marriage",
+        "freereg-john-burial"
       ],
-      "notes": "alan_tong.GED @I132@. After Mary Kerk’s burial in 1770 he later married Thomasin Willerton; that second marriage is not on the ancestral fan.",
+      "notes": "alan_tong.GED @I132@. After Mary Kerk’s burial in 1770 he later married Thomasin Willerton; that second marriage is not on the ancestral fan. The Keelby marriage and burial are FreeREG transcripts, not register images. Age 83 at burial fits a birth about 1736. Neither entry names his father, so the link to William Tong is not proven.",
       "story": "John Tong was christened about 1736 at Immingham. Banns with Mary Kerk were called at Keelby on 19 October, 2 November and 16 November 1760; they married there on 25 November 1760. He was buried at Keelby on 7 May 1819.",
       "birthPlace": "immingham",
       "birth": "about 1736",
@@ -1952,8 +1984,8 @@ window.FAMILY = {
           "date": "25 Nov 1760",
           "place": "keelby",
           "title": "Marriage",
-          "detail": "Married John Tong, 25 November 1760, Keelby.",
-          "source": "alan-tong-ged"
+          "detail": "FreeREG transcript: married John Tong, 25 November 1760, St Bartholomew, Keelby, both of Keelby.",
+          "source": "freereg-tong-kerk-marriage"
         },
         {
           "year": 1770,
@@ -1965,9 +1997,11 @@ window.FAMILY = {
         }
       ],
       "sources": [
-        "alan-tong-ged"
+        "alan-tong-ged",
+        "freereg-david1767-baptism",
+        "freereg-tong-kerk-marriage"
       ],
-      "notes": "alan_tong.GED @I175@. Parents not attached.",
+      "notes": "alan_tong.GED @I175@. Parents not attached. The Keelby marriage is a FreeREG transcript, not a register image.",
       "story": "Mary Kerk was born about 1740, married John Tong at Keelby in 1760, and was buried at Great Limber on 28 October 1770.",
       "birthPlace": null,
       "birth": "about 1740",
@@ -5898,6 +5932,88 @@ window.FAMILY = {
       "kind": "Civil registration index",
       "id": "freebmd-stabler-marriage",
       "title": "Marriage index: Stabler Luckup and Hannah Craven"
+    },
+    "freereg-david1767-baptism": {
+      "url": "https://www.freereg.org.uk/search_records/5f15fbc5f493fd147f0dc8fc/david-tong-baptism-lincolnshire-great-limber-1767-03-26",
+      "transcription": "Baptism, St Peter, Great Limber, Lincolnshire\nDate: 26 Mar 1767\nForename: David\nFather: John Tong\nMother: Mary",
+      "citation": "FreeREG transcript of the Great Limber parish register, file line 1774. Transcript only; the register image has not been read. It does not give the parents’ abode or the mother’s maiden name, so it does not prove that they are the John Tong and Mary Kerk of the Keelby marriage.",
+      "people": [
+        "david_tong_1767",
+        "john_tong_1736",
+        "mary_kerk"
+      ],
+      "place": "Great Limber",
+      "year": "1767",
+      "kind": "Parish register transcript",
+      "id": "freereg-david1767-baptism",
+      "title": "Baptism transcript: David Tong, Great Limber 1767"
+    },
+    "freereg-tong-kerk-marriage": {
+      "url": "https://www.freereg.org.uk/search_records/68421f74865574f30516fce9/john-tong-mary-kerk-marriage-lincolnshire-keelby-1760-11-25",
+      "transcription": "Marriage, St Bartholomew, Keelby, Lincolnshire, entry 13\nDate: 25 Nov 1760\nGroom: John Tong, of Keelby\nBride: Mary Kerk, of Keelby\nWitnesses: Jos Barkworth; Tho Tussling?",
+      "citation": "FreeREG transcript of the Keelby parish register. Transcript only; the register image has not been read. It does not name either party’s father.",
+      "people": [
+        "john_tong_1736",
+        "mary_kerk"
+      ],
+      "place": "Keelby",
+      "year": "1760",
+      "kind": "Parish register transcript",
+      "id": "freereg-tong-kerk-marriage",
+      "title": "Marriage transcript: John Tong and Mary Kerk, Keelby 1760"
+    },
+    "freereg-john-burial": {
+      "url": "https://www.freereg.org.uk/search_records/68421eff865574f30516da6e/john-tong-burial-lincolnshire-keelby-1819-05-07",
+      "transcription": "Burial, St Bartholomew, Keelby, Lincolnshire, entry 031\nDate: 7 May 1819\nName: John Tong\nAge: 83\nAbode: Keelby",
+      "citation": "FreeREG transcript of the Keelby parish register. Transcript only; the register image has not been read. It does not name his father.",
+      "people": [
+        "john_tong_1736"
+      ],
+      "place": "Keelby",
+      "year": "1819",
+      "kind": "Parish register transcript",
+      "id": "freereg-john-burial",
+      "title": "Burial transcript: John Tong, Keelby 1819"
+    },
+    "freebmd-suddaby-birth": {
+      "url": "https://www.freebmd.org.uk/cgi/search.pl",
+      "transcription": "Births, December quarter 1837\nSurname: Tong\nForename: Suddaby\nDistrict: Patrington\nVolume: 23    Page: 57\nMother’s maiden name: blank",
+      "citation": "FreeBMD transcription of the GRO birth index, searched 28 December 2026. The index does not name the parents.",
+      "people": [
+        "suddaby_tong"
+      ],
+      "place": "Patrington",
+      "year": "1837",
+      "kind": "Civil registration index",
+      "id": "freebmd-suddaby-birth",
+      "title": "Birth index: Suddaby Tong"
+    },
+    "ybmd-suddaby-birth": {
+      "url": "https://www.yorkshirebmd.org.uk/",
+      "transcription": "Births, 1837\nTong, Suddaby\nSub-district: Patrington\nReference: PAT/1/13\nMother’s maiden name: blank",
+      "citation": "Yorkshire BMD local birth index, searched 28 December 2026. The index does not name the parents.",
+      "people": [
+        "suddaby_tong"
+      ],
+      "place": "Patrington",
+      "year": "1837",
+      "kind": "Local civil registration index",
+      "id": "ybmd-suddaby-birth",
+      "title": "Yorkshire BMD birth: Suddaby Tong"
+    },
+    "freecen-1871-tong": {
+      "url": "https://www.freecen.org.uk/search_records/59030b5ae9379091b15df5ff/suddaby-tong-1871-yorkshire-east-riding-skirlaugh-1837-",
+      "transcription": "1871 census, Fitling, RG10/4800, folio 39, page 5, schedule 14\nSuddaby Tong, head, married, 34, shoemaker, born Keyingham\nElizabeth Tong, wife, 28, born Northorpe, Lincolnshire\nElizabeth, 7, born Fitling\nMartha, 3, born Fitling\nSushannah, 1, born Fitling\nRobert Hotham, apprentice shoemaker, 17, born Skirlaugh\nHenry Baker, boarder, 23, born Kirton Lindsey",
+      "citation": "FreeCEN transcript of the 1871 census, searched 28 December 2026. Transcript only; the census image has not been read. It does not name Suddaby’s father.",
+      "people": [
+        "suddaby_tong",
+        "elizabeth_baker"
+      ],
+      "place": "Fitling",
+      "year": "1871",
+      "kind": "Census transcript",
+      "id": "freecen-1871-tong",
+      "title": "1871 census transcript: Suddaby Tong household, Fitling"
     }
   },
   "researchGaps": [
@@ -5910,6 +6026,7 @@ window.FAMILY = {
     "Several generation-7+ maiden names are still unknown: Jane Calvert (b. about 1852), Mary Cook (b. about 1813), Lydia Lundie, Susanna Gardam senior, Martha Kitching, Mary Luckup (b. about 1800), and Ann Pickard’s parents.",
     "William Suddaby’s father is not named in alan_tong.GED; only his mother Sarah Suddaby (@I213@) is attached.",
     "Robert Hobson, Hannah Clark, Michaell Clarke and Hannah Brown sit beyond the ten-generation fan and are cited only in William Hopson’s notes.",
-    "Civil-registration certificates have not been ordered. Parish dates for the Lincolnshire and Holderness Tongs follow alan_tong.GED and tongefamily.info, cross-checked against GRO indexes where an event was civil-registered."
+    "Civil-registration certificates have not been ordered. Parish dates for the Lincolnshire and Holderness Tongs follow alan_tong.GED and tongefamily.info, cross-checked against GRO indexes where an event was civil-registered. The 1767 Great Limber baptism and the Keelby marriage and burial are also cited to FreeREG transcripts.",
+    "Three Tong parent links are not proven by a record that names the father: Suddaby Tong to David Tong (christened 1799), that David to David Tong (christened 1767), and John Tong to William Tong. The link from David (christened 1767) to John rests on an unchecked FreeREG transcript."
   ]
 };

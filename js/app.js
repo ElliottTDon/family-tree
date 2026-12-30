@@ -877,10 +877,23 @@ function mapViewBox(view) {
   return `${(view.cx - w / 2).toFixed(2)} ${(view.cy - h / 2).toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)}`;
 }
 
-function mapUnitsPerPx(view) {
-  const wrap = document.querySelector(".map-wrap");
-  const width = wrap ? wrap.clientWidth : 1000;
-  return (MAP.w / view.k) / Math.max(width, 1);
+// Screen pixels per map unit at 100%. The SVG keeps its proportions ("meet"),
+// so the tighter of the two directions sets the scale for both.
+function mapBaseScale() {
+  const wrap = document.querySelector(".map-wrap") || $("view-places");
+  return Math.min(wrap.clientWidth / MAP.w, wrap.clientHeight / MAP.h) || 1;
+}
+
+function mapPxPerUnit(view) {
+  return mapBaseScale() * view.k;
+}
+
+// Map units per label unit. On small screens labels start small, so the whole
+// map fits, and grow to full size as the map is zoomed in.
+function mapLabelScale(view) {
+  const base = mapBaseScale();
+  const size = base >= 1 ? base : Math.min(1, base * Math.pow(Math.max(view.k, 1), 0.6));
+  return size / (base * view.k);
 }
 
 function boxesOverlap(a, b) {
@@ -888,7 +901,7 @@ function boxesOverlap(a, b) {
 }
 
 function layoutMapLabels(view) {
-  const unit = mapUnitsPerPx(view);
+  const unit = mapLabelScale(view);
   const placed = [];
   const labels = [];
   const addBox = (box) => placed.push(box);
@@ -998,7 +1011,7 @@ function mapMarkup() {
     const { x, y } = project(pl.lat, pl.lon);
     return { ...pl, x, y, count: placeEvents(pl.id).length };
   }).filter((pl) => pl.id !== "chelsea" || view.k >= 2.05);
-  const inv = (1 / view.k).toFixed(4);
+  const inv = mapLabelScale(view).toFixed(4);
   return `
     <div class="map-wrap">
       <svg class="map-svg" viewBox="${mapViewBox(view)}" preserveAspectRatio="xMidYMid meet">
@@ -1034,7 +1047,7 @@ function applyMapView() {
   const svg = document.querySelector(".map-svg");
   if (!svg || !state.mapView) return;
   svg.setAttribute("viewBox", mapViewBox(state.mapView));
-  const inv = 1 / state.mapView.k;
+  const inv = mapLabelScale(state.mapView).toFixed(4);
   svg.querySelectorAll(".map-labels > *, .map-places > *").forEach((el) => {
     const t = el.getAttribute("transform") || "";
     const m = t.match(/translate\(([-\d.]+)[ ,]([-\d.]+)\)/);
@@ -1046,34 +1059,41 @@ function applyMapView() {
 
 function clampMapView(view) {
   view.k = Math.max(0.85, Math.min(10, view.k));
-  const w = MAP.w / view.k;
-  const h = MAP.h / view.k;
-  view.cx = Math.max(w / 2 - 80, Math.min(MAP.w - w / 2 + 80, view.cx));
-  view.cy = Math.max(h / 2 - 80, Math.min(MAP.h - h / 2 + 80, view.cy));
+  // Any point of the map can be brought to the middle of the screen.
+  view.cx = Math.max(0, Math.min(MAP.w, view.cx));
+  view.cy = Math.max(0, Math.min(MAP.h, view.cy));
   return view;
 }
 
-function zoomMapAt(factor, clientX, clientY) {
+// Zoom by factor, moving the map point under (fromX, fromY) to (toX, toY).
+function moveMap(factor, fromX, fromY, toX = fromX, toY = fromY) {
   const wrap = document.querySelector(".map-wrap");
-  const svg = document.querySelector(".map-svg");
-  if (!wrap || !svg || !state.mapView) return;
-  const rect = svg.getBoundingClientRect();
+  if (!wrap || !state.mapView) return;
+  const rect = wrap.getBoundingClientRect();
+  const midX = rect.left + rect.width / 2;
+  const midY = rect.top + rect.height / 2;
   const view = state.mapView;
-  const vb = mapViewBox(view).split(" ").map(Number);
-  const px = (clientX - rect.left) / rect.width;
-  const py = (clientY - rect.top) / rect.height;
-  const mx = vb[0] + px * vb[2];
-  const my = vb[1] + py * vb[3];
-  const next = clampMapView({ k: view.k * factor, cx: view.cx, cy: view.cy });
-  const nw = MAP.w / next.k;
-  const nh = MAP.h / next.k;
-  next.cx = mx - (px - 0.5) * nw;
-  next.cy = my - (py - 0.5) * nh;
-  state.mapView = clampMapView(next);
-  renderPlaces(true);
+  const before = mapPxPerUnit(view);
+  const k = Math.max(0.85, Math.min(10, view.k * factor));
+  const after = mapPxPerUnit({ k });
+  state.mapView = clampMapView({
+    k,
+    cx: view.cx + (fromX - midX) / before - (toX - midX) / after,
+    cy: view.cy + (fromY - midY) / before - (toY - midY) / after
+  });
+  applyMapView();
 }
 
-function renderPlaces(keepView) {
+function zoomMapCentre(factor) {
+  const rect = document.querySelector(".map-wrap").getBoundingClientRect();
+  moveMap(factor, rect.left + rect.width / 2, rect.top + rect.height / 2);
+  renderPlaces();
+}
+
+let mapWheelTimer = null;
+
+function renderPlaces() {
+  clearTimeout(mapWheelTimer);
   if (!state.mapView) state.mapView = defaultMapView();
   $("view-places").innerHTML = mapMarkup();
   bindMap();
@@ -1096,12 +1116,12 @@ function placeNear(clientX, clientY) {
 
 function bindMap() {
   const wrap = document.querySelector(".map-wrap");
-  const svg = document.querySelector(".map-svg");
-  if (!wrap || !svg) return;
-  let dragging = false;
+  if (!wrap) return;
+  // Fingers (or the mouse) currently on the map, by pointer id.
+  const pointers = new Map();
   let moved = false;
-  let lastX = 0;
-  let lastY = 0;
+  let startX = 0;
+  let startY = 0;
   let pressedPlace = null;
   wrap.querySelectorAll("[data-place]").forEach((el) => {
     el.onclick = (ev) => {
@@ -1118,55 +1138,59 @@ function bindMap() {
       }
     };
   });
-  $("mapZoomIn").onclick = () => {
-    const rect = wrap.getBoundingClientRect();
-    zoomMapAt(1.25, rect.left + rect.width / 2, rect.top + rect.height / 2);
-  };
-  $("mapZoomOut").onclick = () => {
-    const rect = wrap.getBoundingClientRect();
-    zoomMapAt(0.8, rect.left + rect.width / 2, rect.top + rect.height / 2);
-  };
+  $("mapZoomIn").onclick = () => zoomMapCentre(1.25);
+  $("mapZoomOut").onclick = () => zoomMapCentre(0.8);
   $("mapReset").onclick = () => {
     state.mapView = defaultMapView();
-    renderPlaces(true);
+    renderPlaces();
   };
   wrap.addEventListener("wheel", (ev) => {
     ev.preventDefault();
-    zoomMapAt(ev.deltaY < 0 ? 1.12 : 0.89, ev.clientX, ev.clientY);
+    if (!ev.deltaY) return;
+    // Zoom by how far the wheel moved: trackpads send many small steps.
+    const px = ev.deltaY * (ev.deltaMode === 1 ? 16 : ev.deltaMode === 2 ? 400 : 1);
+    const step = Math.max(-100, Math.min(100, px));
+    // Browsers report a trackpad pinch as a wheel event with ctrlKey and tiny steps.
+    moveMap(Math.exp(-step * (ev.ctrlKey && Math.abs(step) < 50 ? 0.01 : 0.002)), ev.clientX, ev.clientY);
+    clearTimeout(mapWheelTimer);
+    mapWheelTimer = setTimeout(() => { if (!pointers.size) renderPlaces(); }, 150);
   }, { passive: false });
+  // Middle of the fingers, and how far apart they are.
+  const grip = () => {
+    const [a, b] = [...pointers.values()];
+    if (!b) return { x: a.x, y: a.y, gap: 0 };
+    return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, gap: Math.hypot(a.x - b.x, a.y - b.y) };
+  };
   wrap.addEventListener("pointerdown", (ev) => {
-    if (ev.target.closest("button")) return;
-    const cluster = ev.target.closest("[data-place]");
-    pressedPlace = cluster ? cluster.dataset.place : null;
-    dragging = true;
-    moved = false;
-    lastX = ev.clientX;
-    lastY = ev.clientY;
+    if (ev.target.closest("button") || pointers.size === 2) return;
+    if (!pointers.size) {
+      const cluster = ev.target.closest("[data-place]");
+      pressedPlace = cluster ? cluster.dataset.place : null;
+      moved = false;
+      startX = ev.clientX;
+      startY = ev.clientY;
+    } else {
+      moved = true;
+    }
+    pointers.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
     wrap.classList.add("dragging");
     wrap.setPointerCapture(ev.pointerId);
   });
   wrap.addEventListener("pointermove", (ev) => {
-    if (!dragging || !state.mapView) return;
-    const dx = ev.clientX - lastX;
-    const dy = ev.clientY - lastY;
-    if (Math.abs(dx) + Math.abs(dy) > 3) moved = true;
-    lastX = ev.clientX;
-    lastY = ev.clientY;
-    const rect = svg.getBoundingClientRect();
-    const vbW = MAP.w / state.mapView.k;
-    const vbH = MAP.h / state.mapView.k;
-    state.mapView.cx -= dx * (vbW / rect.width);
-    state.mapView.cy -= dy * (vbH / rect.height);
-    clampMapView(state.mapView);
-    applyMapView();
+    if (!pointers.has(ev.pointerId) || !state.mapView) return;
+    if (Math.hypot(ev.clientX - startX, ev.clientY - startY) > 4) moved = true;
+    const from = grip();
+    pointers.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+    if (!moved) return;
+    const to = grip();
+    moveMap(from.gap && to.gap ? to.gap / from.gap : 1, from.x, from.y, to.x, to.y);
   });
-  const endDrag = () => {
-    if (!dragging) return;
-    dragging = false;
+  const endDrag = (ev) => {
+    if (!pointers.delete(ev.pointerId) || pointers.size) return;
     wrap.classList.remove("dragging");
-    if (moved) renderPlaces(true);
-    else {
-      const id = placeNear(lastX, lastY) || pressedPlace;
+    if (moved) renderPlaces();
+    else if (ev.type === "pointerup") {
+      const id = placeNear(startX, startY) || pressedPlace;
       if (id) openPlace(id);
     }
     pressedPlace = null;
@@ -1188,6 +1212,7 @@ function openPlace(id) {
     ${id === "fitling" ? `<h3>Burial churchyard</h3>${photoMarkup(window.HUMBLETON_CHURCH)}<p class="meta">Suddaby Tong of Fitling and Elizabeth his wife are commemorated at St Peter, Humbleton. The gravestone photograph is not reproduced here.</p><ul class="place-links"><li><a class="ref-link" href="https://www.genuki.org.uk/big/eng/YKS/ERY/Humbleton/Graveyard" target="_blank" rel="noopener">GENUKI Humbleton churchyard survey</a></li><li><a class="ref-link" href="https://www.findagrave.com/cemetery/2485101/memorial-search?firstname=Suddaby&amp;lastname=Tong" target="_blank" rel="noopener">Find a Grave, St Peter Churchyard, Humbleton</a></li></ul>` : ""}
     <h3>People & events</h3>
     ${events.map((e) => `<div class="event" data-id="${e.person.id}"><div class="avatar">${e.person.initials}</div><div><strong>${e.person.name}</strong><div class="meta">${relationOf(e.person)}</div><div>${e.date} · ${e.title}</div><div class="meta">${pl.name}${e.source && F.sources[e.source] ? " · " + F.sources[e.source].title : ""}</div></div></div>`).join("")}`;
+  drawer.scrollTop = 0;
   $("closePlace").onclick = closePlace;
   drawer.querySelectorAll("[data-id]").forEach((el) => el.onclick = () => openPerson(el.dataset.id));
   drawer.querySelectorAll(".ref-link, .place-photo a").forEach((el) => el.onclick = (ev) => ev.stopPropagation());

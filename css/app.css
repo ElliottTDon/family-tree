@@ -389,6 +389,7 @@ button { cursor: pointer; }
   border-radius: 22px;
   box-shadow: var(--shadow);
   overflow: auto;
+  overscroll-behavior: contain;
   padding: 18px;
 }
 .place-drawer h2 { font-family: var(--serif); font-size: 34px; margin: 8px 0; font-weight: 500; }

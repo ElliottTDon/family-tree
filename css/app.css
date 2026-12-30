@@ -237,6 +237,8 @@ button { cursor: pointer; }
 .pedigree-card.unproven rect { stroke-dasharray: 5 4; }
 .unproven-note { margin: 12px 0 0; padding: 10px 12px; border: 1px dashed #8b8478; border-radius: 8px; font-size: 14px; }
 .wedge:hover { opacity: .82; stroke: #2a2824; stroke-width: 1.4px; }
+.wedge.found { stroke: #2a2824; stroke-width: 1.5px; opacity: 1; }
+.pedigree-card.found rect { stroke: #2a2824; stroke-width: 2px; }
 .wedge-label {
   font-family: var(--serif);
   fill: #4d4942;
@@ -508,11 +510,25 @@ button { cursor: pointer; }
 
 @media (max-width: 640px) {
   .search { min-width: 0; }
-  .search kbd, #genSelect, #layoutSelect { display: none; }
+  .search kbd, #layoutSelect, .tree-controls label:has(#layoutSelect), .tree-controls #zoomLabel { display: none; }
   .masonry { columns: 2 140px; }
   .viewer { grid-template-columns: 1fr; }
   .viewer-side { display: none; }
   .person-chip { top: 74%; }
-  .tree-controls { bottom: 18px; }
-  .map-zoom, .places-tools { bottom: 70px; }
+  /* Two rows at the bottom: tabs lowest, each view's own controls above them. */
+  .tabs { left: 12px; right: 12px; gap: 0; }
+  .tabs button { flex: 1 1 auto; padding: 8px 4px; font-size: 14px; }
+  .tree-controls { left: 12px; right: 12px; bottom: 72px; }
+  .tree-controls { gap: 6px; }
+  .tree-controls label { flex: 1 1 auto; min-width: 0; }
+  .tree-controls label:first-child { flex-shrink: 4; }
+  .tree-controls select { width: 100%; padding: 8px 10px; text-overflow: ellipsis; }
+  .tree-controls .zoom, .tree-controls .icon-btn { flex: none; }
+  .map-zoom { left: 12px; bottom: 72px; }
+  .places-tools { right: 12px; bottom: 72px; padding: 0; border: 0; background: none; }
+  .places-tools span { display: none; }
+  .download { right: 12px; bottom: 72px; }
+  .fan-wrap, .pedigree-wrap { padding-bottom: 132px; }
+  .summary { padding-bottom: 140px; }
+  .toast { bottom: 126px; }
 }

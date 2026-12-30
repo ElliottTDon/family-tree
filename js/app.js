@@ -369,6 +369,13 @@ function surnameLabel(p, slot, w, m) {
   }
   let deg = -mid * 180 / Math.PI;
   if (deg < -90 || deg > 90) deg += 180;
+  // The oldest lines have room for the full name, spelled as that person's record has it.
+  if (slot.gen >= 11 && span * w.r0 >= 19) {
+    const words = p.name.split(" ");
+    const written = words.pop();
+    const last = p.maiden || written;
+    return `<text class="wedge-label radial" text-anchor="middle" transform="translate(${px.toFixed(1)} ${py.toFixed(1)}) rotate(${deg.toFixed(2)})"><tspan x="0" y="-1.5">${words.join(" ")}</tspan><tspan x="0" y="8">${last}</tspan></text>`;
+  }
   const size = slot.gen >= 8 ? 6.5 : slot.gen === 7 ? 7.5 : 8;
   return `<text class="wedge-label radial" x="${px.toFixed(1)}" y="${py.toFixed(1)}" text-anchor="middle" dominant-baseline="middle" font-size="${size}" transform="rotate(${deg.toFixed(2)} ${px.toFixed(1)} ${py.toFixed(1)})">${name}</text>`;
 }
@@ -632,13 +639,49 @@ function personDrawer(p, tab) {
 
 function bindDrawer(p) {
   $("closeDrawer").onclick = closeDrawer;
-  $("showInTree").onclick = () => { setTab("tree"); openPerson(p.id); };
+  $("showInTree").onclick = () => showInTree(p.id);
   document.querySelectorAll("#drawer [data-sub]").forEach((b) => {
     b.onclick = () => { $("drawer").innerHTML = personDrawer(p, b.dataset.sub); bindDrawer(p); };
   });
   document.querySelectorAll("#drawer [data-id]").forEach((el) => el.onclick = () => openPerson(el.dataset.id));
   document.querySelectorAll("#drawer [data-artifact]").forEach((el) => el.onclick = (ev) => { ev?.stopPropagation(); openViewer(el.dataset.artifact); });
   document.querySelectorAll("#drawer .ref-link").forEach((el) => el.onclick = (ev) => ev?.stopPropagation());
+}
+
+// Draws enough generations to include the person, then centres and outlines them.
+function showInTree(id) {
+  const found = ancestorMap(homeId()).get(id);
+  if (found && found.depth + 1 > state.generations) {
+    state.generations = Math.min(found.depth + 1, 16);
+    $("genSelect").value = String(state.generations);
+  }
+  setTab("tree");
+  const el = $("view-tree").querySelector(`[data-id="${id}"]`);
+  if (!el) { openPerson(id); return; }
+  el.classList.add("found");
+  const wrap = $("view-tree").querySelector(".fan-wrap, .pedigree-wrap");
+  const box = el.getBoundingClientRect();
+  const wrapBox = wrap.getBoundingClientRect();
+  wrap.scrollLeft += box.left + box.width / 2 - wrapBox.left - wrapBox.width / 2;
+  wrap.scrollTop += box.top + box.height / 2 - wrapBox.top - wrapBox.height * 0.45;
+}
+
+// Zooms the tree about the middle of the screen, so the part being read stays in view.
+function zoomTree(step) {
+  const before = $("fanWrap");
+  const stage = before && before.querySelector(".fan-stage").getBoundingClientRect();
+  const mid = before && before.getBoundingClientRect();
+  const x = before && (mid.left + mid.width / 2 - stage.left) / stage.width;
+  const y = before && (mid.top + mid.height / 2 - stage.top) / stage.height;
+  state.zoom = Math.min(1.8, Math.max(0.6, state.zoom + step));
+  const found = $("view-tree").querySelector(".found");
+  renderTree();
+  if (found) $("view-tree").querySelector(`[data-id="${found.dataset.id}"]`)?.classList.add("found");
+  const after = $("fanWrap");
+  if (!before || !after) return;
+  const next = after.querySelector(".fan-stage").getBoundingClientRect();
+  after.scrollLeft += next.left + x * next.width - mid.left - mid.width / 2;
+  after.scrollTop += next.top + y * next.height - mid.top - mid.height / 2;
 }
 
 function closeDrawer() { $("drawer").classList.add("hidden"); }
@@ -1257,8 +1300,10 @@ $("rootSelect").value = state.homeId;
 $("rootSelect").onchange = (e) => { persistHomeId(e.target.value); closeDrawer(); renderTree(); };
 $("layoutSelect").onchange = (e) => { state.layout = e.target.value; renderTree(); };
 $("genSelect").onchange = (e) => { state.generations = Number(e.target.value); renderTree(); };
-$("zoomIn").onclick = () => { state.zoom = Math.min(1.8, state.zoom + 0.1); renderTree(); };
-$("zoomOut").onclick = () => { state.zoom = Math.max(0.6, state.zoom - 0.1); renderTree(); };
+$("zoomIn").onclick = () => zoomTree(0.1);
+$("zoomOut").onclick = () => zoomTree(-0.1);
+// iPhone Safari cannot make a page full screen, so the button would do nothing there.
+$("fullBtn").classList.toggle("hidden", !document.fullscreenEnabled);
 $("fullBtn").onclick = () => document.documentElement.requestFullscreen?.();
 $("searchInput").oninput = (e) => search(e.target.value.trim().toLowerCase());
 $("addBtn").onclick = () => { setTab("summary"); toast("Gaps are listed at the end of the summary."); };

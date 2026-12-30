@@ -5595,7 +5595,7 @@ window.FAMILY = {
       "surname": "Brown"
     },
     "john_lickiss_1833": {
-      "death": "1916",
+      "death": "14 May 1916",
       "deathYear": 1916,
       "living": false,
       "maiden": null,
@@ -5649,18 +5649,19 @@ window.FAMILY = {
         },
         {
           "year": 1916,
-          "date": "1916",
+          "date": "14 May 1916",
           "place": "hedon",
           "title": "Death",
-          "detail": "Died in 1916. The booklet says he lived in Hedon all his life.",
-          "source": "booklet-2008-lickiss"
+          "detail": "His gravestone in St Augustine’s churchyard, Hedon, says he died on 14 May 1916, aged 82. The booklet gives 1916 and says he lived in Hedon all his life.",
+          "source": "grave-hedon-lickiss"
         }
       ],
       "sources": [
-        "booklet-2008-lickiss"
+        "booklet-2008-lickiss",
+        "grave-hedon-lickiss"
       ],
-      "notes": "From the 2008 family booklet, a compiled source. The records behind it have not been read here.",
-      "story": "John Lickiss was born in Hedon in 1832 or 1833 and lived there all his life. He was a joiner. He married Ann Hollingsworth Howden at St Augustine, Hedon, in 1855, and Emily was the youngest of their ten children. He died in 1916.",
+      "notes": "From the 2008 family booklet, a compiled source. The records behind it have not been read here. The gravestone was read from a photograph. His age on it, 82, points to a birth in 1833 or 1834, a little later than the booklet’s 1832 or 1833.",
+      "story": "John Lickiss was born in Hedon in 1832 or 1833 and lived there all his life. He was a joiner. He married Ann Hollingsworth Howden at St Augustine, Hedon, in 1855, and Emily was the youngest of their ten children. He died on 14 May 1916, aged 82, according to his gravestone in Hedon churchyard.",
       "birthPlace": "hedon",
       "birth": "about 1833",
       "birthYear": 1833,
@@ -5675,7 +5676,7 @@ window.FAMILY = {
       "mother": "hannah_smith_1811"
     },
     "ann_howden_1832": {
-      "death": "1900",
+      "death": "12 Nov 1900",
       "deathYear": 1900,
       "living": false,
       "maiden": "Howden",
@@ -5713,18 +5714,19 @@ window.FAMILY = {
         },
         {
           "year": 1900,
-          "date": "1900",
+          "date": "12 Nov 1900",
           "place": null,
           "title": "Death",
-          "detail": "Died in 1900.",
-          "source": "booklet-2008-lickiss"
+          "detail": "The gravestone in St Augustine’s churchyard, Hedon, says she died on 12 November 1900, aged 67.",
+          "source": "grave-hedon-lickiss"
         }
       ],
       "sources": [
-        "booklet-2008-lickiss"
+        "booklet-2008-lickiss",
+        "grave-hedon-lickiss"
       ],
-      "notes": "From the 2008 family booklet, a compiled source. The booklet takes her father’s name from her marriage certificate. The page with the start of her entry has not been seen.",
-      "story": "Ann Hollingsworth Howden was born in 1832, daughter of Robert Howden, a joiner. In 1851 she was a servant in Hedon, and in 1855 she married John Lickiss there. She died in 1900.",
+      "notes": "From the 2008 family booklet, a compiled source. The booklet takes her father’s name from her marriage certificate. The page with the start of her entry has not been seen. The gravestone calls her Ann Hollingworth, wife of John Lickiss, without the “s” in the booklet’s Hollingsworth. Her age on it, 67, points to a birth in 1832 or 1833.",
+      "story": "Ann Hollingsworth Howden was born in 1832, daughter of Robert Howden, a joiner. In 1851 she was a servant in Hedon, and in 1855 she married John Lickiss there. She died on 12 November 1900, aged 67, and is named on her husband’s gravestone in Hedon churchyard.",
       "birthPlace": null,
       "birth": "1832",
       "birthYear": 1832,
@@ -8005,6 +8007,20 @@ window.FAMILY = {
       "kind": "Gravestone",
       "id": "grave-hedon-tong",
       "title": "Gravestone: George David, Emily, Gladys and Harry Tong"
+    },
+    "grave-hedon-lickiss": {
+      "url": "https://www.genuki.org.uk/big/eng/YKS/ERY/Hedon/Graveyard/Lickiss0122",
+      "transcription": "In Loving Memory of\nJohn Lickiss,\nwho died May 14th 1916,\naged 82 years.\nAlso Ann Hollingworth,\nwife of the above,\nwho died Nov. 12th 1900,\naged 67 years.\nThy will be done.",
+      "citation": "Gravestone in St Augustine’s churchyard, Hedon, photographed by Colin Hinson, 2022, on GENUKI. The photograph is for personal use only, so it is linked and not reproduced here.",
+      "people": [
+        "john_lickiss_1833",
+        "ann_howden_1832"
+      ],
+      "place": "Hedon churchyard",
+      "year": "1900–1916",
+      "kind": "Gravestone",
+      "id": "grave-hedon-lickiss",
+      "title": "Gravestone: John and Ann Lickiss"
     },
     "freebmd-lickiss-children": {
       "url": "https://www.freebmd.org.uk/cgi/search.pl",

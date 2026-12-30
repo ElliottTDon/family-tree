@@ -513,6 +513,18 @@ button { cursor: pointer; }
   .viewer { grid-template-columns: 1fr; }
   .viewer-side { display: none; }
   .person-chip { top: 74%; }
-  .tree-controls { bottom: 18px; }
-  .map-zoom, .places-tools { bottom: 70px; }
+  /* Two rows at the bottom: tabs lowest, each view's own controls above them. */
+  .tabs { left: 12px; right: 12px; gap: 0; }
+  .tabs button { flex: 1 1 auto; padding: 8px 4px; font-size: 14px; }
+  .tree-controls { left: 12px; right: 12px; bottom: 72px; }
+  .tree-controls label:first-child { flex: 0 1 auto; min-width: 0; margin-right: auto; }
+  .tree-controls select { width: 100%; text-overflow: ellipsis; }
+  .tree-controls .zoom, .tree-controls .icon-btn { flex: none; }
+  .map-zoom { left: 12px; bottom: 72px; }
+  .places-tools { right: 12px; bottom: 72px; padding: 0; border: 0; background: none; }
+  .places-tools span { display: none; }
+  .download { right: 12px; bottom: 72px; }
+  .fan-wrap, .pedigree-wrap { padding-bottom: 132px; }
+  .summary { padding-bottom: 140px; }
+  .toast { bottom: 126px; }
 }

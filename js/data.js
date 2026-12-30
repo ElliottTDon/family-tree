@@ -1576,11 +1576,11 @@ window.FAMILY = {
           "source": "freecen-1871-tong"
         },
         {
-          "year": 1895,
-          "date": "4 Mar 1895",
+          "year": 1896,
+          "date": "Date unresolved",
           "place": "fitling",
           "title": "Burial",
-          "detail": "Buried 4 March 1895, Fitling. alan_tong.GED @I080@.",
+          "detail": "alan_tong.GED @I080@ gives a burial at Fitling on 4 March 1895. That is before his death, which was registered in the March quarter of 1896, and the Humbleton gravestone says he died on 1 March 1896. The burial register has not been read.",
           "source": "alan-tong-ged"
         },
         {
@@ -1601,8 +1601,8 @@ window.FAMILY = {
         "ybmd-suddaby-birth",
         "freecen-1871-tong"
       ],
-      "notes": "alan_tong.GED @I080@. The GRO death (Mar qtr 1896 Skirlaugh 9d/195, age 58) is a year after the Fitling burial date in the GEDCOM.",
-      "story": "Suddaby Tong was christened at Keyingham on 29 October 1837. He married Elizabeth Baker in the Patrington district in the December quarter of 1862, was buried at Fitling on 4 March 1895, and his death was registered at Skirlaugh in the March quarter of 1896, aged 58.",
+      "notes": "alan_tong.GED @I080@. The GRO death (Mar qtr 1896 Skirlaugh 9d/195, age 58) is a year after the Fitling burial date in the GEDCOM, 4 March 1895. The gravestone at St Peter, Humbleton, says he died on 1 March 1896, aged 58, which agrees with the GRO death. The burial date is unresolved until the Humbleton burial register is read.",
+      "story": "Suddaby Tong was christened at Keyingham on 29 October 1837. He married Elizabeth Baker in the Patrington district in the December quarter of 1862. His gravestone at Humbleton says he died on 1 March 1896, aged 58, and his death was registered at Skirlaugh in the March quarter of 1896. The date of his burial is unresolved.",
       "birthPlace": "keyingham",
       "birth": "29 Oct 1837",
       "birthYear": 1837,
@@ -1632,9 +1632,9 @@ window.FAMILY = {
         {
           "year": 1843,
           "date": "about 1843",
-          "place": "greatlimber",
+          "place": null,
           "title": "Birth",
-          "detail": "Born about 1843, Lincolnshire. alan_tong.GED @I102@.",
+          "detail": "Born about 1843, Lincolnshire. alan_tong.GED @I102@. The 1871 census at Fitling (RG10/4800, folio 39, page 5) gives her birthplace as Northorpe, Lincolnshire. Lincolnshire has more than one Northorpe, so the place is not mapped.",
           "source": "alan-tong-ged"
         },
         {
@@ -1659,8 +1659,8 @@ window.FAMILY = {
         "freebmd-suddaby-marriage",
         "freecen-1871-tong"
       ],
-      "notes": "alan_tong.GED @I102@. Parents not attached.",
-      "story": "Elizabeth Baker was born about 1843 in Lincolnshire. She married Suddaby Tong in the Patrington district in 1862.",
+      "notes": "alan_tong.GED @I102@. Parents not attached. The 1871 census gives her age as 28 and her birthplace as Northorpe, Lincolnshire. Which Northorpe is unresolved. A boarder in the household, Henry Baker, was born at Kirton Lindsey, which is a lead to the Northorpe near Gainsborough and not proof.",
+      "story": "Elizabeth Baker was born about 1843 in Lincolnshire, at Northorpe according to the 1871 census. She married Suddaby Tong in the Patrington district in 1862.",
       "birthPlace": null,
       "birth": "about 1843",
       "birthYear": 1843,
@@ -4331,7 +4331,7 @@ window.FAMILY = {
       "region": "East Yorkshire",
       "lat": 53.784,
       "lon": -0.087,
-      "years": "1871–1895"
+      "years": "1871–1896"
     },
     "keyingham": {
       "id": "keyingham",
@@ -5456,7 +5456,7 @@ window.FAMILY = {
     "freebmd-suddaby-death": {
       "url": "https://www.freebmd.org.uk/cgi/search.pl",
       "transcription": "Deaths, March quarter 1896\nSurname: Tong\nForename: Suddaby\nAge: 58\nDistrict: Skirlaugh\nVolume: 9d    Page: 195",
-      "citation": "FreeBMD transcription of the GRO death index. Burial at Fitling is 4 March 1895 in alan_tong.GED.",
+      "citation": "FreeBMD transcription of the GRO death index. alan_tong.GED gives the burial at Fitling as 4 March 1895, a year before this death.",
       "people": [
         "suddaby_tong"
       ],

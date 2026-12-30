@@ -798,8 +798,13 @@ window.FAMILY = {
         "bernard"
       ],
       "siblings": [
+        "gertrude_ann_tong",
         "cyril_tong",
-        "george_fenby_tong",
+        "john_suddaby_tong",
+        "hilda_tong",
+        "emily_tong_1906",
+        "george_howden_tong",
+        "edna_elizabeth_tong",
         "edith_tong",
         "joseph_w_tong",
         "harry_tong_1918",
@@ -809,9 +814,9 @@ window.FAMILY = {
         {
           "year": 1905,
           "date": "Mar quarter 1905",
-          "place": "sculcoates",
+          "place": "hedon",
           "title": "Birth registered",
-          "detail": "FreeBMD: Tong, James Bernard, Sculcoates, volume 9d page 195. Yorkshire BMD: SCU/68/379.",
+          "detail": "FreeBMD: Tong, James Bernard, Sculcoates, volume 9d page 195. Yorkshire BMD: Tong, James B, 1904, Hedon, HED/9/159.",
           "source": "freebmd-james-birth"
         },
         {
@@ -864,11 +869,13 @@ window.FAMILY = {
         "ybmd-marriage-1929",
         "register-1939",
         "freebmd-james-death",
-        "freebmd-bernard-birth"
+        "freebmd-bernard-birth",
+        "booklet-2008-descendants",
+        "ybmd-tong-lickiss-siblings"
       ],
-      "notes": "Parents George David Tong and Emily Lickiss are attached from the 1911 and 1921 households and from the 1897 Sculcoates Tong–Lickiss marriage. Siblings registered with MMN Lickiss after 1911 (Edith 1913, Joseph W 1915, Harry 1918, Sidney 1920) plus earlier Cyril (1899) and George Fenby (1903) sit in the family drawer, not on the ancestral fan.",
-      "story": "James Bernard Tong’s birth was registered in Sculcoates in the March quarter of 1905 (SCU/68/379). The 1911 census indexes him as James Bunard Long in the household of George David Long and Emily Long; the 1921 census lists James Bernard Tong with George David Tong and Emily Tong. He married Elsie M Cook at St Andrew, Drypool, in 1929, and died in Holderness in the March quarter of 1967, aged 62.",
-      "birthPlace": "sculcoates",
+      "notes": "Parents George David Tong and Emily Lickiss are attached from the 1911 and 1921 households and from the 1897 Sculcoates Tong–Lickiss marriage. The 2008 family booklet lists him as one of twelve children, with the years 1904–1967. The Yorkshire BMD index has his birth under 1904 at Hedon. The reference SCU/68/379, used here before, was not found when that index was searched on 30 December 2026.",
+      "story": "James Bernard Tong’s birth was registered at Hedon, in the Sculcoates district, and indexed in the March quarter of 1905. The 1911 census indexes him as James Bunard Long in the household of George David Long and Emily Long; the 1921 census lists James Bernard Tong with George David Tong and Emily Tong. He married Elsie M Cook at St Andrew, Drypool, in 1929, and died in Holderness in the March quarter of 1967, aged 62.",
+      "birthPlace": "hedon",
       "birth": "Mar quarter 1905",
       "birthYear": 1905,
       "id": "james",
@@ -882,8 +889,8 @@ window.FAMILY = {
       "mother": "emily_lickiss"
     },
     "elsie": {
-      "death": null,
-      "deathYear": null,
+      "death": "1975",
+      "deathYear": 1975,
       "living": false,
       "maiden": "Cook",
       "spouses": [
@@ -935,6 +942,14 @@ window.FAMILY = {
           "title": "1939 Register",
           "detail": "Ancestry 1939 Register, collection 61596: Elsie M Tong, birth year 1904, East Riding, inferred relative James B.",
           "source": "register-1939"
+        },
+        {
+          "year": 1975,
+          "date": "1975",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 1975, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
         }
       ],
       "sources": [
@@ -945,10 +960,11 @@ window.FAMILY = {
         "freebmd-marriage-1929",
         "ybmd-marriage-1929",
         "register-1939",
-        "freebmd-cook-children"
+        "freebmd-cook-children",
+        "booklet-2008-descendants"
       ],
-      "notes": "Parents Charles Herbert Cook and Amelia Jackson are attached from those 1-of-1 census households and from the 1896 Sculcoates Cook–Jackson marriage. Elsie Margaret Cook, born 1903, married James Lenham in 1928 and is excluded. A Goole death of Elsie May Tong in 1975 giving date of birth 20 February 1904 is not attached, because it does not match a September-quarter registration.",
-      "story": "Elsie May Cook’s birth was registered in Sculcoates in the September quarter of 1904 and locally at Hessle. The 1911 and 1921 census indexes each return a single East Riding Elsie May Cook born 1904, in the household of Charles H and Amelia Cook. She married James B Tong at St Andrew, Drypool, in 1929.",
+      "notes": "Parents Charles Herbert Cook and Amelia Jackson are attached from those 1-of-1 census households and from the 1896 Sculcoates Cook–Jackson marriage. Elsie Margaret Cook, born 1903, married James Lenham in 1928 and is excluded. The 2008 family booklet gives her years as 1904–1975. A Goole death of Elsie May Tong in 1975 matches that year, but its date of birth, 20 February 1904, does not fit a September-quarter registration, so the entry is still not attached.",
+      "story": "Elsie May Cook’s birth was registered in Sculcoates in the September quarter of 1904 and locally at Hessle. The 1911 and 1921 census indexes each return a single East Riding Elsie May Cook born 1904, in the household of Charles H and Amelia Cook. She married James B Tong at St Andrew, Drypool, in 1929. The 2008 family booklet says she died in 1975.",
       "birthPlace": "hessle",
       "birth": "Sep quarter 1904",
       "birthYear": 1904,
@@ -1058,9 +1074,14 @@ window.FAMILY = {
         "emily_lickiss"
       ],
       "children": [
+        "gertrude_ann_tong",
         "cyril_tong",
-        "george_fenby_tong",
+        "john_suddaby_tong",
+        "hilda_tong",
         "james",
+        "emily_tong_1906",
+        "george_howden_tong",
+        "edna_elizabeth_tong",
         "edith_tong",
         "joseph_w_tong",
         "harry_tong_1918",
@@ -1068,6 +1089,14 @@ window.FAMILY = {
       ],
       "siblings": [],
       "events": [
+        {
+          "year": 1871,
+          "date": "30 Sep 1871",
+          "place": "fitling",
+          "title": "Birth",
+          "detail": "Born 30 September 1871 in Fitling, fifth of eleven children, according to the 2008 family booklet.",
+          "source": "booklet-2008-tong"
+        },
         {
           "year": 1871,
           "date": "Dec quarter 1871",
@@ -1085,12 +1114,36 @@ window.FAMILY = {
           "source": "alan-tong-ged"
         },
         {
+          "year": 1881,
+          "date": "1881",
+          "place": "fitling",
+          "title": "1881 census",
+          "detail": "The booklet reports him in Fitling with his parents, seven of the children and a shoemaker’s apprentice. The census transcript has the family as Long.",
+          "source": "booklet-2008-tong"
+        },
+        {
+          "year": 1891,
+          "date": "1891",
+          "place": "garton",
+          "title": "1891 census",
+          "detail": "The booklet reports him as a farm servant to Harvey Johnson in Garton cum Grimston.",
+          "source": "booklet-2008-tong"
+        },
+        {
           "year": 1897,
-          "date": "Dec quarter 1897",
+          "date": "30 Oct 1897",
           "place": "sculcoates",
           "title": "Marriage",
-          "detail": "FreeBMD: Tong, George David / Lickiss, Emily, Sculcoates, volume 9d page 442. Yorkshire BMD: SRO/53/1.",
+          "detail": "FreeBMD: Tong, George David / Lickiss, Emily, Sculcoates, volume 9d page 442. Yorkshire BMD: SRO/53/1. The 2008 family booklet gives the day as 30 October 1897.",
           "source": "freebmd-gdt-marriage"
+        },
+        {
+          "year": 1901,
+          "date": "1901",
+          "place": "sculcoates",
+          "title": "1901 census",
+          "detail": "The booklet reports him in Kent Street, Sculcoates, a general labourer, with Emily, their son Cyril and a lodger.",
+          "source": "booklet-2008-tong"
         },
         {
           "year": 1911,
@@ -1134,12 +1187,13 @@ window.FAMILY = {
         "census-1911-tong",
         "census-1921-tong",
         "freebmd-gdt-death",
-        "grave-hedon-tong"
+        "grave-hedon-tong",
+        "booklet-2008-tong"
       ],
       "notes": "alan_tong.GED individual @I107@. The 1911 census indexes the household as Long; the 1921 census restores Tong. The Hedon gravestone gives his death as 21 February 1946. The GRO index has it in the June quarter of 1946; the age, 74, agrees.",
-      "story": "George David Tong’s birth was registered in Skirlaugh in the December quarter of 1871. He was christened at Fitling on 5 November 1871. He married Emily Lickiss in Sculcoates in the December quarter of 1897, and died on 21 February 1946, aged 74, according to his gravestone in Hedon Cemetery. The death was registered in Holderness in the June quarter.",
-      "birthPlace": "skirlaugh",
-      "birth": "Dec quarter 1871",
+      "story": "George David Tong was born in Fitling on 30 September 1871, according to the 2008 family booklet, and his birth was registered in Skirlaugh in the December quarter. He was christened at Fitling on 5 November 1871. He married Emily Lickiss in Sculcoates on 30 October 1897, and died on 21 February 1946, aged 74, according to his gravestone in Hedon Cemetery. The death was registered in Holderness in the June quarter. The booklet says they had twelve children.",
+      "birthPlace": "fitling",
+      "birth": "30 Sep 1871",
       "birthYear": 1871,
       "id": "george_david_tong",
       "name": "George David Tong",
@@ -1160,9 +1214,14 @@ window.FAMILY = {
         "george_david_tong"
       ],
       "children": [
+        "gertrude_ann_tong",
         "cyril_tong",
-        "george_fenby_tong",
+        "john_suddaby_tong",
+        "hilda_tong",
         "james",
+        "emily_tong_1906",
+        "george_howden_tong",
+        "edna_elizabeth_tong",
         "edith_tong",
         "joseph_w_tong",
         "harry_tong_1918",
@@ -1172,6 +1231,14 @@ window.FAMILY = {
       "events": [
         {
           "year": 1874,
+          "date": "29 Jul 1874",
+          "place": "hedon",
+          "title": "Birth",
+          "detail": "Born 29 July 1874 in Hedon, the youngest of ten children, according to the 2008 family booklet. Yorkshire BMD: Hedon, HED/5/341.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1874,
           "date": "Sep quarter 1874",
           "place": "sculcoates",
           "title": "Birth registered",
@@ -1179,12 +1246,36 @@ window.FAMILY = {
           "source": "freebmd-emily-birth"
         },
         {
+          "year": 1881,
+          "date": "1881",
+          "place": "hedon",
+          "title": "1881 census",
+          "detail": "The booklet reports her, aged 6, with her uncle James Lickiss, a carrier, on Market Hill, Hedon.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1891,
+          "date": "1891",
+          "place": "hedon",
+          "title": "1891 census",
+          "detail": "The booklet reports her, aged 16, as a servant in the Market Place, Hedon.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
           "year": 1897,
-          "date": "Dec quarter 1897",
+          "date": "30 Oct 1897",
           "place": "sculcoates",
           "title": "Marriage",
-          "detail": "FreeBMD: Lickiss, Emily / Tong, George David, Sculcoates, 9d/442. Yorkshire BMD SRO/53/1.",
+          "detail": "FreeBMD: Lickiss, Emily / Tong, George David, Sculcoates, 9d/442. Yorkshire BMD SRO/53/1. The 2008 family booklet gives the day as 30 October 1897.",
           "source": "freebmd-gdt-marriage"
+        },
+        {
+          "year": 1901,
+          "date": "1901",
+          "place": "sculcoates",
+          "title": "1901 census",
+          "detail": "The booklet reports her in Kent Street, Sculcoates, with George David Tong, their son Cyril and a lodger.",
+          "source": "booklet-2008-lickiss"
         },
         {
           "year": 1962,
@@ -1210,12 +1301,14 @@ window.FAMILY = {
         "census-1911-tong",
         "census-1921-tong",
         "freebmd-emily-death",
-        "grave-hedon-tong"
+        "grave-hedon-tong",
+        "booklet-2008-lickiss",
+        "ybmd-emily-birth"
       ],
-      "notes": "Maiden name Lickiss is on the 1897 marriage index and on Tong births from 1913 onward. Her own parents are not attached. The Hedon gravestone gives her death as 1 March 1962. The GRO index has it in the June quarter of 1962; the age, 87, agrees.",
-      "story": "Emily Lickiss’s birth was registered in Sculcoates in the September quarter of 1874. She married George David Tong in 1897 and died on 1 March 1962, aged 87, according to the gravestone in Hedon Cemetery. The death was registered in Holderness in the June quarter.",
-      "birthPlace": "sculcoates",
-      "birth": "Sep quarter 1874",
+      "notes": "Maiden name Lickiss is on the 1897 marriage index and on Tong births from 1913 onward. Her parents, John Lickiss and Ann Hollingsworth Howden, are from the 2008 family booklet. A birth certificate would confirm them. The Hedon gravestone gives her death as 1 March 1962. The GRO index has it in the June quarter of 1962; the age, 87, agrees.",
+      "story": "Emily Lickiss was born in Hedon on 29 July 1874, the youngest child of John Lickiss and Ann Hollingsworth Howden, according to the 2008 family booklet. She married George David Tong on 30 October 1897 and died on 1 March 1962, aged 87, according to the gravestone in Hedon Cemetery. The death was registered in Holderness in the June quarter.",
+      "birthPlace": "hedon",
+      "birth": "29 Jul 1874",
       "birthYear": 1874,
       "id": "emily_lickiss",
       "name": "Emily Tong",
@@ -1223,18 +1316,27 @@ window.FAMILY = {
       "initials": "EL",
       "sex": "F",
       "relation": "2nd great-grandmother",
-      "surname": "Lickiss"
+      "surname": "Lickiss",
+      "father": "john_lickiss_1833",
+      "mother": "ann_howden_1832"
     },
     "cyril_tong": {
-      "death": null,
-      "deathYear": null,
-      "living": null,
+      "death": "1962",
+      "deathYear": 1962,
+      "living": false,
       "maiden": null,
-      "spouses": [],
+      "spouses": [
+        "edith_page"
+      ],
       "children": [],
       "siblings": [
-        "george_fenby_tong",
+        "gertrude_ann_tong",
+        "john_suddaby_tong",
+        "hilda_tong",
         "james",
+        "emily_tong_1906",
+        "george_howden_tong",
+        "edna_elizabeth_tong",
         "edith_tong",
         "joseph_w_tong",
         "harry_tong_1918",
@@ -1248,13 +1350,31 @@ window.FAMILY = {
           "title": "Birth registered",
           "detail": "FreeBMD: Tong, Cyril, Sculcoates, 9d/203. Yorkshire BMD: Drypool sub-district, DRY/72/184.",
           "source": "freebmd-lickiss-children"
+        },
+        {
+          "year": 1925,
+          "date": "1925",
+          "place": null,
+          "title": "Marriage",
+          "detail": "Yorkshire BMD: Tong, Cyril, married Page, Edith, 1925, St Michael and All Angels, Sutton, HY/1/3.",
+          "source": "ybmd-tong-lickiss-siblings"
+        },
+        {
+          "year": 1962,
+          "date": "1962",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 1962, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
         }
       ],
       "sources": [
-        "freebmd-lickiss-children"
+        "freebmd-lickiss-children",
+        "booklet-2008-descendants",
+        "ybmd-tong-lickiss-siblings"
       ],
-      "notes": "Optional sibling of James. Included in the family drawer only.",
-      "story": "Cyril Tong was registered in the Tong–Lickiss family in the Hull area and is a sibling of James Bernard Tong, not an ancestral slot on the fan.",
+      "notes": "Named in the 2008 family booklet as a child of George David Tong and Emily Lickiss. The birth is from the civil index; the death year is from the booklet.",
+      "story": "Cyril Tong (1899–1962) was a child of George David Tong and Emily Lickiss, and a brother of James Bernard Tong. The 2008 family booklet says he married Edith Page in 1925.",
       "birthPlace": "drypool",
       "birth": "Sep quarter 1899",
       "birthYear": 1899,
@@ -1262,49 +1382,6 @@ window.FAMILY = {
       "name": "Cyril Tong",
       "short": "Cyril",
       "initials": "CT",
-      "sex": "M",
-      "relation": "2nd great-uncle",
-      "surname": "Tong",
-      "father": "george_david_tong",
-      "mother": "emily_lickiss"
-    },
-    "george_fenby_tong": {
-      "death": null,
-      "deathYear": null,
-      "living": null,
-      "maiden": null,
-      "spouses": [],
-      "children": [],
-      "siblings": [
-        "cyril_tong",
-        "james",
-        "edith_tong",
-        "joseph_w_tong",
-        "harry_tong_1918",
-        "sidney_tong"
-      ],
-      "events": [
-        {
-          "year": 1903,
-          "date": "Jun quarter 1903",
-          "place": "sculcoates",
-          "title": "Birth registered",
-          "detail": "FreeBMD: Tong, George Fenby, Sculcoates, 9d/171. Yorkshire BMD HES/54/9.",
-          "source": "freebmd-lickiss-children"
-        }
-      ],
-      "sources": [
-        "freebmd-lickiss-children"
-      ],
-      "notes": "Optional sibling of James. Included in the family drawer only.",
-      "story": "George Fenby Tong was registered in the Tong–Lickiss family in the Hull area and is a sibling of James Bernard Tong, not an ancestral slot on the fan.",
-      "birthPlace": "sculcoates",
-      "birth": "Jun quarter 1903",
-      "birthYear": 1903,
-      "id": "george_fenby_tong",
-      "name": "George Fenby Tong",
-      "short": "George F",
-      "initials": "GF",
       "sex": "M",
       "relation": "2nd great-uncle",
       "surname": "Tong",
@@ -1319,9 +1396,14 @@ window.FAMILY = {
       "spouses": [],
       "children": [],
       "siblings": [
+        "gertrude_ann_tong",
         "cyril_tong",
-        "george_fenby_tong",
+        "john_suddaby_tong",
+        "hilda_tong",
         "james",
+        "emily_tong_1906",
+        "george_howden_tong",
+        "edna_elizabeth_tong",
         "joseph_w_tong",
         "harry_tong_1918",
         "sidney_tong"
@@ -1337,9 +1419,10 @@ window.FAMILY = {
         }
       ],
       "sources": [
-        "freebmd-lickiss-children"
+        "freebmd-lickiss-children",
+        "booklet-2008-descendants"
       ],
-      "notes": "Optional sibling of James. Included in the family drawer only.",
+      "notes": "Listed in the 2008 family booklet as a child of George David Tong and Emily Lickiss. Her page of the booklet has not been seen.",
       "story": "Edith Tong was registered in the Tong–Lickiss family in the Hull area and is a sibling of James Bernard Tong, not an ancestral slot on the fan.",
       "birthPlace": "sculcoates",
       "birth": "Sep quarter 1913",
@@ -1355,16 +1438,25 @@ window.FAMILY = {
       "mother": "emily_lickiss"
     },
     "joseph_w_tong": {
-      "death": null,
-      "deathYear": null,
-      "living": null,
+      "death": "2003",
+      "deathYear": 2003,
+      "living": false,
       "maiden": null,
-      "spouses": [],
-      "children": [],
+      "spouses": [
+        "gladys_hall"
+      ],
+      "children": [
+        "alison_tong"
+      ],
       "siblings": [
+        "gertrude_ann_tong",
         "cyril_tong",
-        "george_fenby_tong",
+        "john_suddaby_tong",
+        "hilda_tong",
         "james",
+        "emily_tong_1906",
+        "george_howden_tong",
+        "edna_elizabeth_tong",
         "edith_tong",
         "harry_tong_1918",
         "sidney_tong"
@@ -1377,18 +1469,27 @@ window.FAMILY = {
           "title": "Birth registered",
           "detail": "FreeBMD: Tong, Joseph W, MMN Lickiss, Sculcoates, 9d/342.",
           "source": "freebmd-lickiss-children"
+        },
+        {
+          "year": 2003,
+          "date": "2003",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 2003, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
         }
       ],
       "sources": [
-        "freebmd-lickiss-children"
+        "freebmd-lickiss-children",
+        "booklet-2008-descendants"
       ],
-      "notes": "Optional sibling of James. Included in the family drawer only.",
-      "story": "Joseph W Tong was registered in the Tong–Lickiss family in the Hull area and is a sibling of James Bernard Tong, not an ancestral slot on the fan.",
+      "notes": "Named in the 2008 family booklet as a child of George David Tong and Emily Lickiss. The birth is from the civil index; the death year is from the booklet.",
+      "story": "Joseph William Tong (1915–2003) was a child of George David Tong and Emily Lickiss, and a brother of James Bernard Tong. The 2008 family booklet says he married Gladys Hall.",
       "birthPlace": "sculcoates",
       "birth": "Mar quarter 1915",
       "birthYear": 1915,
       "id": "joseph_w_tong",
-      "name": "Joseph W Tong",
+      "name": "Joseph William Tong",
       "short": "Joseph",
       "initials": "JT",
       "sex": "M",
@@ -1407,9 +1508,14 @@ window.FAMILY = {
       ],
       "children": [],
       "siblings": [
+        "gertrude_ann_tong",
         "cyril_tong",
-        "george_fenby_tong",
+        "john_suddaby_tong",
+        "hilda_tong",
         "james",
+        "emily_tong_1906",
+        "george_howden_tong",
+        "edna_elizabeth_tong",
         "edith_tong",
         "joseph_w_tong",
         "sidney_tong"
@@ -1434,9 +1540,10 @@ window.FAMILY = {
       ],
       "sources": [
         "freebmd-lickiss-children",
-        "grave-hedon-tong"
+        "grave-hedon-tong",
+        "booklet-2008-descendants"
       ],
-      "notes": "Optional sibling of James. Included in the family drawer only. The Hedon gravestone names Harry and Gladys below George David and Emily Tong. It does not state that Harry was their son. He is matched by the shared stone, the forename, and his age: 84 in January 2003 fits a birth registered in the March quarter of 1918.",
+      "notes": "The Hedon gravestone names Harry and Gladys below George David and Emily Tong. It does not state that Harry was their son. He is matched by the shared stone, the forename, and his age: 84 in January 2003 fits a birth registered in the March quarter of 1918. The 2008 family booklet confirms this: Harry, 1918–2003, a child of George David and Emily, married Gladys Jones, 1921–1990.",
       "story": "Harry Tong was registered in the Tong–Lickiss family in the Hull area and is a sibling of James Bernard Tong, not an ancestral slot on the fan. He died on 21 January 2003, aged 84, and is named with his wife Gladys on the same gravestone in Hedon Cemetery as George David and Emily Tong.",
       "birthPlace": "sculcoates",
       "birth": "Mar quarter 1918",
@@ -1455,7 +1562,7 @@ window.FAMILY = {
       "death": "10 Oct 1990",
       "deathYear": 1990,
       "living": false,
-      "maiden": null,
+      "maiden": "Jones",
       "spouses": [
         "harry_tong_1918"
       ],
@@ -1472,10 +1579,11 @@ window.FAMILY = {
         }
       ],
       "sources": [
-        "grave-hedon-tong"
+        "grave-hedon-tong",
+        "booklet-2008-descendants"
       ],
-      "notes": "Known only from the Hedon gravestone. Her birth year is worked out from her age, 69, in October 1990. Her maiden name and marriage record have not been found.",
-      "story": "Gladys Tong was the wife of Harry Tong. She died on 10 October 1990, aged 69, and is named on the Tong gravestone in Hedon Cemetery.",
+      "notes": "Named on the Hedon gravestone and in the 2008 family booklet, which gives her maiden name as Jones and her years as 1921–1990. The marriage record has not been found.",
+      "story": "Gladys Jones married Harry Tong. She died on 10 October 1990, aged 69, and is named on the Tong gravestone in Hedon Cemetery.",
       "birthPlace": null,
       "birth": "about 1921",
       "birthYear": 1921,
@@ -1485,19 +1593,26 @@ window.FAMILY = {
       "initials": "GT",
       "sex": "F",
       "relation": "2nd great-aunt by marriage",
-      "surname": "Tong"
+      "surname": "Jones"
     },
     "sidney_tong": {
-      "death": null,
-      "deathYear": null,
-      "living": null,
+      "death": "2008",
+      "deathYear": 2008,
+      "living": false,
       "maiden": null,
-      "spouses": [],
+      "spouses": [
+        "jeannie_pringle"
+      ],
       "children": [],
       "siblings": [
+        "gertrude_ann_tong",
         "cyril_tong",
-        "george_fenby_tong",
+        "john_suddaby_tong",
+        "hilda_tong",
         "james",
+        "emily_tong_1906",
+        "george_howden_tong",
+        "edna_elizabeth_tong",
         "edith_tong",
         "joseph_w_tong",
         "harry_tong_1918"
@@ -1510,13 +1625,22 @@ window.FAMILY = {
           "title": "Birth registered",
           "detail": "FreeBMD: Tong, Sidney, MMN Lickiss, Sculcoates, 9d/361.",
           "source": "freebmd-lickiss-children"
+        },
+        {
+          "year": 2008,
+          "date": "2008",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 2008. The printed booklet of August 2008 shows no death year; 2008 is written in by hand.",
+          "source": "booklet-2008-descendants"
         }
       ],
       "sources": [
-        "freebmd-lickiss-children"
+        "freebmd-lickiss-children",
+        "booklet-2008-descendants"
       ],
-      "notes": "Optional sibling of James. Included in the family drawer only.",
-      "story": "Sidney Tong was registered in the Tong–Lickiss family in the Hull area and is a sibling of James Bernard Tong, not an ancestral slot on the fan.",
+      "notes": "Named in the 2008 family booklet as a child of George David Tong and Emily Lickiss. The birth is from the civil index; the death year is from the booklet. The death year 2008 is a handwritten addition to the booklet.",
+      "story": "Sidney Tong (1920–2008) was a child of George David Tong and Emily Lickiss, and a brother of James Bernard Tong. The 2008 family booklet says he married Jeannie Pringle.",
       "birthPlace": "sculcoates",
       "birth": "Jun quarter 1920",
       "birthYear": 1920,
@@ -1560,6 +1684,30 @@ window.FAMILY = {
           "source": "freebmd-suddaby-birth"
         },
         {
+          "year": 1841,
+          "date": "1841",
+          "place": "keyingham",
+          "title": "1841 census",
+          "detail": "The booklet reports him, aged 4, with his father, mother and brothers Joseph, William and David in Keyingham. The census transcript has the family as Long.",
+          "source": "booklet-2008-tong"
+        },
+        {
+          "year": 1851,
+          "date": "1851",
+          "place": "keyingham",
+          "title": "1851 census",
+          "detail": "The booklet reports him, aged 13, at home with his father David Tong, his mother Elizabeth Ancock and his brothers. The census image has not been read.",
+          "source": "booklet-2008-tong"
+        },
+        {
+          "year": 1861,
+          "date": "1861",
+          "place": "keyingham",
+          "title": "1861 census",
+          "detail": "The booklet reports him, aged about 23, a cordwainer in the household of Henry Clark, cordwainer, Keyingham.",
+          "source": "booklet-2008-tong"
+        },
+        {
           "year": 1862,
           "date": "Dec quarter 1862",
           "place": "patrington",
@@ -1574,6 +1722,14 @@ window.FAMILY = {
           "title": "1871 census",
           "detail": "FreeCEN transcript: head, married, aged 34, shoemaker, born Keyingham, with wife Elizabeth, 28, and children Elizabeth, 7, Martha, 3, and Sushannah, 1, at Fitling. RG10/4800, folio 39, page 5.",
           "source": "freecen-1871-tong"
+        },
+        {
+          "year": 1881,
+          "date": "1881",
+          "place": "fitling",
+          "title": "1881 census",
+          "detail": "The booklet reports him as a shoemaker in Fitling with his wife, seven children and an apprentice, Robert Woodhouse.",
+          "source": "booklet-2008-tong"
         },
         {
           "year": 1896,
@@ -1599,9 +1755,11 @@ window.FAMILY = {
         "freebmd-suddaby-death",
         "freebmd-suddaby-birth",
         "ybmd-suddaby-birth",
-        "freecen-1871-tong"
+        "freecen-1871-tong",
+        "booklet-2008-tong",
+        "grave-humbleton-tong"
       ],
-      "notes": "alan_tong.GED @I080@. The GRO death (Mar qtr 1896 Skirlaugh 9d/195, age 58) is a year after the Fitling burial date in the GEDCOM, 4 March 1895. The gravestone at St Peter, Humbleton, says he died on 1 March 1896, aged 58, which agrees with the GRO death. The burial date is unresolved until the Humbleton burial register is read.",
+      "notes": "alan_tong.GED @I080@. The GRO death (Mar qtr 1896 Skirlaugh 9d/195, age 58) is a year after the Fitling burial date in the GEDCOM, 4 March 1895. The gravestone at St Peter, Humbleton, says he died on 1 March 1896, aged 58, which agrees with the GRO death. The burial date is unresolved until the Humbleton burial register is read. The 2008 family booklet puts him in the household of David Tong and Elizabeth Ancock in 1851. That is the first source seen here to describe a record naming his father, but it is a compiled account. The 1851 Keyingham census image would prove it.",
       "story": "Suddaby Tong was christened at Keyingham on 29 October 1837. He married Elizabeth Baker in the Patrington district in the December quarter of 1862. His gravestone at Humbleton says he died on 1 March 1896, aged 58, and his death was registered at Skirlaugh in the March quarter of 1896. The date of his burial is unresolved.",
       "birthPlace": "keyingham",
       "birth": "29 Oct 1837",
@@ -1617,8 +1775,8 @@ window.FAMILY = {
       "mother": "elizabeth_ancock"
     },
     "elizabeth_baker": {
-      "death": null,
-      "deathYear": null,
+      "death": "20 Jun 1908",
+      "deathYear": 1908,
       "living": false,
       "maiden": "Baker",
       "spouses": [
@@ -1638,6 +1796,14 @@ window.FAMILY = {
           "source": "alan-tong-ged"
         },
         {
+          "year": 1851,
+          "date": "1851",
+          "place": null,
+          "title": "1851 census",
+          "detail": "The booklet reports her, aged 8, with her parents George and Martha Baker, an older brother and three younger siblings at Kirton, Lincolnshire. It places that Kirton near Boston; there is also a Kirton in Lindsey, close to a Northorpe.",
+          "source": "booklet-2008-tong"
+        },
+        {
           "year": 1862,
           "date": "Dec quarter 1862",
           "place": "patrington",
@@ -1652,15 +1818,34 @@ window.FAMILY = {
           "title": "1871 census",
           "detail": "FreeCEN transcript: wife of Suddaby Tong, aged 28, born Northorpe, Lincolnshire, at Fitling. RG10/4800, folio 39, page 5.",
           "source": "freecen-1871-tong"
+        },
+        {
+          "year": 1901,
+          "date": "1901",
+          "place": "elstronwick",
+          "title": "1901 census",
+          "detail": "The booklet reports her in Elstronwick with her granddaughter Gertrude.",
+          "source": "booklet-2008-tong"
+        },
+        {
+          "year": 1908,
+          "date": "20 Jun 1908",
+          "place": null,
+          "title": "Death",
+          "detail": "The Humbleton gravestone says she died on 20 June 1908, aged 65. Yorkshire BMD: Humbleton, 1908, HUMN/3/404.",
+          "source": "grave-humbleton-tong"
         }
       ],
       "sources": [
         "alan-tong-ged",
         "freebmd-suddaby-marriage",
-        "freecen-1871-tong"
+        "freecen-1871-tong",
+        "booklet-2008-tong",
+        "grave-humbleton-tong",
+        "ybmd-elizabeth-baker-death"
       ],
-      "notes": "alan_tong.GED @I102@. Parents not attached. The 1871 census gives her age as 28 and her birthplace as Northorpe, Lincolnshire. Which Northorpe is unresolved. A boarder in the household, Henry Baker, was born at Kirton Lindsey, which is a lead to the Northorpe near Gainsborough and not proof.",
-      "story": "Elizabeth Baker was born about 1843 in Lincolnshire, at Northorpe according to the 1871 census. She married Suddaby Tong in the Patrington district in 1862.",
+      "notes": "alan_tong.GED @I102@. Her parents George and Martha Baker are from the 2008 family booklet, which takes them from the 1851 census. The 1871 census gives her age as 28 and her birthplace as Northorpe, Lincolnshire. Which Northorpe is unresolved. A boarder in the household, Henry Baker, was born at Kirton Lindsey, which is a lead to the Northorpe near Gainsborough and not proof. The booklet thinks Henry was probably her brother.",
+      "story": "Elizabeth Baker was born about 1843 in Lincolnshire, at Northorpe according to the 1871 census. She married Suddaby Tong in the Patrington district in 1862. She died on 20 June 1908, aged 65.",
       "birthPlace": null,
       "birth": "about 1843",
       "birthYear": 1843,
@@ -1670,7 +1855,9 @@ window.FAMILY = {
       "initials": "EB",
       "sex": "F",
       "relation": "3rd great-grandmother",
-      "surname": "Baker"
+      "surname": "Baker",
+      "father": "george_baker_1809",
+      "mother": "martha_baker_1814"
     },
     "david_tong_1799": {
       "death": "1 Nov 1862",
@@ -1702,6 +1889,30 @@ window.FAMILY = {
           "source": "alan-tong-ged"
         },
         {
+          "year": 1841,
+          "date": "1841",
+          "place": "keyingham",
+          "title": "1841 census",
+          "detail": "The booklet reports him as a tailor in Keyingham with two apprentices, his wife Elizabeth Ancock and sons.",
+          "source": "booklet-2008-tong"
+        },
+        {
+          "year": 1851,
+          "date": "1851",
+          "place": "keyingham",
+          "title": "1851 census",
+          "detail": "The booklet reports him as a master tailor in Keyingham employing one man and one apprentice, with his wife and three sons.",
+          "source": "booklet-2008-tong"
+        },
+        {
+          "year": 1861,
+          "date": "1861",
+          "place": "keyingham",
+          "title": "1861 census",
+          "detail": "The booklet reports him, a widower and still a tailor, with his son Joseph and Joseph’s wife Susannah in High Street, Keyingham.",
+          "source": "booklet-2008-tong"
+        },
+        {
           "year": 1862,
           "date": "1 Nov 1862",
           "place": "keyingham",
@@ -1713,9 +1924,10 @@ window.FAMILY = {
       "sources": [
         "alan-tong-ged",
         "tongefamily-wills",
-        "freebmd-david1799-death"
+        "freebmd-david1799-death",
+        "booklet-2008-tong"
       ],
-      "notes": "alan_tong.GED @I037@. Probate of 1862 names Suddaby Tong of Sutton, cowkeeper, as brother and administrator; that Suddaby is a sibling of this David, not his son of the same name.",
+      "notes": "alan_tong.GED @I037@. Probate of 1862 names Suddaby Tong of Sutton, cowkeeper, as brother and administrator; that Suddaby is a sibling of this David, not his son of the same name. The booklet says two young sons, William, aged 4, and Suddaby, aged 6 months, died within ten days of each other in 1834, and the next two sons were given their names.",
       "story": "David Tong was christened at Welwick on 13 May 1799, married at Keyingham on 3 January 1829, and died at Keyingham on 1 November 1862. The GRO death is December quarter 1862, Patrington 9d/168.",
       "birthPlace": "welwick",
       "birth": "13 May 1799",
@@ -1752,6 +1964,14 @@ window.FAMILY = {
           "source": "alan-tong-ged"
         },
         {
+          "year": 1851,
+          "date": "1851",
+          "place": "keyingham",
+          "title": "1851 census",
+          "detail": "The booklet reports her in Keyingham with her husband David Tong and three sons.",
+          "source": "booklet-2008-tong"
+        },
+        {
           "year": 1859,
           "date": "14 Sep 1859",
           "place": "keyingham",
@@ -1761,9 +1981,10 @@ window.FAMILY = {
         }
       ],
       "sources": [
-        "alan-tong-ged"
+        "alan-tong-ged",
+        "booklet-2008-tong"
       ],
-      "notes": "alan_tong.GED @I074@. Parents not attached.",
+      "notes": "alan_tong.GED @I074@. Parents not attached. The booklet says she had died by 1861, which agrees with the 1859 burial.",
       "story": "Elizabeth Ancock was christened at Keyingham on 26 May 1799 and buried there on 14 September 1859.",
       "birthPlace": "keyingham",
       "birth": "26 May 1799",
@@ -1806,6 +2027,14 @@ window.FAMILY = {
           "source": "alan-tong-ged"
         },
         {
+          "year": 1841,
+          "date": "1841",
+          "place": "keyingham",
+          "title": "1841 census",
+          "detail": "The booklet reports him as an agricultural labourer, aged 75, in Keyingham with his wife Sarah, next door to his son David.",
+          "source": "booklet-2008-tong"
+        },
+        {
           "year": 1848,
           "date": "12 Jun 1848",
           "place": "patrington",
@@ -1818,9 +2047,10 @@ window.FAMILY = {
         "alan-tong-ged",
         "tongefamily-alan",
         "freebmd-david1767-death",
-        "freereg-david1767-baptism"
+        "freereg-david1767-baptism",
+        "booklet-2008-tong"
       ],
-      "notes": "alan_tong.GED @I302@. This is the Humber crossing: Lincolnshire (Great Limber, Keelby, Immingham) into the East Riding (Welwick, Keyingham). The FreeREG baptism names his father John and mother Mary, but it is a transcript and has not been checked on the register image. No record read so far ties that John to the John Tong of the Keelby marriage and burial, so the parent link is not confirmed.",
+      "notes": "alan_tong.GED @I302@. This is the Humber crossing: Lincolnshire (Great Limber, Keelby, Immingham) into the East Riding (Welwick, Keyingham). The FreeREG baptism names his father John and mother Mary, but it is a transcript and has not been checked on the register image. No record read so far ties that John to the John Tong of the Keelby marriage and burial, so the parent link is not confirmed. The booklet says he and Sarah had nine children.",
       "story": "David Tong was christened at Great Limber, Lincolnshire, on 26 March 1767. He married Sarah Suddaby at Welwick on 31 August 1794, died on 12 June 1848, and his death was registered at Patrington in the June quarter of 1848.",
       "birthPlace": "greatlimber",
       "birth": "26 Mar 1767",
@@ -1865,6 +2095,14 @@ window.FAMILY = {
           "source": "alan-tong-ged"
         },
         {
+          "year": 1841,
+          "date": "1841",
+          "place": "keyingham",
+          "title": "1841 census",
+          "detail": "The booklet reports her in Keyingham with her husband David Tong.",
+          "source": "booklet-2008-tong"
+        },
+        {
           "year": 1859,
           "date": "18 Jan 1859",
           "place": null,
@@ -1874,10 +2112,11 @@ window.FAMILY = {
         }
       ],
       "sources": [
-        "alan-tong-ged"
+        "alan-tong-ged",
+        "booklet-2008-tong"
       ],
-      "notes": "alan_tong.GED @I303@.",
-      "story": "Sarah Suddaby was christened at Welwick on 6 November 1774 and died on 18 January 1859.",
+      "notes": "alan_tong.GED @I303@. Her death date is disputed: alan_tong.GED gives 18 January 1859, and the 2008 family booklet says she died in 1864 aged 90. No death record has been read.",
+      "story": "Sarah Suddaby was christened at Welwick on 6 November 1774 and died on 18 January 1859 according to one compiled tree, or in 1864 according to the 2008 family booklet.",
       "birthPlace": "welwick",
       "birth": "6 Nov 1774",
       "birthYear": 1774,
@@ -1941,9 +2180,10 @@ window.FAMILY = {
         "tongefamily-alan",
         "freereg-david1767-baptism",
         "freereg-tong-kerk-marriage",
-        "freereg-john-burial"
+        "freereg-john-burial",
+        "booklet-2008-tong"
       ],
-      "notes": "alan_tong.GED @I132@. After Mary Kerk’s burial in 1770 he later married Thomasin Willerton; that second marriage is not on the ancestral fan. The Keelby marriage and burial are FreeREG transcripts, not register images. Age 83 at burial fits a birth about 1736. Neither entry names his father, so the link to William Tong is not proven.",
+      "notes": "alan_tong.GED @I132@. After Mary Kerk’s burial in 1770 he later married Thomasin Willerton; that second marriage is not on the ancestral fan. The Keelby marriage and burial are FreeREG transcripts, not register images. Age 83 at burial fits a birth about 1736. Neither entry names his father, so the link to William Tong is not proven. The 2008 family booklet dates the second marriage to 2 January 1771 and his birth to about 1735.",
       "story": "John Tong was christened about 1736 at Immingham. Banns with Mary Kerk were called at Keelby on 19 October, 2 November and 16 November 1760; they married there on 25 November 1760. He was buried at Keelby on 7 May 1819.",
       "birthPlace": "immingham",
       "birth": "about 1736",
@@ -2045,9 +2285,10 @@ window.FAMILY = {
         }
       ],
       "sources": [
-        "alan-tong-ged"
+        "alan-tong-ged",
+        "booklet-2008-tong"
       ],
-      "notes": "alan_tong.GED @I119@. His father is not named in the compiled tree; his mother Sarah Suddaby (@I213@) is attached.",
+      "notes": "alan_tong.GED @I119@. His father is not named in the compiled tree; his mother Sarah Suddaby (@I213@) is attached. The 2008 family booklet says his father was born about 1711 and that his name is not known.",
       "story": "William Suddaby was christened at Easington on 22 February 1735 and married Elizabeth Hobson at Welwick on 23 November 1763.",
       "birthPlace": "easington",
       "birth": "22 Feb 1735",
@@ -2093,7 +2334,8 @@ window.FAMILY = {
         }
       ],
       "sources": [
-        "alan-tong-ged"
+        "alan-tong-ged",
+        "booklet-2008-tong"
       ],
       "notes": "alan_tong.GED @I120@.",
       "story": "Elizabeth Hobson was born about 1742 at Easington and married William Suddaby at Welwick in 1763.",
@@ -2134,9 +2376,10 @@ window.FAMILY = {
       ],
       "sources": [
         "alan-tong-ged",
-        "tongefamily-alan"
+        "tongefamily-alan",
+        "booklet-2008-tong"
       ],
-      "notes": "alan_tong.GED @I251@. Earlier Tong generations are not attached on the fan.",
+      "notes": "alan_tong.GED @I251@. Earlier Tong generations are not attached on the fan. The 2008 family booklet gives his birth as about 1708.",
       "story": "William Tong married Ann Smith at Immingham on 14 May 1734. He stands at the outer ring of the ten-generation fan from Elliott.",
       "birthPlace": "immingham",
       "birth": "about 1714",
@@ -2172,9 +2415,10 @@ window.FAMILY = {
         }
       ],
       "sources": [
-        "alan-tong-ged"
+        "alan-tong-ged",
+        "booklet-2008-tong"
       ],
-      "notes": "alan_tong.GED @I252@. Unrelated to Tracey J Smith two centuries later. Parents not attached.",
+      "notes": "alan_tong.GED @I252@. Unrelated to Tracey J Smith two centuries later. Parents not attached. The 2008 family booklet gives her birth as about 1713.",
       "story": "Ann Smith married William Tong at Immingham on 14 May 1734.",
       "birthPlace": "immingham",
       "birth": "about 1714",
@@ -2267,21 +2511,14 @@ window.FAMILY = {
           "title": "Burial",
           "detail": "Buried 24 October 1746. alan_tong.GED @I206@.",
           "source": "alan-tong-ged"
-        },
-        {
-          "year": 1670,
-          "date": "abt 1670",
-          "place": "easington",
-          "title": "Parents (not on fan)",
-          "detail": "GEDCOM Gen 11: Robert Hobson @I205@ and Hannah Clark @I204@. Gen 12: Michaell Clarke @I201@ and Hannah Brown @I202@. Beyond the ten-generation fan from Elliott.",
-          "source": "alan-tong-ged"
         }
       ],
       "sources": [
-        "alan-tong-ged"
+        "alan-tong-ged",
+        "booklet-2008-tong"
       ],
-      "notes": "alan_tong.GED @I206@. The next generations are recorded in the GEDCOM but sit beyond the ten-generation fan from Elliott: Gen 11 Robert Hobson @I205@ and Hannah Clark @I204@; Gen 12 Michaell Clarke @I201@ and Hannah Brown @I202@. They are cited here only, not drawn as people.",
-      "story": "William Hopson was christened at Easington on 1 July 1694, married there on 7 July 1734, and was buried on 24 October 1746. He is the outermost proven ancestor on this fan.",
+      "notes": "alan_tong.GED @I206@. The compiled tree and the 2008 family booklet both name his parents as Robert Hobson and Hannah Clark or Clarke.",
+      "story": "William Hopson was christened at Easington on 1 July 1694, married there on 7 July 1734, and was buried on 24 October 1746. His parents were Robert Hobson and Hannah Clarke.",
       "birthPlace": "easington",
       "birth": "1 Jul 1694",
       "birthYear": 1694,
@@ -2291,7 +2528,9 @@ window.FAMILY = {
       "initials": "WH",
       "sex": "M",
       "relation": "7th great-grandfather",
-      "surname": "Hobson"
+      "surname": "Hobson",
+      "father": "robert_hobson_1667",
+      "mother": "hannah_clarke_1666"
     },
     "mary_homshaw": {
       "death": null,
@@ -2324,7 +2563,8 @@ window.FAMILY = {
         }
       ],
       "sources": [
-        "alan-tong-ged"
+        "alan-tong-ged",
+        "booklet-2008-tong"
       ],
       "notes": "alan_tong.GED @I207@. Parents not attached.",
       "story": "Mary Homshaw was born about 1694 and married William Hopson at Easington in 1734.",
@@ -2547,7 +2787,8 @@ window.FAMILY = {
       ],
       "sources": [
         "freebmd-edward-cook-marriage",
-        "ybmd-edward-cook-marriage"
+        "ybmd-edward-cook-marriage",
+        "census-1851-cook"
       ],
       "notes": "Parents not attached.",
       "story": "Sarah Jane Parker was born about 1844 in Hull and married Edward Cook there in 1872.",
@@ -4234,6 +4475,2284 @@ window.FAMILY = {
       "surname": "Tong",
       "father": "harry",
       "mother": "alexandra"
+    },
+    "gertrude_ann_tong": {
+      "death": "1984",
+      "deathYear": 1984,
+      "living": false,
+      "maiden": "Tong",
+      "spouses": [
+        "hosea_wilkinson"
+      ],
+      "children": [],
+      "siblings": [
+        "cyril_tong",
+        "john_suddaby_tong",
+        "hilda_tong",
+        "james",
+        "emily_tong_1906",
+        "george_howden_tong",
+        "edna_elizabeth_tong",
+        "edith_tong",
+        "joseph_w_tong",
+        "harry_tong_1918",
+        "sidney_tong"
+      ],
+      "events": [
+        {
+          "year": 1898,
+          "date": "1898",
+          "place": "drypool",
+          "title": "Birth registered",
+          "detail": "Yorkshire BMD: Tong, Gertrude A, 1898, Drypool, DRY/68/65.",
+          "source": "ybmd-tong-lickiss-siblings"
+        },
+        {
+          "year": 1984,
+          "date": "1984",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 1984, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        }
+      ],
+      "sources": [
+        "ybmd-tong-lickiss-siblings",
+        "booklet-2008-descendants"
+      ],
+      "notes": "Named in the 2008 family booklet as a child of George David Tong and Emily Lickiss. The booklet gives years only, and no certificate has been read.",
+      "story": "Gertrude Ann Tong (1898–1984) was a child of George David Tong and Emily Lickiss, and a sister of James Bernard Tong. The 2008 family booklet says she married Hosea Wilkinson.",
+      "birthPlace": "drypool",
+      "birth": "1898",
+      "birthYear": 1898,
+      "id": "gertrude_ann_tong",
+      "name": "Gertrude Ann Wilkinson",
+      "short": "Gertrude",
+      "initials": "GAW",
+      "sex": "F",
+      "relation": "2nd great-aunt",
+      "surname": "Tong",
+      "father": "george_david_tong",
+      "mother": "emily_lickiss"
+    },
+    "john_suddaby_tong": {
+      "death": "1982",
+      "deathYear": 1982,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "jessie_medforth"
+      ],
+      "children": [],
+      "siblings": [
+        "gertrude_ann_tong",
+        "cyril_tong",
+        "hilda_tong",
+        "james",
+        "emily_tong_1906",
+        "george_howden_tong",
+        "edna_elizabeth_tong",
+        "edith_tong",
+        "joseph_w_tong",
+        "harry_tong_1918",
+        "sidney_tong"
+      ],
+      "events": [
+        {
+          "year": 1902,
+          "date": "1902",
+          "place": null,
+          "title": "Birth registered",
+          "detail": "Yorkshire BMD: Tong, John Suddaby, 1902, Humbleton, HUMN/5/477.",
+          "source": "ybmd-tong-lickiss-siblings"
+        },
+        {
+          "year": 1982,
+          "date": "1982",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 1982, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        }
+      ],
+      "sources": [
+        "ybmd-tong-lickiss-siblings",
+        "booklet-2008-descendants"
+      ],
+      "notes": "Named in the 2008 family booklet as a child of George David Tong and Emily Lickiss. The booklet gives years only, and no certificate has been read. His name repeats Suddaby, his grandfather’s first name.",
+      "story": "John Suddaby Tong (1902–1982) was a child of George David Tong and Emily Lickiss, and a brother of James Bernard Tong. The 2008 family booklet says he married Jessie Medforth.",
+      "birthPlace": null,
+      "birth": "1902",
+      "birthYear": 1902,
+      "id": "john_suddaby_tong",
+      "name": "John Suddaby Tong",
+      "short": "John S",
+      "initials": "JST",
+      "sex": "M",
+      "relation": "2nd great-uncle",
+      "surname": "Tong",
+      "father": "george_david_tong",
+      "mother": "emily_lickiss"
+    },
+    "hilda_tong": {
+      "death": "1993",
+      "deathYear": 1993,
+      "living": false,
+      "maiden": "Tong",
+      "spouses": [
+        "leonard_sharp"
+      ],
+      "children": [],
+      "siblings": [
+        "gertrude_ann_tong",
+        "cyril_tong",
+        "john_suddaby_tong",
+        "james",
+        "emily_tong_1906",
+        "george_howden_tong",
+        "edna_elizabeth_tong",
+        "edith_tong",
+        "joseph_w_tong",
+        "harry_tong_1918",
+        "sidney_tong"
+      ],
+      "events": [
+        {
+          "year": 1903,
+          "date": "1903",
+          "place": null,
+          "title": "Birth registered",
+          "detail": "Yorkshire BMD: Tong, Hilda, 1903, Humbleton, HUMN/5/500.",
+          "source": "ybmd-tong-lickiss-siblings"
+        },
+        {
+          "year": 1930,
+          "date": "1930",
+          "place": null,
+          "title": "Marriage",
+          "detail": "Yorkshire BMD: Tong, Hilda, married Sharp, Leonard, 1930, Sculcoates Register Office, SRO/135/27.",
+          "source": "ybmd-tong-lickiss-siblings"
+        },
+        {
+          "year": 1993,
+          "date": "1993",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 1993, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        }
+      ],
+      "sources": [
+        "ybmd-tong-lickiss-siblings",
+        "booklet-2008-descendants"
+      ],
+      "notes": "Named in the 2008 family booklet as a child of George David Tong and Emily Lickiss. The booklet gives years only, and no certificate has been read.",
+      "story": "Hilda Tong (1903–1993) was a child of George David Tong and Emily Lickiss, and a sister of James Bernard Tong. The 2008 family booklet says she married Leonard Sharp in 1930.",
+      "birthPlace": null,
+      "birth": "1903",
+      "birthYear": 1903,
+      "id": "hilda_tong",
+      "name": "Hilda Sharp",
+      "short": "Hilda",
+      "initials": "HS",
+      "sex": "F",
+      "relation": "2nd great-aunt",
+      "surname": "Tong",
+      "father": "george_david_tong",
+      "mother": "emily_lickiss"
+    },
+    "emily_tong_1906": {
+      "death": "1992",
+      "deathYear": 1992,
+      "living": false,
+      "maiden": "Tong",
+      "spouses": [
+        "henry_goldthorpe"
+      ],
+      "children": [],
+      "siblings": [
+        "gertrude_ann_tong",
+        "cyril_tong",
+        "john_suddaby_tong",
+        "hilda_tong",
+        "james",
+        "george_howden_tong",
+        "edna_elizabeth_tong",
+        "edith_tong",
+        "joseph_w_tong",
+        "harry_tong_1918",
+        "sidney_tong"
+      ],
+      "events": [
+        {
+          "year": 1906,
+          "date": "1906",
+          "place": "hedon",
+          "title": "Birth registered",
+          "detail": "Yorkshire BMD: Tong, Emily, 1906, Hedon, HED/9/258.",
+          "source": "ybmd-tong-lickiss-siblings"
+        },
+        {
+          "year": 1992,
+          "date": "1992",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 1992, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        }
+      ],
+      "sources": [
+        "ybmd-tong-lickiss-siblings",
+        "booklet-2008-descendants"
+      ],
+      "notes": "Named in the 2008 family booklet as a child of George David Tong and Emily Lickiss. The booklet gives years only, and no certificate has been read.",
+      "story": "Emily Tong (1906–1992) was a child of George David Tong and Emily Lickiss, and a sister of James Bernard Tong. The 2008 family booklet says she married Henry Ronald Goldthorpe.",
+      "birthPlace": "hedon",
+      "birth": "1906",
+      "birthYear": 1906,
+      "id": "emily_tong_1906",
+      "name": "Emily Goldthorpe",
+      "short": "Emily",
+      "initials": "EG",
+      "sex": "F",
+      "relation": "2nd great-aunt",
+      "surname": "Tong",
+      "father": "george_david_tong",
+      "mother": "emily_lickiss"
+    },
+    "george_howden_tong": {
+      "death": "2002",
+      "deathYear": 2002,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "dorothy_morris"
+      ],
+      "children": [],
+      "siblings": [
+        "gertrude_ann_tong",
+        "cyril_tong",
+        "john_suddaby_tong",
+        "hilda_tong",
+        "james",
+        "emily_tong_1906",
+        "edna_elizabeth_tong",
+        "edith_tong",
+        "joseph_w_tong",
+        "harry_tong_1918",
+        "sidney_tong"
+      ],
+      "events": [
+        {
+          "year": 1908,
+          "date": "1908",
+          "place": "hedon",
+          "title": "Birth registered",
+          "detail": "Yorkshire BMD: Tong, George H, 1908, Hedon, HED/9/377.",
+          "source": "ybmd-tong-lickiss-siblings"
+        },
+        {
+          "year": 2002,
+          "date": "2002",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 2002, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        }
+      ],
+      "sources": [
+        "ybmd-tong-lickiss-siblings",
+        "booklet-2008-descendants"
+      ],
+      "notes": "Named in the 2008 family booklet as a child of George David Tong and Emily Lickiss. The booklet gives years only, and no certificate has been read.",
+      "story": "George Howden Tong (1908–2002) was a child of George David Tong and Emily Lickiss, and a brother of James Bernard Tong. The 2008 family booklet says he married Dorothy Morris.",
+      "birthPlace": "hedon",
+      "birth": "1908",
+      "birthYear": 1908,
+      "id": "george_howden_tong",
+      "name": "George Howden Tong",
+      "short": "George H",
+      "initials": "GHT",
+      "sex": "M",
+      "relation": "2nd great-uncle",
+      "surname": "Tong",
+      "father": "george_david_tong",
+      "mother": "emily_lickiss"
+    },
+    "edna_elizabeth_tong": {
+      "death": "1993",
+      "deathYear": 1993,
+      "living": false,
+      "maiden": "Tong",
+      "spouses": [
+        "william_carrick",
+        "william_hepke"
+      ],
+      "children": [],
+      "siblings": [
+        "gertrude_ann_tong",
+        "cyril_tong",
+        "john_suddaby_tong",
+        "hilda_tong",
+        "james",
+        "emily_tong_1906",
+        "george_howden_tong",
+        "edith_tong",
+        "joseph_w_tong",
+        "harry_tong_1918",
+        "sidney_tong"
+      ],
+      "events": [
+        {
+          "year": 1910,
+          "date": "1910",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born 1910, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        },
+        {
+          "year": 1936,
+          "date": "1936",
+          "place": null,
+          "title": "Marriage",
+          "detail": "Yorkshire BMD: Tong, Edna E, married Carrick, William, 1936, Sculcoates Register Office, SRO/155/150.",
+          "source": "ybmd-tong-lickiss-siblings"
+        },
+        {
+          "year": 1993,
+          "date": "1993",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 1993, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        }
+      ],
+      "sources": [
+        "booklet-2008-descendants",
+        "ybmd-tong-lickiss-siblings"
+      ],
+      "notes": "Named in the 2008 family booklet as a child of George David Tong and Emily Lickiss. The booklet gives years only, and no certificate has been read.",
+      "story": "Edna Elizabeth Tong (1910–1993) was a child of George David Tong and Emily Lickiss, and a sister of James Bernard Tong. The 2008 family booklet says she married William Carrick in 1936 and later William Hepke.",
+      "birthPlace": null,
+      "birth": "1910",
+      "birthYear": 1910,
+      "id": "edna_elizabeth_tong",
+      "name": "Edna Elizabeth Tong",
+      "short": "Edna E",
+      "initials": "EET",
+      "sex": "F",
+      "relation": "2nd great-aunt",
+      "surname": "Tong",
+      "father": "george_david_tong",
+      "mother": "emily_lickiss"
+    },
+    "hosea_wilkinson": {
+      "death": "1960",
+      "deathYear": 1960,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "gertrude_ann_tong"
+      ],
+      "children": [],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1889,
+          "date": "1889",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born 1889, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        },
+        {
+          "year": 1960,
+          "date": "1960",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 1960, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        }
+      ],
+      "sources": [
+        "booklet-2008-descendants"
+      ],
+      "notes": "Named in the 2008 family booklet, which gives years only. The marriage record has not been found.",
+      "story": "Hosea Wilkinson (1889–1960) married Gertrude Ann Tong, a child of George David Tong and Emily Lickiss.",
+      "birthPlace": null,
+      "birth": "1889",
+      "birthYear": 1889,
+      "id": "hosea_wilkinson",
+      "name": "Hosea Wilkinson",
+      "short": "Hosea",
+      "initials": "HW",
+      "sex": "M",
+      "relation": "2nd great-uncle by marriage",
+      "surname": "Wilkinson"
+    },
+    "edith_page": {
+      "death": "1963",
+      "deathYear": 1963,
+      "living": false,
+      "maiden": "Page",
+      "spouses": [
+        "cyril_tong"
+      ],
+      "children": [],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1901,
+          "date": "1901",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born 1901, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        },
+        {
+          "year": 1925,
+          "date": "1925",
+          "place": null,
+          "title": "Marriage",
+          "detail": "Yorkshire BMD: Tong, Cyril, married Page, Edith, 1925, St Michael and All Angels, Sutton, HY/1/3.",
+          "source": "ybmd-tong-lickiss-siblings"
+        },
+        {
+          "year": 1963,
+          "date": "1963",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 1963, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        }
+      ],
+      "sources": [
+        "booklet-2008-descendants",
+        "ybmd-tong-lickiss-siblings"
+      ],
+      "notes": "Named in the 2008 family booklet, which gives years only. The marriage is in the Yorkshire BMD index.",
+      "story": "Edith Page (1901–1963) married Cyril Tong, a child of George David Tong and Emily Lickiss, in 1925.",
+      "birthPlace": null,
+      "birth": "1901",
+      "birthYear": 1901,
+      "id": "edith_page",
+      "name": "Edith Tong",
+      "short": "Edith",
+      "initials": "ET",
+      "sex": "F",
+      "relation": "2nd great-aunt by marriage",
+      "surname": "Page"
+    },
+    "jessie_medforth": {
+      "death": "1998",
+      "deathYear": 1998,
+      "living": false,
+      "maiden": "Medforth",
+      "spouses": [
+        "john_suddaby_tong"
+      ],
+      "children": [],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1901,
+          "date": "1901",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born 1901, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        },
+        {
+          "year": 1998,
+          "date": "1998",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 1998, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        }
+      ],
+      "sources": [
+        "booklet-2008-descendants"
+      ],
+      "notes": "Named in the 2008 family booklet, which gives years only. The marriage record has not been found.",
+      "story": "Jessie Medforth (1901–1998) married John Suddaby Tong, a child of George David Tong and Emily Lickiss.",
+      "birthPlace": null,
+      "birth": "1901",
+      "birthYear": 1901,
+      "id": "jessie_medforth",
+      "name": "Jessie Tong",
+      "short": "Jessie",
+      "initials": "JT",
+      "sex": "F",
+      "relation": "2nd great-aunt by marriage",
+      "surname": "Medforth"
+    },
+    "leonard_sharp": {
+      "death": "1965",
+      "deathYear": 1965,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "hilda_tong"
+      ],
+      "children": [],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1905,
+          "date": "1905",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born 1905, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        },
+        {
+          "year": 1930,
+          "date": "1930",
+          "place": null,
+          "title": "Marriage",
+          "detail": "Yorkshire BMD: Tong, Hilda, married Sharp, Leonard, 1930, Sculcoates Register Office, SRO/135/27.",
+          "source": "ybmd-tong-lickiss-siblings"
+        },
+        {
+          "year": 1965,
+          "date": "1965",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 1965, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        }
+      ],
+      "sources": [
+        "booklet-2008-descendants",
+        "ybmd-tong-lickiss-siblings"
+      ],
+      "notes": "Named in the 2008 family booklet, which gives years only. The marriage is in the Yorkshire BMD index.",
+      "story": "Leonard Sharp (1905–1965) married Hilda Tong, a child of George David Tong and Emily Lickiss, in 1930.",
+      "birthPlace": null,
+      "birth": "1905",
+      "birthYear": 1905,
+      "id": "leonard_sharp",
+      "name": "Leonard Sharp",
+      "short": "Leonard",
+      "initials": "LS",
+      "sex": "M",
+      "relation": "2nd great-uncle by marriage",
+      "surname": "Sharp"
+    },
+    "henry_goldthorpe": {
+      "death": "1987",
+      "deathYear": 1987,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "emily_tong_1906"
+      ],
+      "children": [],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1910,
+          "date": "1910",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born 1910, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        },
+        {
+          "year": 1987,
+          "date": "1987",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 1987, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        }
+      ],
+      "sources": [
+        "booklet-2008-descendants"
+      ],
+      "notes": "Named in the 2008 family booklet, which gives years only. The marriage record has not been found.",
+      "story": "Henry Ronald Goldthorpe (1910–1987) married Emily Tong, a child of George David Tong and Emily Lickiss.",
+      "birthPlace": null,
+      "birth": "1910",
+      "birthYear": 1910,
+      "id": "henry_goldthorpe",
+      "name": "Henry Ronald Goldthorpe",
+      "short": "Henry",
+      "initials": "HRG",
+      "sex": "M",
+      "relation": "2nd great-uncle by marriage",
+      "surname": "Goldthorpe"
+    },
+    "dorothy_morris": {
+      "death": "1988",
+      "deathYear": 1988,
+      "living": false,
+      "maiden": "Morris",
+      "spouses": [
+        "george_howden_tong"
+      ],
+      "children": [],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1911,
+          "date": "1911",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born 1911, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        },
+        {
+          "year": 1988,
+          "date": "1988",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 1988, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        }
+      ],
+      "sources": [
+        "booklet-2008-descendants"
+      ],
+      "notes": "Named in the 2008 family booklet, which gives years only. The marriage record has not been found.",
+      "story": "Dorothy Morris (1911–1988) married George Howden Tong, a child of George David Tong and Emily Lickiss.",
+      "birthPlace": null,
+      "birth": "1911",
+      "birthYear": 1911,
+      "id": "dorothy_morris",
+      "name": "Dorothy Tong",
+      "short": "Dorothy",
+      "initials": "DT",
+      "sex": "F",
+      "relation": "2nd great-aunt by marriage",
+      "surname": "Morris"
+    },
+    "william_carrick": {
+      "death": "1965",
+      "deathYear": 1965,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "edna_elizabeth_tong"
+      ],
+      "children": [],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1906,
+          "date": "1906",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born 1906, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        },
+        {
+          "year": 1936,
+          "date": "1936",
+          "place": null,
+          "title": "Marriage",
+          "detail": "Yorkshire BMD: Tong, Edna E, married Carrick, William, 1936, Sculcoates Register Office, SRO/155/150.",
+          "source": "ybmd-tong-lickiss-siblings"
+        },
+        {
+          "year": 1965,
+          "date": "1965",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 1965, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        }
+      ],
+      "sources": [
+        "booklet-2008-descendants",
+        "ybmd-tong-lickiss-siblings"
+      ],
+      "notes": "Named in the 2008 family booklet, which gives years only. The marriage is in the Yorkshire BMD index.",
+      "story": "William Carrick (1906–1965) married Edna Elizabeth Tong, a child of George David Tong and Emily Lickiss, in 1936.",
+      "birthPlace": null,
+      "birth": "1906",
+      "birthYear": 1906,
+      "id": "william_carrick",
+      "name": "William Carrick",
+      "short": "William",
+      "initials": "WC",
+      "sex": "M",
+      "relation": "2nd great-uncle by marriage",
+      "surname": "Carrick"
+    },
+    "william_hepke": {
+      "death": "1990",
+      "deathYear": 1990,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "edna_elizabeth_tong"
+      ],
+      "children": [],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1906,
+          "date": "1906",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born 1906, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        },
+        {
+          "year": 1990,
+          "date": "1990",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 1990, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        }
+      ],
+      "sources": [
+        "booklet-2008-descendants"
+      ],
+      "notes": "Named in the 2008 family booklet, which gives years only. The marriage record has not been found.",
+      "story": "William Hepke (1906–1990) married Edna Elizabeth Tong, a child of George David Tong and Emily Lickiss.",
+      "birthPlace": null,
+      "birth": "1906",
+      "birthYear": 1906,
+      "id": "william_hepke",
+      "name": "William Hepke",
+      "short": "William",
+      "initials": "WH",
+      "sex": "M",
+      "relation": "2nd great-uncle by marriage",
+      "surname": "Hepke"
+    },
+    "gladys_hall": {
+      "death": "1991",
+      "deathYear": 1991,
+      "living": false,
+      "maiden": "Hall",
+      "spouses": [
+        "joseph_w_tong"
+      ],
+      "children": [
+        "alison_tong"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1915,
+          "date": "1915",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born 1915, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        },
+        {
+          "year": 1991,
+          "date": "1991",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 1991, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        }
+      ],
+      "sources": [
+        "booklet-2008-descendants"
+      ],
+      "notes": "Named in the 2008 family booklet, which gives years only. The marriage record has not been found.",
+      "story": "Gladys Hall (1915–1991) married Joseph William Tong, a child of George David Tong and Emily Lickiss.",
+      "birthPlace": null,
+      "birth": "1915",
+      "birthYear": 1915,
+      "id": "gladys_hall",
+      "name": "Gladys Tong",
+      "short": "Gladys",
+      "initials": "GT",
+      "sex": "F",
+      "relation": "2nd great-aunt by marriage",
+      "surname": "Hall"
+    },
+    "jeannie_pringle": {
+      "death": "2003",
+      "deathYear": 2003,
+      "living": false,
+      "maiden": "Pringle",
+      "spouses": [
+        "sidney_tong"
+      ],
+      "children": [],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1913,
+          "date": "1913",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born 1913, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        },
+        {
+          "year": 2003,
+          "date": "2003",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 2003, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        }
+      ],
+      "sources": [
+        "booklet-2008-descendants"
+      ],
+      "notes": "Named in the 2008 family booklet, which gives years only. The marriage record has not been found.",
+      "story": "Jeannie Pringle (1913–2003) married Sidney Tong, a child of George David Tong and Emily Lickiss.",
+      "birthPlace": null,
+      "birth": "1913",
+      "birthYear": 1913,
+      "id": "jeannie_pringle",
+      "name": "Jeannie Tong",
+      "short": "Jeannie",
+      "initials": "JT",
+      "sex": "F",
+      "relation": "2nd great-aunt by marriage",
+      "surname": "Pringle"
+    },
+    "alison_tong": {
+      "death": "2000",
+      "deathYear": 2000,
+      "living": false,
+      "maiden": null,
+      "spouses": [],
+      "children": [],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1950,
+          "date": "1950",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born 1950, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        },
+        {
+          "year": 2000,
+          "date": "2000",
+          "place": null,
+          "title": "Death",
+          "detail": "Died 2000, according to the 2008 family booklet.",
+          "source": "booklet-2008-descendants"
+        }
+      ],
+      "sources": [
+        "booklet-2008-descendants"
+      ],
+      "notes": "Named in the 2008 family booklet, which gives years only.",
+      "story": "Alison Tong (1950–2000) was a daughter of Joseph William Tong and Gladys Hall.",
+      "birthPlace": null,
+      "birth": "1950",
+      "birthYear": 1950,
+      "id": "alison_tong",
+      "name": "Alison Tong",
+      "short": "Alison",
+      "initials": "AlT",
+      "sex": "F",
+      "relation": "1st cousin twice removed",
+      "surname": "Tong",
+      "father": "joseph_w_tong",
+      "mother": "gladys_hall"
+    },
+    "george_baker_1809": {
+      "death": null,
+      "deathYear": null,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "martha_baker_1814"
+      ],
+      "children": [
+        "elizabeth_baker"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1851,
+          "date": "1851",
+          "place": null,
+          "title": "1851 census",
+          "detail": "The booklet reports him at Kirton, Lincolnshire, with his wife Martha and their children, including Elizabeth, aged 8.",
+          "source": "booklet-2008-tong"
+        }
+      ],
+      "sources": [
+        "booklet-2008-tong"
+      ],
+      "notes": "The birth year is read from a blurred photograph of the booklet’s chart. No death is given. There are two Kirtons in Lincolnshire, so the place is not mapped.",
+      "story": "George Baker, born about 1809, was the father of Elizabeth Baker, according to the 2008 family booklet. In 1851 the family lived at Kirton, Lincolnshire.",
+      "birthPlace": null,
+      "birth": "about 1809",
+      "birthYear": 1809,
+      "id": "george_baker_1809",
+      "name": "George Baker",
+      "short": "George",
+      "initials": "GB",
+      "sex": "M",
+      "relation": "4th great-grandfather",
+      "surname": "Baker"
+    },
+    "martha_baker_1814": {
+      "death": null,
+      "deathYear": null,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "george_baker_1809"
+      ],
+      "children": [
+        "elizabeth_baker"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1851,
+          "date": "1851",
+          "place": null,
+          "title": "1851 census",
+          "detail": "The booklet reports her at Kirton, Lincolnshire, with her husband George and their children, including Elizabeth, aged 8.",
+          "source": "booklet-2008-tong"
+        }
+      ],
+      "sources": [
+        "booklet-2008-tong"
+      ],
+      "notes": "Her maiden name is not known. The birth year is read from a blurred photograph of the booklet’s chart.",
+      "story": "Martha Baker, born about 1814, was the mother of Elizabeth Baker, according to the 2008 family booklet.",
+      "birthPlace": null,
+      "birth": "about 1814",
+      "birthYear": 1814,
+      "id": "martha_baker_1814",
+      "name": "Martha Baker",
+      "short": "Martha",
+      "initials": "MB",
+      "sex": "F",
+      "relation": "4th great-grandmother",
+      "surname": "Baker"
+    },
+    "robert_hobson_1667": {
+      "death": null,
+      "deathYear": null,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "hannah_clarke_1666"
+      ],
+      "children": [
+        "william_hopson_1694"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1692,
+          "date": "1692",
+          "place": "easington",
+          "title": "Marriage",
+          "detail": "Robert Hobson married Hannah Clarke in Easington in 1692, according to the 2008 family booklet.",
+          "source": "booklet-2008-tong"
+        }
+      ],
+      "sources": [
+        "alan-tong-ged",
+        "booklet-2008-tong"
+      ],
+      "notes": "alan_tong.GED @I205@. Named in alan_tong.GED and in the 2008 family booklet. Both are compiled sources, and the parish register has not been read. The booklet’s chart also gives a death year, but the photograph is too blurred to rely on.",
+      "story": "Robert Hobson, born about 1667, married Hannah Clarke in Easington in 1692. William Hopson was their son.",
+      "birthPlace": null,
+      "birth": "about 1667",
+      "birthYear": 1667,
+      "id": "robert_hobson_1667",
+      "name": "Robert Hobson",
+      "short": "Robert",
+      "initials": "RH",
+      "sex": "M",
+      "relation": "8th great-grandfather",
+      "surname": "Hobson"
+    },
+    "hannah_clarke_1666": {
+      "death": null,
+      "deathYear": null,
+      "living": false,
+      "maiden": "Clarke",
+      "spouses": [
+        "robert_hobson_1667"
+      ],
+      "children": [
+        "william_hopson_1694"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1692,
+          "date": "1692",
+          "place": "easington",
+          "title": "Marriage",
+          "detail": "Robert Hobson married Hannah Clarke in Easington in 1692, according to the 2008 family booklet.",
+          "source": "booklet-2008-tong"
+        }
+      ],
+      "sources": [
+        "alan-tong-ged",
+        "booklet-2008-tong"
+      ],
+      "notes": "alan_tong.GED @I204@. Named in alan_tong.GED and in the 2008 family booklet. Both are compiled sources, and the parish register has not been read. The booklet’s chart also gives a death year, but the photograph is too blurred to rely on.",
+      "story": "Hannah Clarke, born in 1666, married Robert Hobson in Easington in 1692. Her parents were Michael Clarke and Hannah Brown.",
+      "birthPlace": null,
+      "birth": "1666",
+      "birthYear": 1666,
+      "id": "hannah_clarke_1666",
+      "name": "Hannah Hobson",
+      "short": "Hannah",
+      "initials": "HH",
+      "sex": "F",
+      "relation": "8th great-grandmother",
+      "surname": "Clarke",
+      "father": "michael_clarke",
+      "mother": "hannah_brown"
+    },
+    "michael_clarke": {
+      "death": null,
+      "deathYear": null,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "hannah_brown"
+      ],
+      "children": [
+        "hannah_clarke_1666"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1661,
+          "date": "1661",
+          "place": null,
+          "title": "Marriage",
+          "detail": "Michael Clarke married Hannah Brown in 1661, according to the 2008 family booklet. It names the place as “Aldbrugh (near Ripon?)”.",
+          "source": "booklet-2008-tong"
+        }
+      ],
+      "sources": [
+        "alan-tong-ged",
+        "booklet-2008-tong"
+      ],
+      "notes": "alan_tong.GED @I201@. Named in alan_tong.GED and in the 2008 family booklet. Both are compiled sources, and the parish register has not been read. The booklet’s “Aldbrugh (near Ripon?)” could be Aldborough near Boroughbridge or Aldbrough in Holderness, so it is not mapped.",
+      "story": "Michael Clarke married Hannah Brown in 1661. Hannah Clarke was their daughter.",
+      "birthPlace": null,
+      "birth": null,
+      "birthYear": null,
+      "id": "michael_clarke",
+      "name": "Michael Clarke",
+      "short": "Michael",
+      "initials": "MC",
+      "sex": "M",
+      "relation": "9th great-grandfather",
+      "surname": "Clarke"
+    },
+    "hannah_brown": {
+      "death": null,
+      "deathYear": null,
+      "living": false,
+      "maiden": "Brown",
+      "spouses": [
+        "michael_clarke"
+      ],
+      "children": [
+        "hannah_clarke_1666"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1661,
+          "date": "1661",
+          "place": null,
+          "title": "Marriage",
+          "detail": "Michael Clarke married Hannah Brown in 1661, according to the 2008 family booklet. It names the place as “Aldbrugh (near Ripon?)”.",
+          "source": "booklet-2008-tong"
+        }
+      ],
+      "sources": [
+        "alan-tong-ged",
+        "booklet-2008-tong"
+      ],
+      "notes": "alan_tong.GED @I202@. Named in alan_tong.GED and in the 2008 family booklet. Both are compiled sources, and the parish register has not been read. The booklet’s “Aldbrugh (near Ripon?)” could be Aldborough near Boroughbridge or Aldbrough in Holderness, so it is not mapped.",
+      "story": "Hannah Brown married Michael Clarke in 1661. Hannah Clarke was their daughter.",
+      "birthPlace": null,
+      "birth": null,
+      "birthYear": null,
+      "id": "hannah_brown",
+      "name": "Hannah Clarke",
+      "short": "Hannah",
+      "initials": "HC",
+      "sex": "F",
+      "relation": "9th great-grandmother",
+      "surname": "Brown"
+    },
+    "john_lickiss_1833": {
+      "death": "1916",
+      "deathYear": 1916,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "ann_howden_1832"
+      ],
+      "children": [
+        "emily_lickiss"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1833,
+          "date": "about 1833",
+          "place": "hedon",
+          "title": "Birth",
+          "detail": "Born in Hedon in 1832 or 1833, eldest son of James Lickiss and Hannah Smith.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1841,
+          "date": "1841",
+          "place": "hedon",
+          "title": "1841 census",
+          "detail": "With his parents in Fly Lane, Hedon, aged 7.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1855,
+          "date": "1855",
+          "place": "hedon",
+          "title": "Marriage",
+          "detail": "John Lickiss married Ann Hollingsworth Howden at St Augustine, Hedon, in 1855.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1861,
+          "date": "1861",
+          "place": "hedon",
+          "title": "1861 census",
+          "detail": "A journeyman joiner in George Street, Hedon, married with four children.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1871,
+          "date": "1871",
+          "place": "hedon",
+          "title": "1871 census",
+          "detail": "A joiner with seven children. His son Frederick was a joiner’s apprentice.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1916,
+          "date": "1916",
+          "place": "hedon",
+          "title": "Death",
+          "detail": "Died in 1916. The booklet says he lived in Hedon all his life.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The records behind it have not been read here.",
+      "story": "John Lickiss was born in Hedon in 1832 or 1833 and lived there all his life. He was a joiner. He married Ann Hollingsworth Howden at St Augustine, Hedon, in 1855, and Emily was the youngest of their ten children. He died in 1916.",
+      "birthPlace": "hedon",
+      "birth": "about 1833",
+      "birthYear": 1833,
+      "id": "john_lickiss_1833",
+      "name": "John Lickiss",
+      "short": "John",
+      "initials": "JL",
+      "sex": "M",
+      "relation": "3rd great-grandfather",
+      "surname": "Lickiss",
+      "father": "james_lickiss_1804",
+      "mother": "hannah_smith_1811"
+    },
+    "ann_howden_1832": {
+      "death": "1900",
+      "deathYear": 1900,
+      "living": false,
+      "maiden": "Howden",
+      "spouses": [
+        "john_lickiss_1833"
+      ],
+      "children": [
+        "emily_lickiss"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1832,
+          "date": "1832",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born in 1832.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1851,
+          "date": "1851",
+          "place": "hedon",
+          "title": "1851 census",
+          "detail": "A servant, aged 19, to Isaac Colley in Sheriff Highway, Hedon.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1855,
+          "date": "1855",
+          "place": "hedon",
+          "title": "Marriage",
+          "detail": "John Lickiss married Ann Hollingsworth Howden at St Augustine, Hedon, in 1855.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1900,
+          "date": "1900",
+          "place": null,
+          "title": "Death",
+          "detail": "Died in 1900.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The booklet takes her father’s name from her marriage certificate. The page with the start of her entry has not been seen.",
+      "story": "Ann Hollingsworth Howden was born in 1832, daughter of Robert Howden, a joiner. In 1851 she was a servant in Hedon, and in 1855 she married John Lickiss there. She died in 1900.",
+      "birthPlace": null,
+      "birth": "1832",
+      "birthYear": 1832,
+      "id": "ann_howden_1832",
+      "name": "Ann Hollingsworth Lickiss",
+      "short": "Ann",
+      "initials": "AHL",
+      "sex": "F",
+      "relation": "3rd great-grandmother",
+      "surname": "Howden",
+      "father": "robert_howden_1795",
+      "mother": "sarah_howden_1797"
+    },
+    "robert_howden_1795": {
+      "death": "Dec 1873",
+      "deathYear": 1873,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "sarah_howden_1797"
+      ],
+      "children": [
+        "ann_howden_1832"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1841,
+          "date": "1841",
+          "place": "hull",
+          "title": "1841 census",
+          "detail": "In Holy Trinity parish, Hull, with his sons George and William.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1851,
+          "date": "1851",
+          "place": "hull",
+          "title": "1851 census",
+          "detail": "In Denham Buildings, South Myton, Hull, with his wife Sarah.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1861,
+          "date": "1861",
+          "place": "hull",
+          "title": "1861 census",
+          "detail": "A joiner.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1871,
+          "date": "1871",
+          "place": "hull",
+          "title": "1871 census",
+          "detail": "A joiner.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1873,
+          "date": "Dec 1873",
+          "place": "hull",
+          "title": "Death",
+          "detail": "The booklet dates his death to December 1873. Yorkshire BMD: Howden, Robert, age 78, Myton, MYT/74/205.",
+          "source": "ybmd-howden-death"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss",
+        "ybmd-howden-death"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The compiler was “fairly sure”, not certain, that the census households are his. The death matches the Yorkshire BMD index.",
+      "story": "Robert Howden, born about 1795, was a joiner in Hull. He is named as the father on Ann’s marriage certificate, according to the 2008 family booklet. He died in December 1873, aged 78.",
+      "birthPlace": null,
+      "birth": "about 1795",
+      "birthYear": 1795,
+      "id": "robert_howden_1795",
+      "name": "Robert Howden",
+      "short": "Robert",
+      "initials": "RH",
+      "sex": "M",
+      "relation": "4th great-grandfather",
+      "surname": "Howden"
+    },
+    "sarah_howden_1797": {
+      "death": null,
+      "deathYear": null,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "robert_howden_1795"
+      ],
+      "children": [
+        "ann_howden_1832"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1851,
+          "date": "1851",
+          "place": "hull",
+          "title": "1851 census",
+          "detail": "In Denham Buildings, South Myton, Hull, with her husband Robert.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. Her maiden name and death are not known. The booklet infers her from the 1851 census.",
+      "story": "Sarah Howden, born about 1797, was the wife of Robert Howden of Hull.",
+      "birthPlace": null,
+      "birth": "about 1797",
+      "birthYear": 1797,
+      "id": "sarah_howden_1797",
+      "name": "Sarah Howden",
+      "short": "Sarah",
+      "initials": "SH",
+      "sex": "F",
+      "relation": "4th great-grandmother",
+      "surname": "Howden"
+    },
+    "james_lickiss_1804": {
+      "death": "Mar 1893",
+      "deathYear": 1893,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "hannah_smith_1811"
+      ],
+      "children": [
+        "john_lickiss_1833"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1804,
+          "date": "1804",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born in 1804.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1841,
+          "date": "1841",
+          "place": "hedon",
+          "title": "1841 census",
+          "detail": "In Fly Lane, Hedon, with his wife Hannah and children John, 7, and Rebecca, 1.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1849,
+          "date": "1849",
+          "place": "hedon",
+          "title": "Residence",
+          "detail": "The 1849 tithe map of Hedon shows him using a house and garden in Souttergate and a building on Market Hill for his home and carrier business.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1851,
+          "date": "1851",
+          "place": "hedon",
+          "title": "1851 census",
+          "detail": "A cartman in Souttergate, Hedon.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1871,
+          "date": "1871",
+          "place": "hedon",
+          "title": "1871 census",
+          "detail": "A widower in Souttergate, Hedon, with his daughter Miriam and a grandson.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1881,
+          "date": "1881",
+          "place": "hedon",
+          "title": "1881 census",
+          "detail": "In Burgess Square, Hedon, with his daughter Miriam, a dressmaker.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1891,
+          "date": "1891",
+          "place": "hedon",
+          "title": "1891 census",
+          "detail": "Still in Burgess Square, Hedon.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1893,
+          "date": "Mar 1893",
+          "place": "hedon",
+          "title": "Death",
+          "detail": "Died in March 1893, aged about 88.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The records behind it have not been read here.",
+      "story": "James Lickiss (1804–1893) was a cartman and carrier in Hedon. He ran a carrier service to and from Hull twice a week from Market Hill. He and Hannah Smith had eleven children, of whom four reached adulthood.",
+      "birthPlace": null,
+      "birth": "1804",
+      "birthYear": 1804,
+      "id": "james_lickiss_1804",
+      "name": "James Lickiss",
+      "short": "James",
+      "initials": "JL",
+      "sex": "M",
+      "relation": "4th great-grandfather",
+      "surname": "Lickiss",
+      "father": "matthew_lickiss_1774",
+      "mother": "rebecca_dring_1775"
+    },
+    "hannah_smith_1811": {
+      "death": "1867",
+      "deathYear": 1867,
+      "living": false,
+      "maiden": "Smith",
+      "spouses": [
+        "james_lickiss_1804"
+      ],
+      "children": [
+        "john_lickiss_1833"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1811,
+          "date": "about 1811",
+          "place": "keyingham",
+          "title": "Birth",
+          "detail": "From Keyingham, born about 1811.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1841,
+          "date": "1841",
+          "place": "hedon",
+          "title": "1841 census",
+          "detail": "In Fly Lane, Hedon, with her husband James.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1851,
+          "date": "1851",
+          "place": "hedon",
+          "title": "1851 census",
+          "detail": "In Souttergate, Hedon, with her husband James.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1867,
+          "date": "1867",
+          "place": null,
+          "title": "Death",
+          "detail": "Died in 1867, probably between April and June.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. No link is known to the other Smith families in this tree.",
+      "story": "Hannah Smith came from Keyingham. She married James Lickiss of Hedon and died in 1867.",
+      "birthPlace": "keyingham",
+      "birth": "about 1811",
+      "birthYear": 1811,
+      "id": "hannah_smith_1811",
+      "name": "Hannah Lickiss",
+      "short": "Hannah",
+      "initials": "HL",
+      "sex": "F",
+      "relation": "4th great-grandmother",
+      "surname": "Smith"
+    },
+    "matthew_lickiss_1774": {
+      "death": "1817",
+      "deathYear": 1817,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "rebecca_dring_1775"
+      ],
+      "children": [
+        "james_lickiss_1804"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1774,
+          "date": "1774",
+          "place": "york",
+          "title": "Birth",
+          "detail": "Born in York in 1774.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1802,
+          "date": "1802",
+          "place": null,
+          "title": "Marriage",
+          "detail": "Matthew Lickiss married Rebecca Dring in 1802.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1802,
+          "date": "1802–1817",
+          "place": "hedon",
+          "title": "Residence",
+          "detail": "He moved from York to Hedon with his brother William, married there and stayed. He was a journeyman tanner and also a butcher.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1817,
+          "date": "1817",
+          "place": null,
+          "title": "Death",
+          "detail": "Died in 1817.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The records behind it have not been read here.",
+      "story": "Matthew Lickiss was born in York in 1774 and moved to Hedon, where he was a tanner and a butcher. He married Rebecca Dring in 1802 and died in 1817. They had four children.",
+      "birthPlace": "york",
+      "birth": "1774",
+      "birthYear": 1774,
+      "id": "matthew_lickiss_1774",
+      "name": "Matthew Lickiss",
+      "short": "Matthew",
+      "initials": "ML",
+      "sex": "M",
+      "relation": "5th great-grandfather",
+      "surname": "Lickiss",
+      "father": "john_lickiss_1746",
+      "mother": "anne_cockshow_1750"
+    },
+    "rebecca_dring_1775": {
+      "death": "1854",
+      "deathYear": 1854,
+      "living": false,
+      "maiden": "Dring",
+      "spouses": [
+        "matthew_lickiss_1774"
+      ],
+      "children": [
+        "james_lickiss_1804"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1775,
+          "date": "1775",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born in 1775, the only child of Thomas Dring and Mary Thompson.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1802,
+          "date": "1802",
+          "place": null,
+          "title": "Marriage",
+          "detail": "Matthew Lickiss married Rebecca Dring in 1802.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1849,
+          "date": "1849",
+          "place": "hedon",
+          "title": "Residence",
+          "detail": "The 1849 tithe returns show her owning seven properties in Hedon, inherited from her father.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1854,
+          "date": "1854",
+          "place": null,
+          "title": "Death",
+          "detail": "Died in 1854.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The records behind it have not been read here.",
+      "story": "Rebecca Dring (1775–1854) was the only child of Thomas Dring, a mariner and Mayor of Hedon. She inherited seven properties in Hedon, and her son James ran the carrier business from one of them.",
+      "birthPlace": null,
+      "birth": "1775",
+      "birthYear": 1775,
+      "id": "rebecca_dring_1775",
+      "name": "Rebecca Lickiss",
+      "short": "Rebecca",
+      "initials": "RL",
+      "sex": "F",
+      "relation": "5th great-grandmother",
+      "surname": "Dring",
+      "father": "thomas_dring_1749",
+      "mother": "mary_thompson_1753"
+    },
+    "thomas_dring_1749": {
+      "death": "1838",
+      "deathYear": 1838,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "mary_thompson_1753"
+      ],
+      "children": [
+        "rebecca_dring_1775"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1749,
+          "date": "1749",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born in 1749.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1807,
+          "date": "1807",
+          "place": "hedon",
+          "title": "Mayor of Hedon",
+          "detail": "A mariner, he became Mayor of Hedon in 1807.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1838,
+          "date": "1838",
+          "place": null,
+          "title": "Death",
+          "detail": "Died in 1838, owning seven properties in Hedon.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The records behind it have not been read here.",
+      "story": "Thomas Dring (1749–1838) was a mariner who became Mayor of Hedon in 1807. His seven Hedon properties passed to his only child, Rebecca.",
+      "birthPlace": null,
+      "birth": "1749",
+      "birthYear": 1749,
+      "id": "thomas_dring_1749",
+      "name": "Thomas Dring",
+      "short": "Thomas",
+      "initials": "TD",
+      "sex": "M",
+      "relation": "6th great-grandfather",
+      "surname": "Dring"
+    },
+    "mary_thompson_1753": {
+      "death": "1837",
+      "deathYear": 1837,
+      "living": false,
+      "maiden": "Thompson",
+      "spouses": [
+        "thomas_dring_1749"
+      ],
+      "children": [
+        "rebecca_dring_1775"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1753,
+          "date": "1753",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born in 1753.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1837,
+          "date": "1837",
+          "place": null,
+          "title": "Death",
+          "detail": "Died in 1837.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The records behind it have not been read here.",
+      "story": "Mary Thompson (1753–1837) married Thomas Dring. Rebecca was their only child.",
+      "birthPlace": null,
+      "birth": "1753",
+      "birthYear": 1753,
+      "id": "mary_thompson_1753",
+      "name": "Mary Dring",
+      "short": "Mary",
+      "initials": "MD",
+      "sex": "F",
+      "relation": "6th great-grandmother",
+      "surname": "Thompson"
+    },
+    "john_lickiss_1746": {
+      "death": "1798",
+      "deathYear": 1798,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "anne_cockshow_1750"
+      ],
+      "children": [
+        "matthew_lickiss_1774"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1746,
+          "date": "1746",
+          "place": "york",
+          "title": "Birth",
+          "detail": "Born in York in 1746.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1770,
+          "date": "1770",
+          "place": null,
+          "title": "Marriage",
+          "detail": "John Lickiss married Anne Cockshow in 1770.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1798,
+          "date": "1798",
+          "place": null,
+          "title": "Death",
+          "detail": "Died in 1798.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The records behind it have not been read here. The booklet’s chart spells the surname Lickis.",
+      "story": "John Lickiss was born in York in 1746. He married Anne Cockshow in 1770 and worked as a dateleman, a labourer paid by the day. He died in 1798.",
+      "birthPlace": "york",
+      "birth": "1746",
+      "birthYear": 1746,
+      "id": "john_lickiss_1746",
+      "name": "John Lickiss",
+      "short": "John",
+      "initials": "JL",
+      "sex": "M",
+      "relation": "6th great-grandfather",
+      "surname": "Lickiss",
+      "father": "john_lickess_1717",
+      "mother": "anne_stainton_1720"
+    },
+    "anne_cockshow_1750": {
+      "death": "1835",
+      "deathYear": 1835,
+      "living": false,
+      "maiden": "Cockshow",
+      "spouses": [
+        "john_lickiss_1746"
+      ],
+      "children": [
+        "matthew_lickiss_1774"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1750,
+          "date": "1750",
+          "place": null,
+          "title": "Birth",
+          "detail": "Born in 1750.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1770,
+          "date": "1770",
+          "place": null,
+          "title": "Marriage",
+          "detail": "John Lickiss married Anne Cockshow in 1770.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1835,
+          "date": "1835",
+          "place": null,
+          "title": "Death",
+          "detail": "Died in 1835.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The records behind it have not been read here.",
+      "story": "Anne Cockshow (1750–1835) married John Lickiss in 1770.",
+      "birthPlace": null,
+      "birth": "1750",
+      "birthYear": 1750,
+      "id": "anne_cockshow_1750",
+      "name": "Anne Lickiss",
+      "short": "Anne",
+      "initials": "AL",
+      "sex": "F",
+      "relation": "6th great-grandmother",
+      "surname": "Cockshow"
+    },
+    "john_lickess_1717": {
+      "death": null,
+      "deathYear": null,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "anne_stainton_1720"
+      ],
+      "children": [
+        "john_lickiss_1746"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1717,
+          "date": "about 1717",
+          "place": "husthwaite",
+          "title": "Birth",
+          "detail": "Born about 1717 in Husthwaite with Carlton.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1741,
+          "date": "1741",
+          "place": null,
+          "title": "Marriage",
+          "detail": "John Lickess married Anne Stainton at Sheriff Hutton in 1741.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The records behind it have not been read here.",
+      "story": "John Lickess was born about 1717 in Husthwaite with Carlton. He married Anne Stainton at Sheriff Hutton in 1741 and was a farm labourer.",
+      "birthPlace": "husthwaite",
+      "birth": "about 1717",
+      "birthYear": 1717,
+      "id": "john_lickess_1717",
+      "name": "John Lickess",
+      "short": "John",
+      "initials": "JL",
+      "sex": "M",
+      "relation": "7th great-grandfather",
+      "surname": "Lickiss",
+      "father": "john_lickas_1674",
+      "mother": "elizabeth_buckle"
+    },
+    "anne_stainton_1720": {
+      "death": null,
+      "deathYear": null,
+      "living": false,
+      "maiden": "Stainton",
+      "spouses": [
+        "john_lickess_1717"
+      ],
+      "children": [
+        "john_lickiss_1746"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1741,
+          "date": "1741",
+          "place": null,
+          "title": "Marriage",
+          "detail": "John Lickess married Anne Stainton at Sheriff Hutton in 1741.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The records behind it have not been read here.",
+      "story": "Anne Stainton, born about 1720, married John Lickess at Sheriff Hutton in 1741.",
+      "birthPlace": null,
+      "birth": "about 1720",
+      "birthYear": 1720,
+      "id": "anne_stainton_1720",
+      "name": "Anne Lickess",
+      "short": "Anne",
+      "initials": "AL",
+      "sex": "F",
+      "relation": "7th great-grandmother",
+      "surname": "Stainton"
+    },
+    "john_lickas_1674": {
+      "death": null,
+      "deathYear": null,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "elizabeth_buckle"
+      ],
+      "children": [
+        "john_lickess_1717"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1674,
+          "date": "1674",
+          "place": "sessay",
+          "title": "Birth",
+          "detail": "Born in Sessay in 1674.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1716,
+          "date": "1716",
+          "place": "husthwaite",
+          "title": "Marriage",
+          "detail": "John Lickas married Elizabeth Buckle in Husthwaite in 1716.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The records behind it have not been read here.",
+      "story": "John Lickas was born in Sessay in 1674 and married Elizabeth Buckle in Husthwaite in 1716. The booklet says a John Lickas was Parish Clerk in Husthwaite, but not whether it was him.",
+      "birthPlace": "sessay",
+      "birth": "1674",
+      "birthYear": 1674,
+      "id": "john_lickas_1674",
+      "name": "John Lickas",
+      "short": "John",
+      "initials": "JL",
+      "sex": "M",
+      "relation": "8th great-grandfather",
+      "surname": "Lickiss",
+      "father": "john_lickas_1641",
+      "mother": "jane_robinson_1645"
+    },
+    "elizabeth_buckle": {
+      "death": null,
+      "deathYear": null,
+      "living": false,
+      "maiden": "Buckle",
+      "spouses": [
+        "john_lickas_1674"
+      ],
+      "children": [
+        "john_lickess_1717"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1716,
+          "date": "1716",
+          "place": "husthwaite",
+          "title": "Marriage",
+          "detail": "John Lickas married Elizabeth Buckle in Husthwaite in 1716.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The records behind it have not been read here.",
+      "story": "Elizabeth Buckle married John Lickas in Husthwaite in 1716.",
+      "birthPlace": null,
+      "birth": null,
+      "birthYear": null,
+      "id": "elizabeth_buckle",
+      "name": "Elizabeth Lickas",
+      "short": "Elizabeth",
+      "initials": "EL",
+      "sex": "F",
+      "relation": "8th great-grandmother",
+      "surname": "Buckle"
+    },
+    "john_lickas_1641": {
+      "death": null,
+      "deathYear": null,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "jane_robinson_1645"
+      ],
+      "children": [
+        "john_lickas_1674"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1641,
+          "date": "1641",
+          "place": "sessay",
+          "title": "Birth",
+          "detail": "Born in Sessay in 1641.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1666,
+          "date": "1666",
+          "place": "sessay",
+          "title": "Marriage",
+          "detail": "John Lickas married Jane Robinson in Sessay in 1666.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. This is the last link the booklet states as fact. It says his parents are not known, and only “thought” that Johanus Lickas was his grandfather.",
+      "story": "John Lickas was born in Sessay in 1641 and married Jane Robinson there in 1666. The names of his parents are not known.",
+      "birthPlace": "sessay",
+      "birth": "1641",
+      "birthYear": 1641,
+      "id": "john_lickas_1641",
+      "name": "John Lickas",
+      "short": "John",
+      "initials": "JL",
+      "sex": "M",
+      "relation": "9th great-grandfather",
+      "surname": "Lickiss",
+      "father": "unknown_lickas"
+    },
+    "jane_robinson_1645": {
+      "death": null,
+      "deathYear": null,
+      "living": false,
+      "maiden": "Robinson",
+      "spouses": [
+        "john_lickas_1641"
+      ],
+      "children": [
+        "john_lickas_1674"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1666,
+          "date": "1666",
+          "place": "sessay",
+          "title": "Marriage",
+          "detail": "John Lickas married Jane Robinson in Sessay in 1666.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The records behind it have not been read here.",
+      "story": "Jane Robinson, born about 1645, married John Lickas in Sessay in 1666.",
+      "birthPlace": null,
+      "birth": "about 1645",
+      "birthYear": 1645,
+      "id": "jane_robinson_1645",
+      "name": "Jane Lickas",
+      "short": "Jane",
+      "initials": "JL",
+      "sex": "F",
+      "relation": "9th great-grandmother",
+      "surname": "Robinson"
+    },
+    "unknown_lickas": {
+      "death": null,
+      "deathYear": null,
+      "living": false,
+      "maiden": null,
+      "spouses": [],
+      "children": [
+        "john_lickas_1641"
+      ],
+      "siblings": [],
+      "events": [],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. A gap in the line, not a person found in a record.",
+      "story": "The father of John Lickas, born 1641. His name is not known.",
+      "birthPlace": null,
+      "birth": null,
+      "birthYear": null,
+      "id": "unknown_lickas",
+      "name": "Unknown Lickas",
+      "short": "Unknown",
+      "initials": "?",
+      "sex": "M",
+      "relation": "10th great-grandfather",
+      "surname": "Lickiss",
+      "unproven": "This link is not proven. The parents of John Lickas, born 1641, are not known, and the family booklet only thinks that Johanus Lickas was his grandfather.",
+      "father": "johanus_lickas_1590"
+    },
+    "johanus_lickas_1590": {
+      "death": null,
+      "deathYear": null,
+      "living": false,
+      "maiden": null,
+      "spouses": [],
+      "children": [
+        "unknown_lickas"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1590,
+          "date": "about 1590",
+          "place": "alne",
+          "title": "Birth",
+          "detail": "Born in Alne, near York, about 1590.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The name is a Latin form, probably of John.",
+      "story": "Johanus Lickas was born in Alne about 1590, one of four sons of Guidonus Lickas and Johana Ibleson. The booklet thinks he was the grandfather of John Lickas, born 1641, but gives no record for it.",
+      "birthPlace": "alne",
+      "birth": "about 1590",
+      "birthYear": 1590,
+      "id": "johanus_lickas_1590",
+      "name": "Johanus Lickas",
+      "short": "Johanus",
+      "initials": "JL",
+      "sex": "M",
+      "relation": "11th great-grandfather",
+      "surname": "Lickiss",
+      "unproven": "This link is not proven. The parents of John Lickas, born 1641, are not known, and the family booklet only thinks that Johanus Lickas was his grandfather.",
+      "father": "guidonus_lickas_1550",
+      "mother": "johana_ibleson"
+    },
+    "guidonus_lickas_1550": {
+      "death": null,
+      "deathYear": null,
+      "living": false,
+      "maiden": null,
+      "spouses": [
+        "johana_ibleson"
+      ],
+      "children": [
+        "johanus_lickas_1590"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1550,
+          "date": "about 1550",
+          "place": "alne",
+          "title": "Birth",
+          "detail": "Born in Alne about 1550.",
+          "source": "booklet-2008-lickiss"
+        },
+        {
+          "year": 1576,
+          "date": "6 May 1576",
+          "place": "alne",
+          "title": "Marriage",
+          "detail": "Guidonus Lickas married Johana Ibleson in Alne on 6 May 1576.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The name is a Latin form, probably of Guy.",
+      "story": "Guidonus Lickas was born in Alne about 1550 and married Johana Ibleson there on 6 May 1576. They had four sons, including Johanus.",
+      "birthPlace": "alne",
+      "birth": "about 1550",
+      "birthYear": 1550,
+      "id": "guidonus_lickas_1550",
+      "name": "Guidonus Lickas",
+      "short": "Guidonus",
+      "initials": "GL",
+      "sex": "M",
+      "relation": "12th great-grandfather",
+      "surname": "Lickiss",
+      "unproven": "This link is not proven. The parents of John Lickas, born 1641, are not known, and the family booklet only thinks that Johanus Lickas was his grandfather."
+    },
+    "johana_ibleson": {
+      "death": null,
+      "deathYear": null,
+      "living": false,
+      "maiden": "Ibleson",
+      "spouses": [
+        "guidonus_lickas_1550"
+      ],
+      "children": [
+        "johanus_lickas_1590"
+      ],
+      "siblings": [],
+      "events": [
+        {
+          "year": 1576,
+          "date": "6 May 1576",
+          "place": "alne",
+          "title": "Marriage",
+          "detail": "Guidonus Lickas married Johana Ibleson in Alne on 6 May 1576.",
+          "source": "booklet-2008-lickiss"
+        }
+      ],
+      "sources": [
+        "booklet-2008-lickiss"
+      ],
+      "notes": "From the 2008 family booklet, a compiled source. The name is a Latin form, probably of Joan or Jane.",
+      "story": "Johana Ibleson married Guidonus Lickas in Alne on 6 May 1576.",
+      "birthPlace": null,
+      "birth": null,
+      "birthYear": null,
+      "id": "johana_ibleson",
+      "name": "Johana Lickas",
+      "short": "Johana",
+      "initials": "JL",
+      "sex": "F",
+      "relation": "12th great-grandmother",
+      "surname": "Ibleson",
+      "unproven": "This link is not proven. The parents of John Lickas, born 1641, are not known, and the family booklet only thinks that Johanus Lickas was his grandfather."
     }
   },
   "places": {
@@ -4428,6 +6947,62 @@ window.FAMILY = {
       "lat": 53.613,
       "lon": -0.218,
       "years": "1714–1736"
+    },
+    "hedon": {
+      "id": "hedon",
+      "name": "Hedon",
+      "region": "East Yorkshire",
+      "lat": 53.739,
+      "lon": -0.196,
+      "years": "1775–1916"
+    },
+    "elstronwick": {
+      "id": "elstronwick",
+      "name": "Elstronwick",
+      "region": "East Yorkshire",
+      "lat": 53.772,
+      "lon": -0.137,
+      "years": "1901"
+    },
+    "garton": {
+      "id": "garton",
+      "name": "Garton",
+      "region": "East Yorkshire",
+      "lat": 53.799,
+      "lon": -0.082,
+      "years": "1891"
+    },
+    "york": {
+      "id": "york",
+      "name": "York",
+      "region": "North Yorkshire",
+      "lat": 53.959,
+      "lon": -1.082,
+      "years": "1746–1774"
+    },
+    "husthwaite": {
+      "id": "husthwaite",
+      "name": "Husthwaite",
+      "region": "North Yorkshire",
+      "lat": 54.167,
+      "lon": -1.208,
+      "years": "1716–1717"
+    },
+    "sessay": {
+      "id": "sessay",
+      "name": "Sessay",
+      "region": "North Yorkshire",
+      "lat": 54.17,
+      "lon": -1.295,
+      "years": "1641–1674"
+    },
+    "alne": {
+      "id": "alne",
+      "name": "Alne",
+      "region": "North Yorkshire",
+      "lat": 54.085,
+      "lon": -1.24,
+      "years": "1550–1590"
     }
   },
   "sources": {
@@ -4523,7 +7098,8 @@ window.FAMILY = {
       "citation": "FreeBMD transcription of the GRO birth index. Search: Births, surname Tong, given Bernard, 1900–1950.",
       "people": [
         "bernard",
-        "elsie"
+        "elsie",
+        "james"
       ],
       "place": "Holderness",
       "year": "1940",
@@ -4533,7 +7109,7 @@ window.FAMILY = {
     },
     "freebmd-james-birth": {
       "url": "https://www.freebmd.org.uk/cgi/search.pl",
-      "transcription": "Births, March quarter 1905\nSurname: Tong\nForename: James Bernard\nDistrict: Sculcoates\nVolume: 9d    Page: 195\nYorkshire BMD: SCU/68/379",
+      "transcription": "Births, March quarter 1905\nSurname: Tong\nForename: James Bernard\nDistrict: Sculcoates\nVolume: 9d    Page: 195\nYorkshire BMD: HED/9/159",
       "citation": "FreeBMD / Yorkshire BMD. Mother’s maiden name was not recorded on birth indexes before September 1911.",
       "people": [
         "james"
@@ -4546,16 +7122,16 @@ window.FAMILY = {
     },
     "ybmd-james-birth": {
       "url": "https://www.yorkshirebmd.org.uk/birthsearch.php",
-      "transcription": "Yorkshire Birth indexes, 1905\nTONG, James Bernard    Sculcoates    Hull    SCU/68/379",
-      "citation": "Yorkshire BMD local birth index.",
+      "transcription": "Births, 1904\nTONG, James B\nSub-district: Hedon\nReference: HED/9/159",
+      "citation": "Yorkshire BMD local birth index, searched 30 December 2026. An earlier version of this note gave SCU/68/379, Sculcoates, 1905, which that search did not return.",
       "people": [
         "james"
       ],
-      "place": "Sculcoates",
-      "year": "1905",
+      "place": "Hedon",
+      "year": "1904",
       "kind": "Local civil registration index",
       "id": "ybmd-james-birth",
-      "title": "Yorkshire BMD: James Bernard Tong, Sculcoates"
+      "title": "Yorkshire BMD birth: James B Tong, Hedon"
     },
     "freebmd-james-death": {
       "url": "https://www.freebmd.org.uk/cgi/search.pl",
@@ -5165,7 +7741,11 @@ window.FAMILY = {
         "martha_kitching",
         "william_luckup_1796",
         "mary_luckup_1800",
-        "stabler_luckup"
+        "stabler_luckup",
+        "thomas_lundie",
+        "lydia_lundie",
+        "robert_gardam",
+        "susanna_gardam_sr"
       ],
       "place": "Yorkshire",
       "year": "1841",
@@ -5180,7 +7760,8 @@ window.FAMILY = {
       "people": [
         "george_cook_1815",
         "mary_cook_1813",
-        "edward_cook"
+        "edward_cook",
+        "sarah_parker"
       ],
       "place": "Hull",
       "year": "1851",
@@ -5283,7 +7864,11 @@ window.FAMILY = {
         "ann_smith_1714",
         "sarah_suddaby_1715",
         "william_hopson_1694",
-        "mary_homshaw"
+        "mary_homshaw",
+        "robert_hobson_1667",
+        "hannah_clarke_1666",
+        "michael_clarke",
+        "hannah_brown"
       ],
       "place": "East Yorkshire / Lincolnshire",
       "year": "2005",
@@ -5302,7 +7887,8 @@ window.FAMILY = {
         "sarah_suddaby_1774",
         "david_tong_1799",
         "suddaby_tong",
-        "george_david_tong"
+        "george_david_tong",
+        "william_tong_1714"
       ],
       "place": "Lincolnshire / East Yorkshire",
       "year": "2005",
@@ -5422,11 +8008,10 @@ window.FAMILY = {
     },
     "freebmd-lickiss-children": {
       "url": "https://www.freebmd.org.uk/cgi/search.pl",
-      "transcription": "Sep 1899  Tong, Cyril, Sculcoates 9d/203  DRY/72/184\nJun 1903  Tong, George Fenby, Sculcoates 9d/171  HES/54/9\nMar 1905  Tong, James Bernard, Sculcoates 9d/195  SCU/68/379\nSep 1913  Tong, Edith, MMN Lickiss, 9d/334\nMar 1915  Tong, Joseph W, MMN Lickiss, 9d/342\nMar 1918  Tong, Harry, MMN Lickiss, 9d/266\nJun 1920  Tong, Sidney, MMN Lickiss, 9d/361",
-      "citation": "FreeBMD / Yorkshire BMD. Siblings of James Bernard Tong; not ancestral fan slots.",
+      "transcription": "Sep 1899  Tong, Cyril, Sculcoates 9d/203  DRY/72/184\nMar 1905  Tong, James Bernard, Sculcoates 9d/195  HED/9/159\nSep 1913  Tong, Edith, MMN Lickiss, 9d/334\nMar 1915  Tong, Joseph W, MMN Lickiss, 9d/342\nMar 1918  Tong, Harry, MMN Lickiss, 9d/266\nJun 1920  Tong, Sidney, MMN Lickiss, 9d/361",
+      "citation": "FreeBMD / Yorkshire BMD. Siblings of James Bernard Tong; not ancestral fan slots. George Fenby Tong, registered at Hessle in 1903, was listed here before and has been removed: he is not in the family booklet, and Hilda Tong was registered at Humbleton in the same year.",
       "people": [
         "cyril_tong",
-        "george_fenby_tong",
         "edith_tong",
         "joseph_w_tong",
         "harry_tong_1918",
@@ -6014,6 +8599,186 @@ window.FAMILY = {
       "kind": "Census transcript",
       "id": "freecen-1871-tong",
       "title": "1871 census transcript: Suddaby Tong household, Fitling"
+    },
+    "booklet-2008-tong": {
+      "url": null,
+      "transcription": "George David Tong 1871–1946: born 30 September 1871 in Fitling, fifth of eleven children. 1881 with his parents in Fitling. 1891 farm servant in Garton cum Grimston. 1901 in Kent Street, Sculcoates, a general labourer. Twelve children.\nSuddaby Tong 1837–1896: born Keyingham. 1841 aged 4 with his father, mother and brothers. 1851 aged 13 at home with his father David Tong and mother Elizabeth Ancock. 1861 with Henry Clark, cordwainer, Keyingham.\nElizabeth Baker: from Northorpe, Lincolnshire, daughter of George and Martha Baker.\nDavid Tong 1800–1862, tailor, Keyingham. David Tong 1766–1848. Sarah Suddaby 1774–1864. John Tong 1735–1819. William Tong, born about 1708, and Ann Smith, born about 1713.\nWilliam Hobson, son of Robert Hobson (born about 1667) and Hannah Clarke (born 1666), married Easington 1692. Hannah’s parents: Michael Clarke and Hannah Brown, married 1661.",
+      "citation": "“The Tong and Lickiss Family Trees”, a booklet compiled within the family in August 2008. Seen as photographs supplied by the family in December 2026. Pages 17 to 19 and the ancestor chart. It reports censuses and parish records, but it is a compiled work and those records have not been read here. The chart photograph is blurred, so its dates are used only where the text agrees.",
+      "people": [
+        "george_david_tong",
+        "suddaby_tong",
+        "elizabeth_baker",
+        "david_tong_1799",
+        "elizabeth_ancock",
+        "david_tong_1767",
+        "sarah_suddaby_1774",
+        "john_tong_1736",
+        "william_suddaby",
+        "elizabeth_hobson",
+        "william_tong_1714",
+        "ann_smith_1714",
+        "william_hopson_1694",
+        "mary_homshaw",
+        "george_baker_1809",
+        "martha_baker_1814",
+        "robert_hobson_1667",
+        "hannah_clarke_1666",
+        "michael_clarke",
+        "hannah_brown"
+      ],
+      "place": "East Yorkshire / Lincolnshire",
+      "year": "2008",
+      "kind": "Family booklet",
+      "id": "booklet-2008-tong",
+      "title": "Family booklet 2008: the Tong family"
+    },
+    "booklet-2008-lickiss": {
+      "url": null,
+      "transcription": "Emily Lickiss, born Hedon 29 July 1874\nJohn Lickiss 1832/3–1916 = Ann Hollingsworth Howden 1832–1900\nJames Lickiss 1804–1893 = Hannah Smith 1811–1867\nMatthew Lickiss 1774–1817 = Rebecca Dring 1775–1854\nJohn Lickiss 1746–1798 = Anne Cockshow 1750–1835\nJohn Lickess, born about 1717 = Anne Stainton, born about 1720\nJohn Lickas, born 1674 = Elizabeth Buckle\nJohn Lickas, born 1641 = Jane Robinson, born about 1645\nUnknown Lickas\nJohanus Lickas, born about 1590\nGuidonus Lickas, born about 1550 = Johana Ibleson\n\n“The names of John Lickas’s parents are not known but it is thought that his grandfather was Johanus Lickas.”",
+      "citation": "“The Tong and Lickiss Family Trees”, a booklet compiled within the family in August 2008. Seen as photographs supplied by the family in December 2026. Pages 23 to 28; page 24 has not been seen. The booklet says the line rests on censuses, an earlier Lickiss family history of 1994, and another researcher’s work taking the family back to 1550. The parish registers have not been read here. The link from John Lickas, born 1641, to Johanus Lickas is a supposition in the booklet itself.",
+      "people": [
+        "emily_lickiss",
+        "john_lickiss_1833",
+        "ann_howden_1832",
+        "robert_howden_1795",
+        "sarah_howden_1797",
+        "james_lickiss_1804",
+        "hannah_smith_1811",
+        "matthew_lickiss_1774",
+        "rebecca_dring_1775",
+        "thomas_dring_1749",
+        "mary_thompson_1753",
+        "john_lickiss_1746",
+        "anne_cockshow_1750",
+        "john_lickess_1717",
+        "anne_stainton_1720",
+        "john_lickas_1674",
+        "elizabeth_buckle",
+        "john_lickas_1641",
+        "jane_robinson_1645",
+        "unknown_lickas",
+        "johanus_lickas_1590",
+        "guidonus_lickas_1550",
+        "johana_ibleson"
+      ],
+      "place": "Hedon / York / Alne",
+      "year": "2008",
+      "kind": "Family booklet",
+      "id": "booklet-2008-lickiss",
+      "title": "Family booklet 2008: the Lickiss family"
+    },
+    "booklet-2008-descendants": {
+      "url": null,
+      "transcription": "Gertrude Ann 1898–1984 = Hosea Wilkinson 1889–1960\nCyril 1899–1962 = Edith Page 1901–1963\nJohn Suddaby 1902–1982 = Jessie Medforth 1901–1998\nHilda 1903–1993 = Leonard Sharp 1905–1965\nJames Bernard 1904–1967 = Elsie May Cook 1904–1975\nEmily 1906–1992 = Henry Ronald Goldthorpe 1910–1987\nGeorge Howden 1908–2002 = Dorothy Morris 1911–1988\nEdna Elizabeth 1910–1993 = William Carrick 1906–1965; = William Hepke 1906–1990\nEdith (page not seen)\nJoseph William 1915–2003 = Gladys Hall 1915–1991; daughter Alison 1950–2000\nHarry 1918–2003 = Gladys Jones 1921–1990\nSidney 1920–2008 (death year written in by hand) = Jeannie Pringle 1913–2003",
+      "citation": "“The Tong and Lickiss Family Trees”, a booklet compiled within the family in August 2008. Seen as photographs supplied by the family in December 2026. Descendant charts, pages 3 to 15. Relatives the booklet shows without a death date are left out of this site.",
+      "people": [
+        "james",
+        "elsie",
+        "cyril_tong",
+        "edith_tong",
+        "joseph_w_tong",
+        "harry_tong_1918",
+        "gladys_tong_1921",
+        "sidney_tong",
+        "gertrude_ann_tong",
+        "john_suddaby_tong",
+        "hilda_tong",
+        "emily_tong_1906",
+        "george_howden_tong",
+        "edna_elizabeth_tong",
+        "hosea_wilkinson",
+        "edith_page",
+        "jessie_medforth",
+        "leonard_sharp",
+        "henry_goldthorpe",
+        "dorothy_morris",
+        "william_carrick",
+        "william_hepke",
+        "gladys_hall",
+        "jeannie_pringle",
+        "alison_tong"
+      ],
+      "place": "Hull and Holderness",
+      "year": "2008",
+      "kind": "Family booklet",
+      "id": "booklet-2008-descendants",
+      "title": "Family booklet 2008: children of George David and Emily Tong"
+    },
+    "ybmd-tong-lickiss-siblings": {
+      "url": "https://www.yorkshirebmd.org.uk/",
+      "transcription": "Births\nTONG, Gertrude A, 1898, Drypool, DRY/68/65\nTONG, John Suddaby, 1902, Humbleton, HUMN/5/477\nTONG, Hilda, 1903, Humbleton, HUMN/5/500\nTONG, James B, 1904, Hedon, HED/9/159\nTONG, Emily, 1906, Hedon, HED/9/258\nTONG, George H, 1908, Hedon, HED/9/377\n\nMarriages\nTONG, Cyril = PAGE, Edith, 1925, St Michael and All Angels, Sutton, HY/1/3\nTONG, Hilda = SHARP, Leonard, 1930, Sculcoates Register Office, SRO/135/27\nTONG, Edna E = CARRICK, William, 1936, Sculcoates Register Office, SRO/155/150",
+      "citation": "Yorkshire BMD local indexes, searched 30 December 2026. These indexes do not name the parents. They match the names and years in the family booklet.",
+      "people": [
+        "james",
+        "cyril_tong",
+        "gertrude_ann_tong",
+        "john_suddaby_tong",
+        "hilda_tong",
+        "emily_tong_1906",
+        "george_howden_tong",
+        "edna_elizabeth_tong",
+        "edith_page",
+        "leonard_sharp",
+        "william_carrick"
+      ],
+      "place": "Hull / Humbleton / Hedon",
+      "year": "1898–1936",
+      "kind": "Local civil registration index",
+      "id": "ybmd-tong-lickiss-siblings",
+      "title": "Yorkshire BMD: Tong births and marriages, 1898–1936"
+    },
+    "ybmd-emily-birth": {
+      "url": "https://www.yorkshirebmd.org.uk/",
+      "transcription": "Births, 1874\nLICKISS, Emily\nSub-district: Hedon\nReference: HED/5/341",
+      "citation": "Yorkshire BMD local indexes, searched 30 December 2026. The only Emily Lickiss returned for 1872 to 1876.",
+      "people": [
+        "emily_lickiss"
+      ],
+      "place": "Hedon",
+      "year": "1874",
+      "kind": "Local civil registration index",
+      "id": "ybmd-emily-birth",
+      "title": "Yorkshire BMD birth: Emily Lickiss"
+    },
+    "ybmd-howden-death": {
+      "url": "https://www.yorkshirebmd.org.uk/",
+      "transcription": "Deaths, 1873\nHOWDEN, Robert, age 78\nSub-district: Myton\nReference: MYT/74/205",
+      "citation": "Yorkshire BMD local indexes, searched 30 December 2026. Fits the booklet’s Robert Howden, 1795–1873.",
+      "people": [
+        "robert_howden_1795"
+      ],
+      "place": "Hull",
+      "year": "1873",
+      "kind": "Local civil registration index",
+      "id": "ybmd-howden-death",
+      "title": "Yorkshire BMD death: Robert Howden"
+    },
+    "ybmd-elizabeth-baker-death": {
+      "url": "https://www.yorkshirebmd.org.uk/",
+      "transcription": "Deaths, 1908\nTONG, Elizabeth, age not given\nSub-district: Humbleton\nReference: HUMN/3/404",
+      "citation": "Yorkshire BMD local indexes, searched 30 December 2026. Fits the Humbleton gravestone.",
+      "people": [
+        "elizabeth_baker"
+      ],
+      "place": "Humbleton",
+      "year": "1908",
+      "kind": "Local civil registration index",
+      "id": "ybmd-elizabeth-baker-death",
+      "title": "Yorkshire BMD death: Elizabeth Tong"
+    },
+    "grave-humbleton-tong": {
+      "url": "https://www.genuki.org.uk/big/eng/YKS/ERY/Humbleton/Graveyard",
+      "transcription": "In Loving Memory of\nSuddaby Tong\nof Fitling\nDied March 1st 1896,\nAged 58 years.\nAlso Elizabeth,\nhis beloved wife,\nDied June 20th 1908,\nAged 65 years.\nPeace, perfect peace",
+      "citation": "Gravestone at St Peter, Humbleton, photographed by Colin Hinson, 2013, on GENUKI. The photograph is for personal use only, so it is linked and not reproduced here.",
+      "people": [
+        "suddaby_tong",
+        "elizabeth_baker"
+      ],
+      "place": "Humbleton",
+      "year": "1896–1908",
+      "kind": "Gravestone",
+      "id": "grave-humbleton-tong",
+      "title": "Gravestone: Suddaby and Elizabeth Tong, Humbleton"
     }
   },
   "researchGaps": [
@@ -6025,8 +8790,12 @@ window.FAMILY = {
     "Otto Arthur Tong’s birth in Chelsea in the past month is family information only. The exact day was not given, and a 2026 birth is not yet in FreeBMD. No marriage of Harry James Tong and Alexandra Wink was supplied.",
     "Several generation-7+ maiden names are still unknown: Jane Calvert (b. about 1852), Mary Cook (b. about 1813), Lydia Lundie, Susanna Gardam senior, Martha Kitching, Mary Luckup (b. about 1800), and Ann Pickard’s parents.",
     "William Suddaby’s father is not named in alan_tong.GED; only his mother Sarah Suddaby (@I213@) is attached.",
-    "Robert Hobson, Hannah Clark, Michaell Clarke and Hannah Brown sit beyond the ten-generation fan and are cited only in William Hopson’s notes.",
+    "Robert Hobson, Hannah Clarke, Michael Clarke and Hannah Brown are attached from two compiled sources that agree, alan_tong.GED and the 2008 family booklet. The Easington registers have not been read.",
     "Civil-registration certificates have not been ordered. Parish dates for the Lincolnshire and Holderness Tongs follow alan_tong.GED and tongefamily.info, cross-checked against GRO indexes where an event was civil-registered. The 1767 Great Limber baptism and the Keelby marriage and burial are also cited to FreeREG transcripts.",
-    "Three Tong parent links are not proven by a record that names the father: Suddaby Tong to David Tong (christened 1799), that David to David Tong (christened 1767), and John Tong to William Tong. The link from David (christened 1767) to John rests on an unchecked FreeREG transcript."
+    "Three Tong parent links are not proven by a record that names the father: Suddaby Tong to David Tong (christened 1799), that David to David Tong (christened 1767), and John Tong to William Tong. The link from David (christened 1767) to John rests on an unchecked FreeREG transcript. The 2008 family booklet reports Suddaby at home with David Tong and Elizabeth Ancock in the 1851 census at Keyingham. Reading that census page would prove the link.",
+    "The Lickiss line reaches generation 15 from the 2008 family booklet, but it is unproven above John Lickas, born 1641. His parents are not known, and the booklet only thinks that Johanus Lickas of Alne was his grandfather. No Lickiss parish register has been read for this tree.",
+    "Sarah Suddaby’s death is disputed: 18 January 1859 in alan_tong.GED, 1864 aged 90 in the 2008 family booklet.",
+    "George Fenby Tong, registered at Hessle in 1903, has been removed as a child of George David and Emily Tong. The booklet’s twelve children do not include him, and their daughter Hilda was registered at Humbleton in the same year.",
+    "Relatives named in the 2008 booklet without a death date are not published here. Its pages 12 and 24 have not been seen."
   ]
 };

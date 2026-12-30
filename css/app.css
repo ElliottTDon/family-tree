@@ -32,6 +32,16 @@
   --gardam: #b7cbd2;
   --kitching: #cbb8bc;
   --craven: #d0c8ad;
+  --howden: #bccbb2;
+  --dring: #b3c5cf;
+  --thompson: #d2bfb4;
+  --cockshow: #c6bdd0;
+  --stainton: #cdc9a8;
+  --buckle: #b9cdc4;
+  --robinson: #d5bcae;
+  --ibleson: #c0c6d4;
+  --clarke: #cabda6;
+  --brown: #c3cdb9;
   --unknown: #ddd6c8;
   --serif: "Fraunces", "Times New Roman", serif;
   --sans: "Source Sans 3", "Helvetica Neue", sans-serif;
@@ -223,6 +233,9 @@ button { cursor: pointer; }
 .wedge { cursor: pointer; transition: opacity .15s ease; stroke: rgba(243, 239, 230, 0.72); stroke-width: 1px; }
 .wedge-empty, .wedge-bg { stroke: rgba(243, 239, 230, 0.45); stroke-width: 0.8px; pointer-events: none; }
 .wedge-unknown { cursor: default; }
+.wedge-unproven { stroke: #6b6459; stroke-dasharray: 4 3; }
+.pedigree-card.unproven rect { stroke-dasharray: 5 4; }
+.unproven-note { margin: 12px 0 0; padding: 10px 12px; border: 1px dashed #8b8478; border-radius: 8px; font-size: 14px; }
 .wedge:hover { opacity: .82; stroke: #2a2824; stroke-width: 1.4px; }
 .wedge-label {
   font-family: var(--serif);

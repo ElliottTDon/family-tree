@@ -163,7 +163,17 @@ function surnameColor(s) {
     Hall: "var(--hall)",
     Gardam: "var(--gardam)",
     Kitching: "var(--kitching)",
-    Craven: "var(--craven)"
+    Craven: "var(--craven)",
+    Howden: "var(--howden)",
+    Dring: "var(--dring)",
+    Thompson: "var(--thompson)",
+    Cockshow: "var(--cockshow)",
+    Stainton: "var(--stainton)",
+    Buckle: "var(--buckle)",
+    Robinson: "var(--robinson)",
+    Ibleson: "var(--ibleson)",
+    Clarke: "var(--clarke)",
+    Brown: "var(--brown)"
   };
   return map[s] || "var(--unknown)";
 }
@@ -174,14 +184,18 @@ function sourceLink(a) {
 
 function ancestorSlots(rootId, gens) {
   const slots = [{ id: rootId, gen: 0, index: 0 }];
+  let previous = slots;
   for (let g = 1; g < gens; g++) {
     const count = 2 ** g;
+    const current = [];
     for (let i = 0; i < count; i++) {
-      const parentSlot = slots.find((s) => s.gen === g - 1 && s.index === Math.floor(i / 2));
+      const parentSlot = previous[Math.floor(i / 2)];
       const parent = parentSlot && parentSlot.id ? person(parentSlot.id) : null;
       const id = parent ? (i % 2 === 0 ? parent.father : parent.mother) : null;
-      slots.push({ id: id || null, gen: g, index: i, unknownLabel: i % 2 === 0 ? "Unknown father" : "Unknown mother" });
+      current.push({ id: id || null, gen: g, index: i, unknownLabel: i % 2 === 0 ? "Unknown father" : "Unknown mother" });
     }
+    slots.push(...current);
+    previous = current;
   }
   return slots;
 }
@@ -230,10 +244,13 @@ function fanMetrics(gens) {
 function slotKey(g, i) { return g + ":" + i; }
 
 function fanMarkup() {
-  const gens = Math.min(Math.max(state.generations, 2), 11);
+  const gens = Math.min(Math.max(state.generations, 2), 16);
   const slots = ancestorSlots(homeId(), gens);
   const m = fanMetrics(gens);
   const byGI = new Map(slots.map((s) => [slotKey(s.gen, s.index), s]));
+  // Past 11 generations an even split leaves the outer wedges too thin to see,
+  // so the fan gives its width to the lines that are traced.
+  const spans = gens > 11 ? tracedSpans(slots, gens) : null;
   const drawn = new Set();
   let paths = "";
   let labels = "";
@@ -246,8 +263,9 @@ function fanMarkup() {
 
   function wedgePath(gen, index, span) {
     const n = 2 ** gen;
-    const start = Math.PI - (index / n) * Math.PI;
-    const end = Math.PI - ((index + span) / n) * Math.PI;
+    const [from, to] = spans ? spans.get(slotKey(gen, index)) : [index / n, (index + span) / n];
+    const start = Math.PI - from * Math.PI;
+    const end = Math.PI - to * Math.PI;
     const r0 = m.inner + (gen - 1) * m.ring;
     const r1 = r0 + m.ring - 3;
     return { start, end, r0, r1, d: arc(m.cx, m.cy, r0, r1, start, end) };
@@ -255,6 +273,7 @@ function fanMarkup() {
 
   slots.filter((s) => s.gen > 0).forEach((slot) => {
     if (drawn.has(slotKey(slot.gen, slot.index))) return;
+    if (spans && !spans.has(slotKey(slot.gen, slot.index))) return;
     if (isDeepEmpty(slot)) {
       let span = 1;
       while (true) {
@@ -271,8 +290,8 @@ function fanMarkup() {
     const w = wedgePath(slot.gen, slot.index, 1);
     const p = slot.id ? person(slot.id) : null;
     const fill = p ? surnameColor(p.surname) : "#e4ddd0";
-    const label = p ? p.name : slot.unknownLabel;
-    paths += `<path class="wedge${p ? "" : " wedge-unknown"}" role="button" tabindex="0" data-id="${slot.id || ""}" data-label="${label}" d="${w.d}" fill="${fill}" opacity="${p ? 0.92 : 0.58}"></path>`;
+    const label = p ? p.name + (p.unproven ? " (link not proven)" : "") : slot.unknownLabel;
+    paths += `<path class="wedge${p ? "" : " wedge-unknown"}${p && p.unproven ? " wedge-unproven" : ""}" role="button" tabindex="0" data-id="${slot.id || ""}" data-label="${label}" d="${w.d}" fill="${fill}" opacity="${p ? (p.unproven ? 0.5 : 0.92) : 0.58}"></path>`;
     if (p) labels += surnameLabel(p, slot, w, m);
   });
 
@@ -295,6 +314,35 @@ function fanMarkup() {
         ${near.length ? `<div class="family-branch">${near.map((p) => `<button class="family-chip" data-id="${p.id}" type="button"><strong>${p.short}</strong><span>${relationOf(p)}</span></button>`).join("")}</div>` : ""}
       </div>
     </div>`;
+}
+
+// Share of the half circle for each slot, sized by how much is traced beyond it.
+function tracedSpans(slots, gens) {
+  const { visible } = compactPositions(slots, gens);
+  const least = (g) => g === 1 ? 24 : g === 2 ? 12 : g === 3 ? 3 : 1;
+  const weights = new Map();
+  const kids = (g, i) => [i * 2, i * 2 + 1].filter((k) => visible.has(slotKey(g + 1, k)));
+  function weigh(g, i) {
+    const sum = kids(g, i).reduce((total, k) => total + weigh(g + 1, k), 0);
+    const w = Math.max(sum, least(g));
+    weights.set(slotKey(g, i), w);
+    return w;
+  }
+  const spans = new Map();
+  function place(g, i, from, to) {
+    spans.set(slotKey(g, i), [from, to]);
+    const list = kids(g, i);
+    const total = list.reduce((sum, k) => sum + weights.get(slotKey(g + 1, k)), 0);
+    let at = from;
+    list.forEach((k) => {
+      const next = at + (to - from) * weights.get(slotKey(g + 1, k)) / total;
+      place(g + 1, k, at, next);
+      at = next;
+    });
+  }
+  weigh(0, 0);
+  place(0, 0, 0, 1);
+  return spans;
 }
 
 function surnameLabel(p, slot, w, m) {
@@ -378,7 +426,7 @@ function compactPositions(slots, gens) {
 }
 
 function pedigreeMarkup() {
-  const gens = Math.min(Math.max(state.generations, 2), 11);
+  const gens = Math.min(Math.max(state.generations, 2), 16);
   const slots = ancestorSlots(homeId(), gens);
   const { yMap, leafCount, visible, byGI } = compactPositions(slots, gens);
   const cards = [];
@@ -406,7 +454,7 @@ function pedigreeMarkup() {
       cards.push(`<g class="pedigree-card" transform="translate(${x} ${y})"><rect width="${cardW}" height="${cardH}" rx="8"></rect><text x="10" y="22">${slot.unknownLabel || "Unknown"}</text><text class="sub" x="10" y="38">Untraced</text></g>`);
     } else {
       const label = p.name.length > 22 ? p.short + " " + p.surname : p.name;
-      cards.push(`<g class="pedigree-card" role="button" tabindex="0" data-id="${p.id}" transform="translate(${x} ${y})"><rect width="${cardW}" height="${cardH}" rx="8"></rect><text x="10" y="20">${label}</text><text class="sub" x="10" y="38">${dates(p)}</text></g>`);
+      cards.push(`<g class="pedigree-card${p.unproven ? " unproven" : ""}" role="button" tabindex="0" data-id="${p.id}" transform="translate(${x} ${y})"><rect width="${cardW}" height="${cardH}" rx="8"></rect><text x="10" y="20">${label}</text><text class="sub" x="10" y="38">${p.unproven ? "Link not proven" : dates(p)}</text></g>`);
     }
     if (slot.gen > 0) {
       const parent = byGI.get(slotKey(slot.gen - 1, Math.floor(slot.index / 2)));
@@ -414,7 +462,7 @@ function pedigreeMarkup() {
       const px = originX + parent.gen * colW + cardW;
       const py = top + yMap[slotKey(parent.gen, parent.index)] * rowH;
       const cy = y + cardH / 2;
-      lines.push(`<path d="M${px} ${py} H${px + 8} V${cy} H${x}" fill="none" stroke="#cfc6b6"/>`);
+      lines.push(`<path d="M${px} ${py} H${px + 8} V${cy} H${x}" fill="none" stroke="#cfc6b6"${p && p.unproven ? ' stroke-dasharray="4 4"' : ""}/>`);
     }
   });
   if (near.length) {
@@ -551,7 +599,7 @@ function personDrawer(p, tab) {
   ].filter(Boolean);
   let body = "";
   if (tab === "story") {
-    body = `<p class="story">${p.story}</p>
+    body = `${p.unproven ? `<p class="unproven-note">${p.unproven}</p>` : ""}<p class="story">${p.story}</p>
       ${personSourceLinks(p.id)}
       <h3>Artifacts</h3>
       ${arts.map((a) => `<div class="artifact-row" data-artifact="${a.id}"><div class="thumb">${a.kind}</div><div><strong>${a.title}</strong><div class="meta">${a.year} · ${a.place}</div></div></div>`).join("")}
@@ -693,7 +741,6 @@ const COUNTY_LABEL = {
   "Derbyshire": "Derbyshire"
 };
 const CONTEXT_TOWNS = [
-  { name: "York", lat: 53.959, lon: -1.082 },
   { name: "Sheffield", lat: 53.381, lon: -1.470 },
   { name: "Bradford", lat: 53.796, lon: -1.759 },
   { name: "Wakefield", lat: 53.683, lon: -1.498 },
@@ -716,7 +763,7 @@ const CONTEXT_TOWNS = [
   { name: "Cambridge", lat: 52.205, lon: 0.122 },
   { name: "Harrogate", lat: 53.992, lon: -1.542 }
 ];
-const DENSE_PLACES = new Set(["sculcoates", "drypool", "holderness", "hessle", "skirlaugh", "fitling", "keyingham", "patrington", "welwick", "easington", "aldbrough", "greatlimber", "keelby", "immingham", "southyorkshire", "chelsea"]);
+const DENSE_PLACES = new Set(["sculcoates", "drypool", "holderness", "hessle", "skirlaugh", "fitling", "keyingham", "patrington", "welwick", "easington", "aldbrough", "greatlimber", "keelby", "immingham", "southyorkshire", "chelsea", "elstronwick", "garton", "sessay", "hedon"]);
 const LABEL_DIRS = [
   [10, 4], [-10, 4], [10, -12], [-10, -12],
   [0, 16], [0, -14], [16, 0], [-16, 0],
@@ -1123,28 +1170,33 @@ function renderSummary() {
 
         <div class="kicker">Tong · Chapter 2 · Sculcoates and Holderness, generations 4–6</div>
         <h2>James Bernard Tong and the Lickiss household</h2>
-        <p>James Bernard Tong was registered in Sculcoates in March quarter 1905 (9d/195, SCU/68/379).${n("freebmd-james-birth")} The 1911 census (collection 2352) indexes him as James Bunard Long with George David Long and Emily Long; the 1921 census (collection 63150) restores James Bernard Tong with George David Tong and Emily Tong.${n("census-1911-tong")}${n("census-1921-tong")} He married Elsie M Cook at St Andrew, Drypool, in 1929 (JF/22/319, Sculcoates 9d/272)${n("ybmd-marriage-1929")} and died in Holderness in March quarter 1967, aged 62.${n("freebmd-james-death")} George David Tong was born Skirlaugh December 1871, christened at Fitling on 5 November 1871, married Emily Lickiss in 1897 (SRO/53/1), and died Holderness June 1946, aged 74.${n("freebmd-gdt-birth")}${n("alan-tong-ged")}${n("freebmd-gdt-marriage")}</p>
-        <p>Suddaby Tong, christened Keyingham 29 October 1837, married Elizabeth Baker at Patrington in 1862, was buried at Fitling on 4 March 1895, and his death was registered at Skirlaugh in March 1896, aged 58.${n("freebmd-suddaby-marriage")}${n("freebmd-suddaby-death")} His father David Tong was christened at Welwick on 13 May 1799, married at Keyingham on 3 January 1829, and died there on 1 November 1862.${n("freebmd-david1799-death")}</p>
+        <p>James Bernard Tong was registered at Hedon, in the Sculcoates district, and indexed in March quarter 1905 (9d/195, HED/9/159).${n("freebmd-james-birth")} The 1911 census (collection 2352) indexes him as James Bunard Long with George David Long and Emily Long; the 1921 census (collection 63150) restores James Bernard Tong with George David Tong and Emily Tong.${n("census-1911-tong")}${n("census-1921-tong")} He married Elsie M Cook at St Andrew, Drypool, in 1929 (JF/22/319, Sculcoates 9d/272)${n("ybmd-marriage-1929")} and died in Holderness in March quarter 1967, aged 62.${n("freebmd-james-death")} George David Tong was born in Fitling on 30 September 1871, was christened there on 5 November, married Emily Lickiss on 30 October 1897 (SRO/53/1), and died on 21 February 1946, aged 74, according to the family gravestone in Hedon Cemetery.${n("freebmd-gdt-birth")}${n("alan-tong-ged")}${n("freebmd-gdt-marriage")}${n("grave-hedon-tong")} The 2008 family booklet lists their twelve children, James among them.${n("booklet-2008-descendants")}</p>
+        <p>Suddaby Tong, christened Keyingham 29 October 1837, married Elizabeth Baker at Patrington in 1862. His gravestone at Humbleton says he died on 1 March 1896, aged 58, and his death was registered at Skirlaugh in the March quarter of 1896. The date of his burial is unresolved.${n("freebmd-suddaby-marriage")}${n("freebmd-suddaby-death")}${n("grave-humbleton-tong")} The booklet reports him in 1851, aged 13, at home in Keyingham with his father David Tong and mother Elizabeth Ancock.${n("booklet-2008-tong")} His father David Tong was christened at Welwick on 13 May 1799, married at Keyingham on 3 January 1829, and died there on 1 November 1862.${n("freebmd-david1799-death")}</p>
 
         <div class="kicker">Tong · Chapter 3 · Across the Humber, generations 6–12</div>
         <h2>Great Limber, Keelby, Immingham, then Welwick, Keyingham, Fitling and Easington</h2>
         <p>The next David Tong was christened at Great Limber, Lincolnshire, on 26 March 1767, married Sarah Suddaby at Welwick on 31 August 1794, and died on 12 June 1848 (Patrington 23/53).${n("freebmd-david1767-death")}${n("tongefamily-alan")} His father John Tong, christened about 1736 at Immingham, married Mary Kerk at Keelby on 25 November 1760 after banns on 19 October, 2 November and 16 November, and was buried at Keelby on 7 May 1819.${n("alan-tong-ged")} William Tong and Ann Smith, married at Immingham on 14 May 1734, close the Tong male line on this ten-generation fan.${n("alan-tong-ged")}</p>
-        <p>Sarah Suddaby was christened at Welwick on 6 November 1774, daughter of William Suddaby of Easington and Elizabeth Hobson. William Hopson, christened at Easington on 1 July 1694, is the outermost proven ancestor drawn here. His GEDCOM parents Robert Hobson and Hannah Clark, and Hannah’s parents Michaell Clarke and Hannah Brown, sit one and two generations beyond the fan and are kept in his notes only.${n("alan-tong-ged")}</p>
+        <p>Sarah Suddaby was christened at Welwick on 6 November 1774, daughter of William Suddaby of Easington and Elizabeth Hobson. William Hopson, christened at Easington on 1 July 1694, was the son of Robert Hobson and Hannah Clarke, who married there in 1692. Hannah’s parents, Michael Clarke and Hannah Brown, married in 1661 and stand at generation 12. Two compiled sources agree on these names, but the registers have not been read.${n("booklet-2008-tong")}${n("alan-tong-ged")}</p>
 
-        <div class="kicker">Cook · Chapter 4 · Cook, Jackson, Parker, Ward</div>
+        <div class="kicker">Lickiss · Chapter 4 · Hedon, York, Husthwaite, Sessay and Alne, generations 5–15</div>
+        <h2>Emily Lickiss’s family</h2>
+        <p>Emily Lickiss was born in Hedon on 29 July 1874, the youngest child of John Lickiss, a joiner, and Ann Hollingsworth Howden, who married at St Augustine, Hedon, in 1855.${n("booklet-2008-lickiss")}${n("ybmd-emily-birth")} Ann’s father Robert Howden was a joiner in Hull and died there in 1873, aged 78.${n("ybmd-howden-death")} John’s father James Lickiss ran a carrier service between Hedon and Hull. James’s parents were Matthew Lickiss, a tanner and butcher who came from York, and Rebecca Dring, whose father Thomas Dring was a mariner and became Mayor of Hedon in 1807.${n("booklet-2008-lickiss")}</p>
+        <p>Before Matthew the line runs through four men named John: born in York in 1746, in Husthwaite about 1717, in Sessay in 1674 and in Sessay in 1641. The parents of the last are not known. The booklet thinks his grandfather was Johanus Lickas of Alne, son of Guidonus Lickas and Johana Ibleson, who married there on 6 May 1576. That step is a supposition, so generations 13 to 15 are marked as not proven.${n("booklet-2008-lickiss")}</p>
+
+        <div class="kicker">Cook · Chapter 5 · Cook, Jackson, Parker, Ward</div>
         <h2>Elsie May Cook’s parents</h2>
         <p>Elsie May Cook, registered Sculcoates September 1904 and locally at Hessle, is the only East Riding Elsie May Cook of that year in the 1911 and 1921 indexes, each time 1-of-1 with Charles H and Amelia.${n("census-1911-cook")}${n("census-1921-cook")} Charles Herbert Cook was registered Sculcoates March 1876 and married Amelia Jackson in March 1896 (Sculcoates 9d/239).${n("freebmd-chc-birth")}${n("freebmd-chc-marriage")} Amelia was registered Hull June 1877, daughter of James Jackson of Lincolnshire and Eliza Ward of Durham, who married in Hull in 1876 (KS/1/344).${n("freebmd-amelia-birth")}${n("ybmd-jackson-marriage")} Edward Cook, born about 1844 in Hull, married Sarah Jane Parker there in 1872 (SJH/5/259); the 1851 Hull census (collection 8862) places him with George Cook, about 1815, and Mary Cook, about 1813.${n("freebmd-edward-cook-marriage")}${n("census-1851-cook")}</p>
 
-        <div class="kicker">Calvert · Chapter 5 · Calvert, Greenley, Poulsom, Luckup, Lundie</div>
+        <div class="kicker">Calvert · Chapter 6 · Calvert, Greenley, Poulsom, Luckup, Lundie</div>
         <h2>Sheila’s Hull and Malton lines</h2>
         <p>John Walter Calvert, registered Sculcoates June 1915 with mother’s maiden name Poulsom (DRY/113/106), married Vera Greenley at St Columba in 1940.${n("freebmd-jwc1915-birth")}${n("ybmd-calvert-greenley")} Vera was registered Sculcoates September 1916, mother’s maiden name Luckup (SOC/19/362).${n("freebmd-vera-birth")} His father John Walter Calvert senior, Hull June 1883 (MYT/139/448), married Maud Mary Poulsom in 1907; Maud was registered Sculcoates June 1883, daughter of Richard Poulsom and Mary Ann Lundie, who married at Beverley in 1873.${n("freebmd-jwc1883-birth")}${n("freebmd-calvert-poulsom")}${n("freebmd-poulsom-marriage")} The 1891 and 1901 Sculcoates censuses (collections 6598 and 7814) show a three-generation Calvert household headed by John, born about 1824.${n("census-1891")}</p>
         <p>Alfred Francis Greenley, Malton March 1877, married Florence Emma Luckup in Hull in 1904 (SJH/10/159).${n("freebmd-alfred-birth")}${n("ybmd-greenley-luckup")} His parents Richard Greenley and Ann Pickard married at Pickering in 1870; Richard’s parents Francis Greenley and Esther Kitching married at Malton in 1841, and Esther is in the 1841 Old Malton census (collection 8978) with John and Martha Kitching.${n("freebmd-greenley-pickard")}${n("freebmd-greenley-kitching")}${n("census-1841")} Florence’s father William Luckup married Ada Hall in Hull in 1878 (HRO/20/177); Ada’s birth is Hull March 1859 (MYT/41/264), and the 1871 Hull census lists her with Thomas Hall and Jane.${n("ybmd-luckup-hall")}${n("ybmd-ada-birth")}${n("census-1871")} Stabler Luckup and Hannah Craven married at Pocklington in 1857; Henry Lundie and Susanna Gardam married there in 1844.${n("freebmd-stabler-marriage")}${n("freebmd-lundie-gardam")}</p>
 
-        <div class="kicker">Smith · Chapter 6 · Keyingham and Hull</div>
+        <div class="kicker">Smith · Chapter 7 · Keyingham and Hull</div>
         <h2>Tracey Jane Smith</h2>
         <p>Tracey Jane Smith was born on 24 October 1966. The family confirms her parents as Helen Dobbs and Arthur E Smith, and names her father in full as Arthur Edmund Smith.${n("family-tracey")} The only Yorkshire Tracey Jane Smith birth in 1966 is Holderness, December quarter, mother’s maiden name Dobbs, volume 2A page 90.${n("freebmd-tracey-birth-1966")} That Monday falls in the December quarter, so the family date is consistent with the index, which does not give the day. The birth is Probable. Doncaster 1967 and 1969 are excluded by the birth year.${n("freebmd-tracey-leads")} On 3 September 1988 she married Graeme B Tong in Hull; the GRO index records both parties in September 1988, volume 7 page 792.${n("freebmd-marriage-1988")} Indexes shorten middle names, so Arthur Edmund Smith appears as Arthur E Smith. The Probable index father is Arthur E Smith, who married Helen Dobbs at St Michael and All Angels, North Hull, in March 1948.${n("ybmd-smith-dobbs-1948")} Holderness Smith births with mother’s maiden name Dobbs then run from 1949 to 1966.${n("freebmd-smith-dobbs-holderness")} Helen Dobbs’s birth is Probable as Sculcoates March 1929, mother’s maiden name Townend; the other Hull Helen Dobbs, born 1923, married George Griffin in 1941.${n("freebmd-helen-dobbs-births")}${n("ybmd-helen-dobbs-marriages")}${n("freebmd-griffin-dobbs")} Arthur E Smith’s birth is Probable as Hull March 1923, mother’s maiden name Mears.${n("freebmd-arthur-e-smith-birth")} Their own parents are not attached.</p>
 
-        <div class="kicker">Tong · Chapter 7 · Leeds and London</div>
+        <div class="kicker">Tong · Chapter 8 · Leeds and London</div>
         <h2>Two brothers leave Yorkshire</h2>
         <p>Harry James Tong studied mathematics at Leeds, founded Leeds Community Consulting, and later worked in London.${n("linkedin-harry")} Elliott followed to Leeds for Mathematics with Finance, graduated in 2019, and moved through EY and Accenture to JPMorganChase.${n("leeds-grad")} He had already spent eight years running for Doncaster Athletics Club, and in 2023 he ran the London Marathon.${n("marathon")} Family information records that in the past month Harry James Tong and Alexandra Wink had a son, Otto Arthur Tong, in Chelsea.${n("family-otto")}</p>
 
